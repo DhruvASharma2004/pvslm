@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>pvslm — reads safety reports, knows when to stop</title>
+<meta name="description" content="pvslm triages adverse event reports with two small trained models and a transparent rule layer. F1 0.89 on unseen sentences; uncertain cases go to a human. Open source research prototype.">
+<meta property="og:title" content="pvslm — reads safety reports, knows when to stop">
+<meta property="og:description" content="Adverse event triage, small-case signal detection, causality and QC. Uncertain cases go to a human.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Crect x='14' y='40' width='36' height='8' rx='2' fill='%23E5482D'/%3E%3C/svg%3E">
+<style>
+/* VOICE: clinical, exact, quiet. IDEA: an annotated case report. PICTURE: a report with drug and effect marked, a verdict stamp. COLOUR/TYPE: tppgen family, cream #F4F2EE, ink #111, signal red #E5482D; Helvetica 800 + mono labels. LAYOUT: hero case card, then numbered bands. */
+:root{--bg:#F4F2EE;--ink:#111111;--mute:#5E5A52;--red:#E5482D;--line:#D9D4CA;--card:#FFFFFF;--hl:#FBE3DD;--hl2:#E4ECE4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Helvetica Neue',Helvetica,Arial,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ink)}a:hover{color:#B8321B}
+.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+header.top b{font-size:18px;letter-spacing:-.01em;text-transform:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;padding:40px 0 72px}
+h1{margin:0;font-weight:800;font-size:clamp(40px,6vw,80px);line-height:.98;letter-spacing:-.035em}
+h1 em{font-style:normal;color:var(--red)}
+.lede{font-size:19px;max-width:560px;margin:24px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:2px solid var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.btn.solid{background:var(--ink);color:var(--bg)}.btn.solid:hover{background:var(--red);border-color:var(--red);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);padding:28px;position:relative;box-shadow:0 1px 0 var(--line)}
+.card .lab{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-bottom:12px;display:flex;justify-content:space-between}
+.card p{margin:0 0 14px;font-size:16px;line-height:1.6}
+.drug{background:var(--hl2);padding:1px 4px;border-bottom:2px solid #4E7A57}
+.eff{background:var(--hl);padding:1px 4px;border-bottom:2px solid var(--red)}
+.out{border-top:1px solid var(--line);margin-top:18px;padding-top:16px;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:13px}
+.out dt{color:var(--mute)}.out dd{margin:0;font-weight:600}
+.stamp{position:absolute;right:-14px;top:-18px;background:var(--red);color:#fff;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;transform:rotate(3deg)}
+.legend{display:flex;gap:16px;font-size:12px;color:var(--mute);margin-top:12px}
+section.band{border-top:2px solid var(--ink);padding:56px 0}
+h2{margin:0 0 28px;font-weight:800;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-.03em;max-width:760px}
+.kick{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.stat{padding:24px 20px 24px 0;border-bottom:1px solid var(--line)}
+.stat .v{font-weight:800;font-size:clamp(36px,4.5vw,60px);letter-spacing:-.03em;line-height:1}
+.stat .v small{font-size:.45em;color:var(--mute);font-weight:700}
+.stat .d{font-size:14px;color:var(--mute);margin-top:10px;max-width:240px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:28px}
+th,td{text-align:left;padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{border-top:4px solid var(--ink);padding-top:16px}
+.step:nth-child(4){border-color:var(--red)}
+.step b{display:block;font-size:18px;margin:6px 0 8px;letter-spacing:-.01em}
+.step span{font-size:14px;color:#3A3732}
+.step .mono{font-size:12px;color:var(--mute)}
+.limits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 48px;margin:0;padding:0;list-style:none}
+.limits li{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.limits li::before{content:"—";color:var(--red);font-weight:800;margin-right:10px}
+pre{background:var(--ink);color:#EDEBE6;padding:22px;overflow-x:auto;font-size:13px;line-height:1.7;margin:0}
+pre .c{color:#9C978C}
+footer{max-width:1240px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;border-top:2px solid var(--ink)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes stamp{0%{opacity:0;transform:scale(1.3) rotate(-3deg)}70%{opacity:1;transform:scale(.97) rotate(3deg)}100%{opacity:1;transform:rotate(3deg)}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}.d2{animation-delay:.15s}.d3{animation-delay:.3s}
+.stamp{animation:stamp .6s cubic-bezier(.2,.7,.2,1) 1.1s both}
+@media (prefers-reduced-motion:reduce){.rise,.stamp{animation:none}}
+@media (max-width:900px){.hero{grid-template-columns:1fr;gap:40px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:1fr 1fr}.limits{grid-template-columns:1fr}}
+@media (max-width:600px){.wrap,footer{padding-left:18px;padding-right:18px}.stats{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.stamp{right:8px}table{font-size:13px}.hide-s{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top mono"><b>pvslm</b><span><a href="https://github.com/DhruvASharma2004/pvslm">GitHub</a></span></header>
+
+<div class="hero">
+  <div>
+    <h1 class="rise">Reads safety reports.<br><em>Knows when to stop.</em></h1>
+    <p class="lede rise d2">Drug-safety teams turn free-text adverse event reports into coded, assessed cases. pvslm does that triage with two small trained models and a transparent rule layer, quotes the sentence behind every answer, and sends the cases it is unsure about to a human.</p>
+    <div class="btns rise d3">
+      <a class="btn solid" href="https://github.com/DhruvASharma2004/pvslm">View the code</a>
+      <a class="btn" href="https://github.com/DhruvASharma2004/pvslm/blob/main/benchmark/REPORT.md">Read the benchmark</a>
+    </div>
+  </div>
+  <div class="card rise d2" aria-label="Example: a synthetic case processed by pvslm">
+    <div class="stamp">Route to human</div>
+    <div class="lab mono"><span>Synthetic case SYN-101</span><span>held out</span></div>
+    <p>A 61-year-old female on <span class="drug">lisinopril</span> 20 mg daily for 3 years presented with rapidly progressive <span class="eff">swelling of the lips</span> and <span class="eff">tongue</span> without urticaria. She was admitted for airway observation, lisinopril was stopped and the <span class="eff">swelling</span> resolved within 48 hours.</p>
+    <dl class="out mono">
+      <dt>ADE sentence</dt><dd>p = 0.98</dd>
+      <dt>Suspect drug</dt><dd>lisinopril</dd>
+      <dt>Event</dt><dd>swelling of the lips, tongue</dd>
+      <dt>MedDRA</dt><dd>not in demo list → coder assigns term</dd>
+      <dt>Why routed</dt><dd>unknown term; never guessed</dd>
+    </dl>
+    <div class="legend mono"><span><span class="drug">drug</span></span><span><span class="eff">effect</span></span><span>extracted by the model</span></div>
+  </div>
+</div>
+</div>
+
+<section class="band"><div class="wrap">
+  <div class="kick mono">Benchmark · held-out data</div>
+  <h2>Tested on sentences it had never seen.</h2>
+  <div class="stats">
+    <div class="stat"><div class="v">0.89<small> F1</small></div><div class="d">Finding adverse-event sentences, 4,183 unseen. Keyword rules: 0.05.</div></div>
+    <div class="stat"><div class="v">0.89<small> F1</small></div><div class="d">Extracting drug and effect, strict match on 844 unseen sentences.</div></div>
+    <div class="stat"><div class="v">96<small>%</small></div><div class="d">Coverage of the uncertainty check, with 2–7% of sentences sent to a human.</div></div>
+    <div class="stat"><div class="v">5/5</div><div class="d">Known FDA label warnings recovered from 21 million FAERS reports.</div></div>
+  </div>
+  <table>
+    <thead><tr><th>Measure</th><th class="hide-s">Data</th><th style="text-align:right">Result</th></tr></thead>
+    <tbody>
+      <tr><td>ADE sentence detection (precision / recall)</td><td class="hide-s">ADE-Corpus-V2 test split</td><td class="n">0.86 / 0.93</td></tr>
+      <tr><td>Effect extraction F1</td><td class="hide-s">ADE-Corpus-V2 test split</td><td class="n">0.82</td></tr>
+      <tr><td>Rule baseline, Naranjo category on unseen cases</td><td class="hide-s">3 synthetic held-out cases</td><td class="n">0/3</td></tr>
+      <tr><td>Reference causality score inside reported range</td><td class="hide-s">3 synthetic held-out cases</td><td class="n">3/3</td></tr>
+      <tr><td>QC: planted errors caught, false alarms</td><td class="hide-s">6 synthetic cases</td><td class="n">5/5, 0</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="kick mono">Pipeline</div>
+  <h2>From free text to a reviewed case.</h2>
+  <div class="steps">
+    <div class="step"><span class="mono">01</span><b>Read</b><span>Trained models find the adverse-event sentence and extract drug and effect.</span></div>
+    <div class="step"><span class="mono">02</span><b>Triage</b><span>Seriousness, expectedness and a MedDRA term. Unknown terms go to a coder.</span></div>
+    <div class="step"><span class="mono">03</span><b>Causality</b><span>Naranjo yes / no / unknown with evidence, the score range, WHO-UMC, follow-up questions.</span></div>
+    <div class="step"><span class="mono">04</span><b>Signals from 1–2 cases</b><span>Observed vs expected, a class-informed Bayesian estimate, designated medical events, Hy's law.</span></div>
+    <div class="step"><span class="mono">05</span><b>QC</b><span>Validity, dates, seriousness vs narrative, duplicates, 7- and 15-day clocks, tamper check.</span></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="kick mono">Run it</div>
+  <h2>Standard Python. No GPU.</h2>
+<pre class="mono"><span class="c"># rule baseline, live FAERS statistics, small-case signals, causality, QC</span>
+python3 evaluate_pv_slm.py --live
+python3 run_feedback_modules.py
+
+<span class="c"># train and test the models (~30 min on 2 CPU cores)</span>
+pip install -r requirements.txt
+python3 ade_data.py && python3 train_ade_models.py cls && python3 train_ade_models.py ner
+python3 evaluate_ade_models.py</pre>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="kick mono">Limits</div>
+  <h2>What it is not.</h2>
+  <ul class="limits">
+    <li>Not validated for regulated (GxP) use, and not a substitute for a safety physician.</li>
+    <li>All case examples are synthetic; PVX-101 and PVX-202 are fictional compounds.</li>
+    <li>Models learned from published case-report sentences, not company case narratives.</li>
+    <li>The training corpus has an unknown licence: research demo only until retrained.</li>
+    <li>MedDRA is a demo subset; real use needs a licensed dictionary.</li>
+    <li>Background rates in the signal examples are illustrative placeholders.</li>
+  </ul>
+</div></section>
+
+<footer><span>pvslm · open-source research prototype</span><span>Built by Dhruv Sharma</span><span>Public data only</span></footer>
+</body>
+</html>

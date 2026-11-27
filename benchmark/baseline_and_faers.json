@@ -1,0 +1,653 @@
+{
+  "generated_utc": "2026-11-27T20:32:14.787266+00:00",
+  "what_this_is": "Rule-based baseline on synthetic cases + disproportionality on real FAERS counts. No machine-learning model has been trained or evaluated.",
+  "dataset_manifest": {
+    "generated_at_utc": "2026-11-27T20:32:14.787161+00:00",
+    "note": "All cases are synthetic. 6 dev examples is a format demonstration, not a training set.",
+    "dev_cases": 6,
+    "held_out_cases": 3,
+    "files": {
+      "sft": {
+        "path": "pv_slm_sft_train.jsonl",
+        "sha256": "da7806a3bec52c5204c2d9ec105a3b4d606d8eef6f471a85f6d01e268a0eb5bc"
+      },
+      "dpo": {
+        "path": "pv_slm_dpo_preferences.jsonl",
+        "sha256": "49150238baf92faf0b2d4e959c0274125ed643a6d9b03827af5377297c7dd117"
+      },
+      "cases": {
+        "path": "synthetic_cases.json",
+        "sha256": "0e1bddc421c5df49c6d3258cb493eb107a43363504c49dfcba36412a0161fa4e"
+      }
+    }
+  },
+  "case_processing": {
+    "summary": {
+      "dev": {
+        "n_cases": 6,
+        "meddra_correct": "6/6",
+        "meddra_not_coded_routed": "0/6",
+        "meddra_wrong": "0/6",
+        "seriousness_correct": "6/6",
+        "naranjo_category_correct": "6/6",
+        "who_umc_correct": "6/6",
+        "evidence_sentence_verbatim": "6/6"
+      },
+      "held_out": {
+        "n_cases": 3,
+        "meddra_correct": "0/3",
+        "meddra_not_coded_routed": "3/3",
+        "meddra_wrong": "0/3",
+        "seriousness_correct": "3/3",
+        "naranjo_category_correct": "0/3",
+        "who_umc_correct": "2/3",
+        "evidence_sentence_verbatim": "3/3"
+      }
+    },
+    "per_case": [
+      {
+        "case_id": "SYN-001",
+        "split": "dev",
+        "meddra": "correct",
+        "seriousness_correct": true,
+        "naranjo_pred": 7,
+        "naranjo_gold": 7,
+        "naranjo_category_correct": true,
+        "who_umc_pred": "Probable",
+        "who_umc_gold": "Probable",
+        "who_umc_correct": true,
+        "evidence_sentence_in_narrative": true,
+        "priority_human_review": false
+      },
+      {
+        "case_id": "SYN-002",
+        "split": "dev",
+        "meddra": "correct",
+        "seriousness_correct": true,
+        "naranjo_pred": 3,
+        "naranjo_gold": 3,
+        "naranjo_category_correct": true,
+        "who_umc_pred": "Possible",
+        "who_umc_gold": "Possible",
+        "who_umc_correct": true,
+        "evidence_sentence_in_narrative": true,
+        "priority_human_review": false
+      },
+      {
+        "case_id": "SYN-003",
+        "split": "dev",
+        "meddra": "correct",
+        "seriousness_correct": true,
+        "naranjo_pred": 2,
+        "naranjo_gold": 2,
+        "naranjo_category_correct": true,
+        "who_umc_pred": "Possible",
+        "who_umc_gold": "Possible",
+        "who_umc_correct": true,
+        "evidence_sentence_in_narrative": true,
+        "priority_human_review": true
+      },
+      {
+        "case_id": "SYN-004",
+        "split": "dev",
+        "meddra": "correct",
+        "seriousness_correct": true,
+        "naranjo_pred": 7,
+        "naranjo_gold": 7,
+        "naranjo_category_correct": true,
+        "who_umc_pred": "Certain",
+        "who_umc_gold": "Certain",
+        "who_umc_correct": true,
+        "evidence_sentence_in_narrative": true,
+        "priority_human_review": false
+      },
+      {
+        "case_id": "SYN-005",
+        "split": "dev",
+        "meddra": "correct",
+        "seriousness_correct": true,
+        "naranjo_pred": 4,
+        "naranjo_gold": 4,
+        "naranjo_category_correct": true,
+        "who_umc_pred": "Possible",
+        "who_umc_gold": "Possible",
+        "who_umc_correct": true,
+        "evidence_sentence_in_narrative": true,
+        "priority_human_review": true
+      },
+      {
+        "case_id": "SYN-006",
+        "split": "dev",
+        "meddra": "correct",
+        "seriousness_correct": true,
+        "naranjo_pred": 4,
+        "naranjo_gold": 4,
+        "naranjo_category_correct": true,
+        "who_umc_pred": "Probable",
+        "who_umc_gold": "Probable",
+        "who_umc_correct": true,
+        "evidence_sentence_in_narrative": true,
+        "priority_human_review": false
+      },
+      {
+        "case_id": "SYN-101",
+        "split": "held_out",
+        "meddra": "not coded (routed to human)",
+        "seriousness_correct": true,
+        "naranjo_pred": 1,
+        "naranjo_gold": 6,
+        "naranjo_category_correct": false,
+        "who_umc_pred": "Probable",
+        "who_umc_gold": "Probable",
+        "who_umc_correct": true,
+        "evidence_sentence_in_narrative": true,
+        "priority_human_review": true
+      },
+      {
+        "case_id": "SYN-102",
+        "split": "held_out",
+        "meddra": "not coded (routed to human)",
+        "seriousness_correct": true,
+        "naranjo_pred": 4,
+        "naranjo_gold": 7,
+        "naranjo_category_correct": false,
+        "who_umc_pred": "Probable",
+        "who_umc_gold": "Probable",
+        "who_umc_correct": true,
+        "evidence_sentence_in_narrative": true,
+        "priority_human_review": true
+      },
+      {
+        "case_id": "SYN-103",
+        "split": "held_out",
+        "meddra": "not coded (routed to human)",
+        "seriousness_correct": true,
+        "naranjo_pred": 3,
+        "naranjo_gold": 5,
+        "naranjo_category_correct": false,
+        "who_umc_pred": "Probable",
+        "who_umc_gold": "Possible",
+        "who_umc_correct": false,
+        "evidence_sentence_in_narrative": true,
+        "priority_human_review": true
+      }
+    ],
+    "predictions": [
+      {
+        "case_id": "SYN-001",
+        "suspect_drug": "Trastuzumab deruxtecan",
+        "meddra_pt": {
+          "pt_code": "10022611",
+          "pt_term": "Interstitial lung disease",
+          "keyword_hits": 3
+        },
+        "seriousness": {
+          "is_serious": true,
+          "criteria": [
+            "Hospitalisation",
+            "Medically important"
+          ]
+        },
+        "label_expectedness": "Listed (Boxed Warning, US label)",
+        "naranjo": {
+          "answers": {
+            "q1_previous_conclusive_reports": 1,
+            "q2_event_after_drug": 2,
+            "q3_improved_on_discontinuation_or_antagonist": 1,
+            "q4_reappeared_on_readministration": 0,
+            "q5_alternative_causes": 2,
+            "q6_reaction_on_placebo": 0,
+            "q7_toxic_drug_level": 0,
+            "q8_dose_response": 0,
+            "q9_similar_reaction_before": 0,
+            "q10_objective_evidence": 1
+          },
+          "score": 7,
+          "category": "Probable"
+        },
+        "who_umc": "Probable",
+        "evidence_sentence": "High-resolution chest CT demonstrated bilateral ground-glass opacities consistent with grade 3 interstitial lung disease (pneumonitis).",
+        "human_review": {
+          "priority": false,
+          "reasons": [],
+          "note": "All outputs are suggestions; a qualified reviewer makes the final call."
+        },
+        "integrity": {
+          "engine": "rule-baseline-0.2 (no ML model)",
+          "created_utc": "2026-11-27T20:32:14.787962+00:00",
+          "sha256": "964f95535badabd5cde97769404ddcb9f607c2bcd2039c510459a320a6cb31a2"
+        }
+      },
+      {
+        "case_id": "SYN-002",
+        "suspect_drug": "Semaglutide",
+        "meddra_pt": {
+          "pt_code": "10028813",
+          "pt_term": "Nausea",
+          "keyword_hits": 1
+        },
+        "seriousness": {
+          "is_serious": false,
+          "criteria": []
+        },
+        "label_expectedness": "Listed (Adverse Reactions, US label)",
+        "naranjo": {
+          "answers": {
+            "q1_previous_conclusive_reports": 1,
+            "q2_event_after_drug": 2,
+            "q3_improved_on_discontinuation_or_antagonist": 0,
+            "q4_reappeared_on_readministration": 0,
+            "q5_alternative_causes": 0,
+            "q6_reaction_on_placebo": 0,
+            "q7_toxic_drug_level": 0,
+            "q8_dose_response": 0,
+            "q9_similar_reaction_before": 0,
+            "q10_objective_evidence": 0
+          },
+          "score": 3,
+          "category": "Possible"
+        },
+        "who_umc": "Possible",
+        "evidence_sentence": "He reports mild intermittent nausea and two episodes of non-bloody vomiting 48 hours after his second dose at the 1 mg step.",
+        "human_review": {
+          "priority": false,
+          "reasons": [],
+          "note": "All outputs are suggestions; a qualified reviewer makes the final call."
+        },
+        "integrity": {
+          "engine": "rule-baseline-0.2 (no ML model)",
+          "created_utc": "2026-11-27T20:32:14.788066+00:00",
+          "sha256": "5f10f1616f3544217bc9ca63f378997634bddd8001a5966992c014173d1ee1a2"
+        }
+      },
+      {
+        "case_id": "SYN-003",
+        "suspect_drug": "PVX-101",
+        "meddra_pt": {
+          "pt_code": "10008111",
+          "pt_term": "Cerebral haemorrhage",
+          "keyword_hits": 1
+        },
+        "seriousness": {
+          "is_serious": true,
+          "criteria": [
+            "Hospitalisation",
+            "Medically important"
+          ]
+        },
+        "label_expectedness": "Unexpected (not listed in Investigator's Brochure)",
+        "naranjo": {
+          "answers": {
+            "q1_previous_conclusive_reports": 0,
+            "q2_event_after_drug": 2,
+            "q3_improved_on_discontinuation_or_antagonist": 0,
+            "q4_reappeared_on_readministration": 0,
+            "q5_alternative_causes": -1,
+            "q6_reaction_on_placebo": 0,
+            "q7_toxic_drug_level": 0,
+            "q8_dose_response": 0,
+            "q9_similar_reaction_before": 0,
+            "q10_objective_evidence": 1
+          },
+          "score": 2,
+          "category": "Possible"
+        },
+        "who_umc": "Possible",
+        "evidence_sentence": "Non-contrast head CT confirmed an acute right basal ganglia intracerebral hemorrhage measuring 2.8 cm.",
+        "human_review": {
+          "priority": true,
+          "reasons": [
+            "serious and not confirmed as listed - check for expedited reporting",
+            "confounder detected"
+          ],
+          "note": "All outputs are suggestions; a qualified reviewer makes the final call."
+        },
+        "integrity": {
+          "engine": "rule-baseline-0.2 (no ML model)",
+          "created_utc": "2026-11-27T20:32:14.788149+00:00",
+          "sha256": "5cecbf2aaac6b922a92c02a77bc588385762b2f4a36603a405cdd61baf4ce6c5"
+        }
+      },
+      {
+        "case_id": "SYN-004",
+        "suspect_drug": "Dupilumab",
+        "meddra_pt": {
+          "pt_code": "10010744",
+          "pt_term": "Conjunctivitis allergic",
+          "keyword_hits": 1
+        },
+        "seriousness": {
+          "is_serious": false,
+          "criteria": []
+        },
+        "label_expectedness": "Listed (Warnings and Precautions, US label)",
+        "naranjo": {
+          "answers": {
+            "q1_previous_conclusive_reports": 1,
+            "q2_event_after_drug": 2,
+            "q3_improved_on_discontinuation_or_antagonist": 1,
+            "q4_reappeared_on_readministration": 2,
+            "q5_alternative_causes": 0,
+            "q6_reaction_on_placebo": 0,
+            "q7_toxic_drug_level": 0,
+            "q8_dose_response": 0,
+            "q9_similar_reaction_before": 0,
+            "q10_objective_evidence": 1
+          },
+          "score": 7,
+          "category": "Probable"
+        },
+        "who_umc": "Certain",
+        "evidence_sentence": "Slit-lamp examination confirmed non-infectious allergic conjunctivitis.",
+        "human_review": {
+          "priority": false,
+          "reasons": [],
+          "note": "All outputs are suggestions; a qualified reviewer makes the final call."
+        },
+        "integrity": {
+          "engine": "rule-baseline-0.2 (no ML model)",
+          "created_utc": "2026-11-27T20:32:14.788221+00:00",
+          "sha256": "e6eeb101eb4d529f99c363224157871b567d727ae2bdc32126ab67c0ba8aec33"
+        }
+      },
+      {
+        "case_id": "SYN-005",
+        "suspect_drug": "Atorvastatin",
+        "meddra_pt": {
+          "pt_code": "10039020",
+          "pt_term": "Rhabdomyolysis",
+          "keyword_hits": 1
+        },
+        "seriousness": {
+          "is_serious": true,
+          "criteria": [
+            "Hospitalisation",
+            "Medically important"
+          ]
+        },
+        "label_expectedness": "Listed (Warnings and Precautions, US label)",
+        "naranjo": {
+          "answers": {
+            "q1_previous_conclusive_reports": 1,
+            "q2_event_after_drug": 2,
+            "q3_improved_on_discontinuation_or_antagonist": 1,
+            "q4_reappeared_on_readministration": 0,
+            "q5_alternative_causes": -1,
+            "q6_reaction_on_placebo": 0,
+            "q7_toxic_drug_level": 0,
+            "q8_dose_response": 0,
+            "q9_similar_reaction_before": 0,
+            "q10_objective_evidence": 1
+          },
+          "score": 4,
+          "category": "Possible"
+        },
+        "who_umc": "Possible",
+        "evidence_sentence": "Urgent care labs showed creatine kinase of 18,400 U/L and creatinine of 1.9 mg/dL, consistent with acute rhabdomyolysis.",
+        "human_review": {
+          "priority": true,
+          "reasons": [
+            "confounder detected"
+          ],
+          "note": "All outputs are suggestions; a qualified reviewer makes the final call."
+        },
+        "integrity": {
+          "engine": "rule-baseline-0.2 (no ML model)",
+          "created_utc": "2026-11-27T20:32:14.788283+00:00",
+          "sha256": "bc346bc2ba5a2cb0ada47a83731a92c773dd6a752077439b1fee56f483eaaffd"
+        }
+      },
+      {
+        "case_id": "SYN-006",
+        "suspect_drug": "Axicabtagene ciloleucel",
+        "meddra_pt": {
+          "pt_code": "10083338",
+          "pt_term": "Immune effector cell-associated neurotoxicity syndrome",
+          "keyword_hits": 2
+        },
+        "seriousness": {
+          "is_serious": true,
+          "criteria": [
+            "Life-threatening",
+            "Hospitalisation",
+            "Medically important"
+          ]
+        },
+        "label_expectedness": "Listed (Boxed Warning, US label)",
+        "naranjo": {
+          "answers": {
+            "q1_previous_conclusive_reports": 1,
+            "q2_event_after_drug": 2,
+            "q3_improved_on_discontinuation_or_antagonist": 0,
+            "q4_reappeared_on_readministration": 0,
+            "q5_alternative_causes": 0,
+            "q6_reaction_on_placebo": 0,
+            "q7_toxic_drug_level": 0,
+            "q8_dose_response": 0,
+            "q9_similar_reaction_before": 0,
+            "q10_objective_evidence": 1
+          },
+          "score": 4,
+          "category": "Possible"
+        },
+        "who_umc": "Probable",
+        "evidence_sentence": "She was admitted to the ICU with grade 3 ICANS (immune effector cell-associated neurotoxicity syndrome) and concurrent grade 2 CRS, and was treated with dexamethasone and tocilizumab, with neurological recovery by day 12.",
+        "human_review": {
+          "priority": false,
+          "reasons": [],
+          "note": "All outputs are suggestions; a qualified reviewer makes the final call."
+        },
+        "integrity": {
+          "engine": "rule-baseline-0.2 (no ML model)",
+          "created_utc": "2026-11-27T20:32:14.788360+00:00",
+          "sha256": "96f84d903c86eae1c0b5279cc57538fce8360697c4fd70f7b23f16244e1fffac"
+        }
+      },
+      {
+        "case_id": "SYN-101",
+        "suspect_drug": "Lisinopril",
+        "meddra_pt": null,
+        "seriousness": {
+          "is_serious": true,
+          "criteria": [
+            "Hospitalisation"
+          ]
+        },
+        "label_expectedness": "Unknown - not in demo label table",
+        "naranjo": {
+          "answers": {
+            "q1_previous_conclusive_reports": 0,
+            "q2_event_after_drug": 0,
+            "q3_improved_on_discontinuation_or_antagonist": 1,
+            "q4_reappeared_on_readministration": 0,
+            "q5_alternative_causes": 0,
+            "q6_reaction_on_placebo": 0,
+            "q7_toxic_drug_level": 0,
+            "q8_dose_response": 0,
+            "q9_similar_reaction_before": 0,
+            "q10_objective_evidence": 0
+          },
+          "score": 1,
+          "category": "Possible"
+        },
+        "who_umc": "Probable",
+        "evidence_sentence": "A 61-year-old female on lisinopril 20 mg daily for 3 years presented with rapidly progressive swelling of the lips and tongue without urticaria.",
+        "human_review": {
+          "priority": true,
+          "reasons": [
+            "event not in MedDRA subset - needs human coding",
+            "serious and not confirmed as listed - check for expedited reporting"
+          ],
+          "note": "All outputs are suggestions; a qualified reviewer makes the final call."
+        },
+        "integrity": {
+          "engine": "rule-baseline-0.2 (no ML model)",
+          "created_utc": "2026-11-27T20:32:14.788418+00:00",
+          "sha256": "c74dd7557cc6cb3d5c359ed12a7a58dd08c0920a8234d430d363bfd20e7d14b9"
+        }
+      },
+      {
+        "case_id": "SYN-102",
+        "suspect_drug": "Pembrolizumab",
+        "meddra_pt": null,
+        "seriousness": {
+          "is_serious": true,
+          "criteria": [
+            "Hospitalisation"
+          ]
+        },
+        "label_expectedness": "Unknown - not in demo label table",
+        "naranjo": {
+          "answers": {
+            "q1_previous_conclusive_reports": 0,
+            "q2_event_after_drug": 2,
+            "q3_improved_on_discontinuation_or_antagonist": 1,
+            "q4_reappeared_on_readministration": 0,
+            "q5_alternative_causes": 0,
+            "q6_reaction_on_placebo": 0,
+            "q7_toxic_drug_level": 0,
+            "q8_dose_response": 0,
+            "q9_similar_reaction_before": 0,
+            "q10_objective_evidence": 1
+          },
+          "score": 4,
+          "category": "Possible"
+        },
+        "who_umc": "Probable",
+        "evidence_sentence": "A 66-year-old male with metastatic melanoma developed watery diarrhea up to 8 times daily and abdominal cramping 9 weeks after starting pembrolizumab.",
+        "human_review": {
+          "priority": true,
+          "reasons": [
+            "event not in MedDRA subset - needs human coding",
+            "serious and not confirmed as listed - check for expedited reporting"
+          ],
+          "note": "All outputs are suggestions; a qualified reviewer makes the final call."
+        },
+        "integrity": {
+          "engine": "rule-baseline-0.2 (no ML model)",
+          "created_utc": "2026-11-27T20:32:14.788479+00:00",
+          "sha256": "b683394c3cd4f40a3aeae2613d67594c97f14f58bdaa00ae257fbaad98b1f544"
+        }
+      },
+      {
+        "case_id": "SYN-103",
+        "suspect_drug": "Vancomycin",
+        "meddra_pt": null,
+        "seriousness": {
+          "is_serious": true,
+          "criteria": [
+            "Prolonged hospitalisation"
+          ]
+        },
+        "label_expectedness": "Unknown - not in demo label table",
+        "naranjo": {
+          "answers": {
+            "q1_previous_conclusive_reports": 0,
+            "q2_event_after_drug": 0,
+            "q3_improved_on_discontinuation_or_antagonist": 1,
+            "q4_reappeared_on_readministration": 0,
+            "q5_alternative_causes": 0,
+            "q6_reaction_on_placebo": 0,
+            "q7_toxic_drug_level": 1,
+            "q8_dose_response": 0,
+            "q9_similar_reaction_before": 0,
+            "q10_objective_evidence": 1
+          },
+          "score": 3,
+          "category": "Possible"
+        },
+        "who_umc": "Probable",
+        "evidence_sentence": "A 74-year-old male hospitalized with cellulitis received IV vancomycin together with piperacillin-tazobactam and had a contrast-enhanced CT on day 2.",
+        "human_review": {
+          "priority": true,
+          "reasons": [
+            "event not in MedDRA subset - needs human coding",
+            "serious and not confirmed as listed - check for expedited reporting"
+          ],
+          "note": "All outputs are suggestions; a qualified reviewer makes the final call."
+        },
+        "integrity": {
+          "engine": "rule-baseline-0.2 (no ML model)",
+          "created_utc": "2026-11-27T20:32:14.788542+00:00",
+          "sha256": "7c7530a8b50eb86d1cdacf8ed36cc0cca11577275b1af2c4247e5d2fb90063c6"
+        }
+      }
+    ]
+  },
+  "faers_disproportionality": {
+    "snapshot": {
+      "source": "openFDA drug/event endpoint (FAERS)",
+      "openfda_last_updated": "2026-10-28",
+      "retrieved_on": "2026-11-10",
+      "query_notes": "drug = patient.drug.openfda.generic_name, event = patient.reaction.reactionmeddrapt.exact; counts are meta.results.total",
+      "total_reports": 21054159
+    },
+    "results": [
+      {
+        "drug": "Fam-trastuzumab deruxtecan",
+        "event": "Interstitial lung disease",
+        "count_source": "live openFDA (data updated 2026-10-28)",
+        "observed": 1100,
+        "expected": 25.1,
+        "prr": 44.79,
+        "ror": 49.7,
+        "ror_lower_95": 46.67,
+        "ic": 5.43,
+        "ic_025": 5.33,
+        "disproportionate": true
+      },
+      {
+        "drug": "Axicabtagene ciloleucel",
+        "event": "Immune effector cell-associated neurotoxicity syndrome",
+        "count_source": "live openFDA (data updated 2026-10-28)",
+        "observed": 2149,
+        "expected": 2.9,
+        "prr": 1177.55,
+        "ror": 1493.17,
+        "ror_lower_95": 1410.01,
+        "ic": 9.32,
+        "ic_025": 9.25,
+        "disproportionate": true
+      },
+      {
+        "drug": "Atorvastatin calcium",
+        "event": "Rhabdomyolysis",
+        "count_source": "live openFDA (data updated 2026-10-28)",
+        "observed": 2255,
+        "expected": 493.1,
+        "prr": 4.78,
+        "ror": 4.81,
+        "ror_lower_95": 4.61,
+        "ic": 2.19,
+        "ic_025": 2.12,
+        "disproportionate": true
+      },
+      {
+        "drug": "Dupilumab",
+        "event": "Conjunctivitis",
+        "count_source": "live openFDA (data updated 2026-10-28)",
+        "observed": 6096,
+        "expected": 457.3,
+        "prr": 19.36,
+        "ror": 19.57,
+        "ror_lower_95": 18.98,
+        "ic": 3.74,
+        "ic_025": 3.69,
+        "disproportionate": true
+      },
+      {
+        "drug": "Semaglutide",
+        "event": "Nausea",
+        "count_source": "live openFDA (data updated 2026-10-28)",
+        "observed": 11150,
+        "expected": 2935.9,
+        "prr": 3.84,
+        "ror": 4.31,
+        "ror_lower_95": 4.22,
+        "ic": 1.92,
+        "ic_025": 1.89,
+        "disproportionate": true
+      }
+    ]
+  }
+}

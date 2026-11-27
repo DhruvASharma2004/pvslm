@@ -1,0 +1,7 @@
+# Only needed for the trained models (ade_data.py, train_ade_models.py, evaluate_ade_models.py, model_engine.py).
+# Everything else runs on the Python standard library.
+torch
+transformers
+datasets
+seqeval
+scikit-learn

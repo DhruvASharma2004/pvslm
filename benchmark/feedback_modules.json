@@ -1,0 +1,1845 @@
+{
+  "generated_utc": "2026-11-27T19:02:02.728343+00:00",
+  "what_this_is": "Rule-based and statistical modules on SYNTHETIC cases and FICTIONAL drugs. Background rates are illustrative placeholders. No model trained; not validated.",
+  "small_n_signal_detection": [
+    {
+      "scenario": "A. One case of acute hepatic failure in a Phase 2 programme",
+      "drug": "PVX-101",
+      "event": "Acute hepatic failure",
+      "cases": 1,
+      "observed_vs_expected": {
+        "observed": 1,
+        "expected": 0.0125,
+        "oe_ratio": 80.0,
+        "oe_95ci": [
+          2.0,
+          445.7
+        ],
+        "p_value_one_sided": 0.0124,
+        "background_rate_note": "ILLUSTRATIVE placeholder, not sourced epidemiology"
+      },
+      "bayesian": {
+        "prior": {
+          "mean_rr": 1.0,
+          "weight": 0.5,
+          "source": "none (weak prior)"
+        },
+        "posterior_mean_rr": 2.9,
+        "posterior_rr_05": 0.34,
+        "posterior_rr_95": 7.6,
+        "prob_rr_above_1": 0.795,
+        "prob_rr_above_2": 0.562
+      },
+      "designated_medical_event": true,
+      "hys_law": {
+        "alt_or_ast_xuln": 31.0,
+        "bilirubin_xuln": 5.8,
+        "alp_xuln": 1.4,
+        "biochemical_criteria_met": true,
+        "other_causes_documented_excluded": true,
+        "potential_hys_law_case": true
+      },
+      "triage": {
+        "decision": "EVALUATE NOW",
+        "reasons": [
+          "Designated Medical Event: one case warrants evaluation",
+          "Potential Hy's law case (ALT > 3x ULN, bilirubin > 2x ULN, other causes documented as excluded)",
+          "O/E suggestive (exact p = 0.0124)"
+        ],
+        "note": "Triage suggestion for a safety physician, not a signal decision."
+      }
+    },
+    {
+      "scenario": "B. Two intracerebral haemorrhages on an anticoagulant vs control arm",
+      "drug": "PVX-101",
+      "event": "Cerebral haemorrhage",
+      "cases": 2,
+      "observed_vs_expected": {
+        "observed": 2,
+        "expected": 3.75,
+        "oe_ratio": 0.5,
+        "oe_95ci": [
+          0.1,
+          1.9
+        ],
+        "p_value_one_sided": 0.8883,
+        "background_rate_note": "ILLUSTRATIVE placeholder, not sourced epidemiology"
+      },
+      "bayesian": {
+        "prior": {
+          "mean_rr": 1.0,
+          "weight": 0.5,
+          "source": "none (weak prior)"
+        },
+        "posterior_mean_rr": 0.6,
+        "posterior_rr_05": 0.13,
+        "posterior_rr_95": 1.3,
+        "prob_rr_above_1": 0.131,
+        "prob_rr_above_2": 0.004
+      },
+      "randomised_comparison": {
+        "drug_cases": 2,
+        "comparator_cases": 0,
+        "comparator": "apixaban arm",
+        "exact_p_one_sided": 0.25
+      },
+      "triage": {
+        "decision": "MONITOR - review again at next case",
+        "reasons": [
+          "vs apixaban arm: 2 vs 0 (exact p = 0.25) - imbalance not yet distinguishable from chance"
+        ],
+        "note": "Triage suggestion for a safety physician, not a signal decision."
+      }
+    },
+    {
+      "scenario": "C. Two spontaneous Stevens-Johnson syndrome reports soon after launch",
+      "drug": "PVX-202",
+      "event": "Stevens-Johnson syndrome",
+      "cases": 2,
+      "standard_disproportionality": {
+        "observed": 2,
+        "expected": 0.2,
+        "prr": 9.36,
+        "ror": 9.47,
+        "ror_lower_95": 2.35,
+        "ic": 1.81,
+        "ic_025": -0.78,
+        "disproportionate": false,
+        "why_it_fails_here": "PRR is 9.36 but rests on 2 reports; the 3-case rule blocks a flag and BCPNN shrinkage pulls IC025 below zero."
+      },
+      "observed_vs_expected": {
+        "observed": 2,
+        "expected": 0.02,
+        "oe_ratio": 100.0,
+        "oe_95ci": [
+          12.1,
+          361.2
+        ],
+        "p_value_one_sided": 0.0002,
+        "background_rate_note": "ILLUSTRATIVE placeholder, not sourced epidemiology"
+      },
+      "bayesian": {
+        "prior": {
+          "mean_rr": 1.0,
+          "weight": 0.5,
+          "source": "none (weak prior)"
+        },
+        "posterior_mean_rr": 4.8,
+        "posterior_rr_05": 1.1,
+        "posterior_rr_95": 10.6,
+        "prob_rr_above_1": 0.959,
+        "prob_rr_above_2": 0.838
+      },
+      "designated_medical_event": true,
+      "triage": {
+        "decision": "EVALUATE NOW",
+        "reasons": [
+          "O/E: 2 observed vs 0.02 expected (exact p = 0.0002)",
+          "Designated Medical Event: one case warrants evaluation"
+        ],
+        "note": "Triage suggestion for a safety physician, not a signal decision."
+      }
+    },
+    {
+      "scenario": "D. Two nausea reports for a new GLP-1 agonist (known class effect)",
+      "drug": "PVX-202",
+      "event": "Nausea",
+      "cases": 2,
+      "standard_disproportionality": {
+        "observed": 2,
+        "expected": 5.6,
+        "prr": 0.35,
+        "ror": 0.35,
+        "ror_lower_95": 0.09,
+        "ic": -1.3,
+        "ic_025": -3.89,
+        "disproportionate": false,
+        "note": "No disproportionality: the event is common in the whole database."
+      },
+      "observed_vs_expected": {
+        "observed": 2,
+        "expected": 2.0,
+        "oe_ratio": 1.0,
+        "oe_95ci": [
+          0.1,
+          3.6
+        ],
+        "p_value_one_sided": 0.594,
+        "background_rate_note": "ILLUSTRATIVE placeholder, not sourced epidemiology"
+      },
+      "bayesian": {
+        "prior": {
+          "mean_rr": 3.8,
+          "weight": 2.0,
+          "source": "semaglutide-nausea PRR 3.8 from the openFDA snapshot in evaluate_pv_slm.py"
+        },
+        "posterior_mean_rr": 2.4,
+        "posterior_rr_05": 1.28,
+        "posterior_rr_95": 3.8,
+        "prob_rr_above_1": 0.988,
+        "prob_rr_above_2": 0.67
+      },
+      "label_note": "Nausea is listed in the PVX-202 reference safety information",
+      "triage": {
+        "decision": "ROUTINE",
+        "reasons": [],
+        "note": "Triage suggestion for a safety physician, not a signal decision."
+      }
+    }
+  ],
+  "causality_assessment": {
+    "summary": {
+      "dev": {
+        "naranjo_category_matches_reference": "6/6",
+        "reference_score_within_reported_range": "6/6",
+        "who_umc_matches_reference": "6/6"
+      },
+      "held_out": {
+        "naranjo_category_matches_reference": "1/3",
+        "reference_score_within_reported_range": "3/3",
+        "who_umc_matches_reference": "1/3"
+      }
+    },
+    "cases": [
+      {
+        "case_id": "SYN-001",
+        "naranjo": {
+          "score": 7,
+          "category": "Probable",
+          "range_if_unknowns_answered": [
+            5,
+            13
+          ],
+          "range_if_key_items_answered": [
+            6,
+            9
+          ],
+          "category_range": [
+            "Probable",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q4_reappeared_on_readministration",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Probable",
+          "rationale": "positive dechallenge, no alternative documented",
+          "criteria": {
+            "plausible_time_relationship": "YES",
+            "alternative_explanation": "NO",
+            "dechallenge_positive": "YES",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "YES",
+            "evidence": "Label: Listed (Boxed Warning, US label)"
+          },
+          "q2_event_after_drug": {
+            "answer": "YES",
+            "evidence": "Twenty-one days after cycle 3, she presented with progressive dyspnea, dry cough and hypoxia (SpO2 86% on room air) and was admitted."
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "YES",
+            "evidence": "High-resolution chest CT demonstrated bilateral ground-glass opacities consistent with grade 3 interstitial lung disease (pneumonitis)."
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "NO",
+            "evidence": "Infectious workup was negative."
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "High-resolution chest CT demonstrated bilateral ground-glass opacities consistent with grade 3 interstitial lung disease (pneumonitis)."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were drug levels measured, and were they above the therapeutic range?",
+            "naranjo_item": "q7_toxic_drug_level",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Naranjo category not settled: key missing items could move it from Probable to Definite - see follow-up questions"
+        ],
+        "reference": {
+          "naranjo_score": 7,
+          "naranjo_category": "Probable",
+          "who_umc": "Probable",
+          "split": "dev"
+        },
+        "agrees_with_reference": {
+          "naranjo_category": true,
+          "reference_score_inside_range": true,
+          "who_umc": true
+        }
+      },
+      {
+        "case_id": "SYN-002",
+        "naranjo": {
+          "score": 3,
+          "category": "Possible",
+          "range_if_unknowns_answered": [
+            0,
+            13
+          ],
+          "range_if_key_items_answered": [
+            1,
+            9
+          ],
+          "category_range": [
+            "Doubtful",
+            "Possible",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q3_improved_on_discontinuation_or_antagonist",
+            "q4_reappeared_on_readministration",
+            "q5_alternative_causes",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before",
+            "q10_objective_evidence"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Possible",
+          "rationale": "dechallenge information lacking or unclear",
+          "criteria": {
+            "plausible_time_relationship": "YES",
+            "alternative_explanation": "UNKNOWN",
+            "dechallenge_positive": "UNKNOWN",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "YES",
+            "evidence": "Label: Listed (Adverse Reactions, US label)"
+          },
+          "q2_event_after_drug": {
+            "answer": "YES",
+            "evidence": "He reports mild intermittent nausea and two episodes of non-bloody vomiting 48 hours after his second dose at the 1 mg step."
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were other causes considered and tested for (underlying disease, other drugs, infection)?",
+            "naranjo_item": "q5_alternative_causes",
+            "score_swing": 3
+          },
+          {
+            "question": "Was the drug stopped or the dose reduced, and did the event improve afterwards?",
+            "naranjo_item": "q3_improved_on_discontinuation_or_antagonist",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Naranjo category not settled: key missing items could move it from Possible to Definite - see follow-up questions"
+        ],
+        "reference": {
+          "naranjo_score": 3,
+          "naranjo_category": "Possible",
+          "who_umc": "Possible",
+          "split": "dev"
+        },
+        "agrees_with_reference": {
+          "naranjo_category": true,
+          "reference_score_inside_range": true,
+          "who_umc": true
+        }
+      },
+      {
+        "case_id": "SYN-003",
+        "naranjo": {
+          "score": 2,
+          "category": "Possible",
+          "range_if_unknowns_answered": [
+            0,
+            9
+          ],
+          "range_if_key_items_answered": [
+            1,
+            5
+          ],
+          "category_range": [
+            "Doubtful",
+            "Possible",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q3_improved_on_discontinuation_or_antagonist",
+            "q4_reappeared_on_readministration",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Possible",
+          "rationale": "a plausible alternative cause is documented",
+          "criteria": {
+            "plausible_time_relationship": "YES",
+            "alternative_explanation": "YES",
+            "dechallenge_positive": "UNKNOWN",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "NO",
+            "evidence": "Investigational drug: no prior conclusive reports can exist yet"
+          },
+          "q2_event_after_drug": {
+            "answer": "YES",
+            "evidence": "Fourteen days after randomization he developed sudden severe headache, left-sided weakness and slurred speech."
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "YES",
+            "evidence": "A 71-year-old male in a Phase 3 atrial fibrillation trial was receiving the investigational oral Factor XIa inhibitor PVX-101 (fictional compound) 100 mg twice daily together with aspirin 81 mg daily."
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "Non-contrast head CT confirmed an acute right basal ganglia intracerebral hemorrhage measuring 2.8 cm."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Was the drug stopped or the dose reduced, and did the event improve afterwards?",
+            "naranjo_item": "q3_improved_on_discontinuation_or_antagonist",
+            "score_swing": 1
+          },
+          {
+            "question": "Were drug levels measured, and were they above the therapeutic range?",
+            "naranjo_item": "q7_toxic_drug_level",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Naranjo category not settled: key missing items could move it from Possible to Probable - see follow-up questions",
+          "Investigational drug: Naranjo q1 cannot score; WHO-UMC weighs this less"
+        ],
+        "reference": {
+          "naranjo_score": 2,
+          "naranjo_category": "Possible",
+          "who_umc": "Possible",
+          "split": "dev"
+        },
+        "agrees_with_reference": {
+          "naranjo_category": true,
+          "reference_score_inside_range": true,
+          "who_umc": true
+        }
+      },
+      {
+        "case_id": "SYN-004",
+        "naranjo": {
+          "score": 7,
+          "category": "Probable",
+          "range_if_unknowns_answered": [
+            5,
+            13
+          ],
+          "range_if_key_items_answered": [
+            6,
+            9
+          ],
+          "category_range": [
+            "Probable",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q5_alternative_causes",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Certain",
+          "rationale": "positive dechallenge and rechallenge, no alternative documented",
+          "criteria": {
+            "plausible_time_relationship": "YES",
+            "alternative_explanation": "UNKNOWN",
+            "dechallenge_positive": "YES",
+            "rechallenge_positive": "YES"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "YES",
+            "evidence": "Label: Listed (Warnings and Precautions, US label)"
+          },
+          "q2_event_after_drug": {
+            "answer": "YES",
+            "evidence": "A 45-year-old female receiving dupilumab 300 mg every 2 weeks for severe atopic dermatitis developed bilateral conjunctival injection, tearing and ocular itching 6 weeks after starting treatment."
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "YES",
+            "evidence": "Dupilumab was held for 4 weeks with complete resolution; after re-initiation at the same dose, conjunctivitis recurred within 10 days (positive rechallenge)."
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "YES",
+            "evidence": "Dupilumab was held for 4 weeks with complete resolution; after re-initiation at the same dose, conjunctivitis recurred within 10 days (positive rechallenge)."
+          },
+          "q5_alternative_causes": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "Slit-lamp examination confirmed non-infectious allergic conjunctivitis."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Were other causes considered and tested for (underlying disease, other drugs, infection)?",
+            "naranjo_item": "q5_alternative_causes",
+            "score_swing": 3
+          },
+          {
+            "question": "Were drug levels measured, and were they above the therapeutic range?",
+            "naranjo_item": "q7_toxic_drug_level",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Methods disagree: Naranjo Probable vs WHO-UMC Certain - physician to adjudicate",
+          "Naranjo category not settled: key missing items could move it from Probable to Definite - see follow-up questions"
+        ],
+        "reference": {
+          "naranjo_score": 7,
+          "naranjo_category": "Probable",
+          "who_umc": "Certain",
+          "split": "dev"
+        },
+        "agrees_with_reference": {
+          "naranjo_category": true,
+          "reference_score_inside_range": true,
+          "who_umc": true
+        }
+      },
+      {
+        "case_id": "SYN-005",
+        "naranjo": {
+          "score": 4,
+          "category": "Possible",
+          "range_if_unknowns_answered": [
+            2,
+            10
+          ],
+          "range_if_key_items_answered": [
+            3,
+            6
+          ],
+          "category_range": [
+            "Possible",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q4_reappeared_on_readministration",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Possible",
+          "rationale": "a plausible alternative cause is documented",
+          "criteria": {
+            "plausible_time_relationship": "YES",
+            "alternative_explanation": "YES",
+            "dechallenge_positive": "YES",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "YES",
+            "evidence": "Label: Listed (Warnings and Precautions, US label)"
+          },
+          "q2_event_after_drug": {
+            "answer": "YES",
+            "evidence": "He reports severe thigh muscle pain, dark tea-colored urine and weakness after completing a marathon over the weekend."
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "YES",
+            "evidence": "He was admitted for IV hydration and atorvastatin was stopped; creatine kinase trended down over 5 days."
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "YES",
+            "evidence": "He reports severe thigh muscle pain, dark tea-colored urine and weakness after completing a marathon over the weekend."
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "Urgent care labs showed creatine kinase of 18,400 U/L and creatinine of 1.9 mg/dL, consistent with acute rhabdomyolysis."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were drug levels measured, and were they above the therapeutic range?",
+            "naranjo_item": "q7_toxic_drug_level",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Naranjo category not settled: key missing items could move it from Possible to Probable - see follow-up questions"
+        ],
+        "reference": {
+          "naranjo_score": 4,
+          "naranjo_category": "Possible",
+          "who_umc": "Possible",
+          "split": "dev"
+        },
+        "agrees_with_reference": {
+          "naranjo_category": true,
+          "reference_score_inside_range": true,
+          "who_umc": true
+        }
+      },
+      {
+        "case_id": "SYN-006",
+        "naranjo": {
+          "score": 4,
+          "category": "Possible",
+          "range_if_unknowns_answered": [
+            1,
+            13
+          ],
+          "range_if_key_items_answered": [
+            2,
+            9
+          ],
+          "category_range": [
+            "Possible",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q3_improved_on_discontinuation_or_antagonist",
+            "q4_reappeared_on_readministration",
+            "q5_alternative_causes",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Probable",
+          "rationale": "single-dose product: dechallenge not possible, course consistent; alternatives not explicitly excluded (reviewer to confirm)",
+          "criteria": {
+            "plausible_time_relationship": "YES",
+            "alternative_explanation": "UNKNOWN",
+            "dechallenge_positive": "UNKNOWN",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "YES",
+            "evidence": "Label: Listed (Boxed Warning, US label)"
+          },
+          "q2_event_after_drug": {
+            "answer": "YES",
+            "evidence": "A 39-year-old female with relapsed/refractory diffuse large B-cell lymphoma received a single infusion of axicabtagene ciloleucel after fludarabine/cyclophosphamide lymphodepletion."
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "Six days post-infusion she developed fever of 39.8 C, hypotension requiring norepinephrine, confusion, expressive aphasia and tremor (ICE score 2/10)."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were other causes considered and tested for (underlying disease, other drugs, infection)?",
+            "naranjo_item": "q5_alternative_causes",
+            "score_swing": 3
+          },
+          {
+            "question": "Was the drug stopped or the dose reduced, and did the event improve afterwards?",
+            "naranjo_item": "q3_improved_on_discontinuation_or_antagonist",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Methods disagree: Naranjo Possible vs WHO-UMC Probable - physician to adjudicate",
+          "Naranjo category not settled: key missing items could move it from Possible to Definite - see follow-up questions"
+        ],
+        "reference": {
+          "naranjo_score": 4,
+          "naranjo_category": "Possible",
+          "who_umc": "Probable",
+          "split": "dev"
+        },
+        "agrees_with_reference": {
+          "naranjo_category": true,
+          "reference_score_inside_range": true,
+          "who_umc": true
+        }
+      },
+      {
+        "case_id": "SYN-101",
+        "naranjo": {
+          "score": 3,
+          "category": "Possible",
+          "range_if_unknowns_answered": [
+            -1,
+            13
+          ],
+          "range_if_key_items_answered": [
+            0,
+            9
+          ],
+          "category_range": [
+            "Doubtful",
+            "Possible",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q2_event_after_drug",
+            "q4_reappeared_on_readministration",
+            "q5_alternative_causes",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Conditional/Unclassified",
+          "rationale": "time relationship not documented; more data essential",
+          "criteria": {
+            "plausible_time_relationship": "UNKNOWN",
+            "alternative_explanation": "UNKNOWN",
+            "dechallenge_positive": "YES",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "YES",
+            "evidence": "Label: Listed (Warnings and Precautions, US label)"
+          },
+          "q2_event_after_drug": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "YES",
+            "evidence": "She was admitted for airway observation, lisinopril was stopped and the swelling resolved within 48 hours."
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "She had no new foods, no insect stings and no history of allergy."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "When did the drug start and when did the event begin (dates)?",
+            "naranjo_item": "q2_event_after_drug",
+            "score_swing": 3
+          },
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were other causes considered and tested for (underlying disease, other drugs, infection)?",
+            "naranjo_item": "q5_alternative_causes",
+            "score_swing": 3
+          }
+        ],
+        "flags": [
+          "Methods disagree: Naranjo Possible vs WHO-UMC Conditional/Unclassified - physician to adjudicate",
+          "Naranjo category not settled: key missing items could move it from Doubtful to Definite - see follow-up questions"
+        ],
+        "reference": {
+          "naranjo_score": 6,
+          "naranjo_category": "Probable",
+          "who_umc": "Probable",
+          "split": "held_out"
+        },
+        "agrees_with_reference": {
+          "naranjo_category": false,
+          "reference_score_inside_range": true,
+          "who_umc": false
+        }
+      },
+      {
+        "case_id": "SYN-102",
+        "naranjo": {
+          "score": 7,
+          "category": "Probable",
+          "range_if_unknowns_answered": [
+            5,
+            13
+          ],
+          "range_if_key_items_answered": [
+            6,
+            9
+          ],
+          "category_range": [
+            "Probable",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q4_reappeared_on_readministration",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Probable",
+          "rationale": "positive dechallenge, no alternative documented",
+          "criteria": {
+            "plausible_time_relationship": "YES",
+            "alternative_explanation": "NO",
+            "dechallenge_positive": "YES",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "YES",
+            "evidence": "Label: Listed (Warnings and Precautions, US label)"
+          },
+          "q2_event_after_drug": {
+            "answer": "YES",
+            "evidence": "A 66-year-old male with metastatic melanoma developed watery diarrhea up to 8 times daily and abdominal cramping 9 weeks after starting pembrolizumab."
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "YES",
+            "evidence": "He was admitted, pembrolizumab was held and IV methylprednisolone was given, with improvement over 6 days."
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "NO",
+            "evidence": "difficile and enteric pathogens was negative."
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "Colonoscopy showed diffuse colitis consistent with immune-mediated colitis."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were drug levels measured, and were they above the therapeutic range?",
+            "naranjo_item": "q7_toxic_drug_level",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Naranjo category not settled: key missing items could move it from Probable to Definite - see follow-up questions"
+        ],
+        "reference": {
+          "naranjo_score": 7,
+          "naranjo_category": "Probable",
+          "who_umc": "Probable",
+          "split": "held_out"
+        },
+        "agrees_with_reference": {
+          "naranjo_category": true,
+          "reference_score_inside_range": true,
+          "who_umc": true
+        }
+      },
+      {
+        "case_id": "SYN-103",
+        "naranjo": {
+          "score": 4,
+          "category": "Possible",
+          "range_if_unknowns_answered": [
+            0,
+            13
+          ],
+          "range_if_key_items_answered": [
+            1,
+            10
+          ],
+          "category_range": [
+            "Doubtful",
+            "Possible",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q2_event_after_drug",
+            "q4_reappeared_on_readministration",
+            "q5_alternative_causes",
+            "q6_reaction_on_placebo",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Conditional/Unclassified",
+          "rationale": "time relationship not documented; more data essential",
+          "criteria": {
+            "plausible_time_relationship": "UNKNOWN",
+            "alternative_explanation": "UNKNOWN",
+            "dechallenge_positive": "YES",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "YES",
+            "evidence": "Label: Listed (Warnings and Precautions, US label)"
+          },
+          "q2_event_after_drug": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "YES",
+            "evidence": "Vancomycin was stopped and creatinine improved to 1.3 mg/dL over one week."
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "YES",
+            "evidence": "On day 5 his serum creatinine rose from 0.9 to 2.6 mg/dL with a vancomycin trough of 28 mg/L, above the target range."
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "A 74-year-old male hospitalized with cellulitis received IV vancomycin together with piperacillin-tazobactam and had a contrast-enhanced CT on day 2."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "When did the drug start and when did the event begin (dates)?",
+            "naranjo_item": "q2_event_after_drug",
+            "score_swing": 3
+          },
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were other causes considered and tested for (underlying disease, other drugs, infection)?",
+            "naranjo_item": "q5_alternative_causes",
+            "score_swing": 3
+          }
+        ],
+        "flags": [
+          "Methods disagree: Naranjo Possible vs WHO-UMC Conditional/Unclassified - physician to adjudicate",
+          "Naranjo category not settled: key missing items could move it from Possible to Definite - see follow-up questions"
+        ],
+        "reference": {
+          "naranjo_score": 5,
+          "naranjo_category": "Probable",
+          "who_umc": "Possible",
+          "split": "held_out"
+        },
+        "agrees_with_reference": {
+          "naranjo_category": false,
+          "reference_score_inside_range": true,
+          "who_umc": false
+        }
+      },
+      {
+        "case_id": "NOV-001",
+        "naranjo": {
+          "score": 6,
+          "category": "Probable",
+          "range_if_unknowns_answered": [
+            4,
+            12
+          ],
+          "range_if_key_items_answered": [
+            5,
+            8
+          ],
+          "category_range": [
+            "Possible",
+            "Probable",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q4_reappeared_on_readministration",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": true
+        },
+        "who_umc": {
+          "category": "Probable",
+          "rationale": "positive dechallenge, no alternative documented",
+          "criteria": {
+            "plausible_time_relationship": "YES",
+            "alternative_explanation": "NO",
+            "dechallenge_positive": "YES",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "NO",
+            "evidence": "Investigational drug: no prior conclusive reports can exist yet"
+          },
+          "q2_event_after_drug": {
+            "answer": "YES",
+            "evidence": "Structured dates: drug start 2026-09-02, event onset 2026-11-14"
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "YES",
+            "evidence": "PVX-101 was discontinued and bilirubin improved over 3 weeks."
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "NO",
+            "evidence": "Hepatitis A, B, C and E serologies were negative, there was no alcohol use and abdominal ultrasound showed no biliary obstruction."
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "Labs showed ALT 1,240 U/L (31 x ULN), total bilirubin 6.8 mg/dL (5.8 x ULN), alkaline phosphatase 1.4 x ULN and INR 2.3."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were drug levels measured, and were they above the therapeutic range?",
+            "naranjo_item": "q7_toxic_drug_level",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Investigational drug: Naranjo q1 cannot score; WHO-UMC weighs this less"
+        ]
+      },
+      {
+        "case_id": "NOV-002",
+        "naranjo": {
+          "score": 3,
+          "category": "Possible",
+          "range_if_unknowns_answered": [
+            1,
+            9
+          ],
+          "range_if_key_items_answered": [
+            2,
+            5
+          ],
+          "category_range": [
+            "Possible",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q4_reappeared_on_readministration",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Possible",
+          "rationale": "a plausible alternative cause is documented",
+          "criteria": {
+            "plausible_time_relationship": "YES",
+            "alternative_explanation": "YES",
+            "dechallenge_positive": "YES",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "NO",
+            "evidence": "Investigational drug: no prior conclusive reports can exist yet"
+          },
+          "q2_event_after_drug": {
+            "answer": "YES",
+            "evidence": "Structured dates: drug start 2026-08-11, event onset 2026-11-15"
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "YES",
+            "evidence": "He was admitted to the stroke unit and study drug was withheld; he was stable at discharge."
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "YES",
+            "evidence": "A 77-year-old male with atrial fibrillation and long-standing hypertension was receiving PVX-101 100 mg twice daily."
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "Head CT confirmed a left lobar intracerebral hemorrhage."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were drug levels measured, and were they above the therapeutic range?",
+            "naranjo_item": "q7_toxic_drug_level",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Naranjo category not settled: key missing items could move it from Possible to Probable - see follow-up questions",
+          "Investigational drug: Naranjo q1 cannot score; WHO-UMC weighs this less"
+        ]
+      },
+      {
+        "case_id": "NOV-003",
+        "naranjo": {
+          "score": 3,
+          "category": "Possible",
+          "range_if_unknowns_answered": [
+            0,
+            12
+          ],
+          "range_if_key_items_answered": [
+            1,
+            8
+          ],
+          "category_range": [
+            "Doubtful",
+            "Possible",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q3_improved_on_discontinuation_or_antagonist",
+            "q4_reappeared_on_readministration",
+            "q5_alternative_causes",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Possible",
+          "rationale": "dechallenge information lacking or unclear",
+          "criteria": {
+            "plausible_time_relationship": "YES",
+            "alternative_explanation": "UNKNOWN",
+            "dechallenge_positive": "UNKNOWN",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "NO",
+            "evidence": "Investigational drug: no prior conclusive reports can exist yet"
+          },
+          "q2_event_after_drug": {
+            "answer": "YES",
+            "evidence": "77 year old man on study drug PVX-101 admitted to stroke unit with intracerebral hemorrhage (left lobar) on CT after sudden headache and vomiting."
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "77 year old man on study drug PVX-101 admitted to stroke unit with intracerebral hemorrhage (left lobar) on CT after sudden headache and vomiting."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were other causes considered and tested for (underlying disease, other drugs, infection)?",
+            "naranjo_item": "q5_alternative_causes",
+            "score_swing": 3
+          },
+          {
+            "question": "Was the drug stopped or the dose reduced, and did the event improve afterwards?",
+            "naranjo_item": "q3_improved_on_discontinuation_or_antagonist",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Naranjo category not settled: key missing items could move it from Possible to Probable - see follow-up questions",
+          "Investigational drug: Naranjo q1 cannot score; WHO-UMC weighs this less"
+        ]
+      },
+      {
+        "case_id": "NOV-004",
+        "naranjo": {
+          "score": 0,
+          "category": "Doubtful",
+          "range_if_unknowns_answered": [
+            -3,
+            10
+          ],
+          "range_if_key_items_answered": [
+            -2,
+            6
+          ],
+          "category_range": [
+            "Doubtful",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q3_improved_on_discontinuation_or_antagonist",
+            "q4_reappeared_on_readministration",
+            "q5_alternative_causes",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before",
+            "q10_objective_evidence"
+          ],
+          "settled": false
+        },
+        "who_umc": {
+          "category": "Unlikely",
+          "rationale": "time relationship improbable",
+          "criteria": {
+            "plausible_time_relationship": "NO",
+            "alternative_explanation": "UNKNOWN",
+            "dechallenge_positive": "UNKNOWN",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "YES",
+            "evidence": "Label: Listed (RSI)"
+          },
+          "q2_event_after_drug": {
+            "answer": "NO",
+            "evidence": "Structured dates: drug start 2026-10-20, event onset 2026-10-03"
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were other causes considered and tested for (underlying disease, other drugs, infection)?",
+            "naranjo_item": "q5_alternative_causes",
+            "score_swing": 3
+          },
+          {
+            "question": "Was the drug stopped or the dose reduced, and did the event improve afterwards?",
+            "naranjo_item": "q3_improved_on_discontinuation_or_antagonist",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Naranjo category not settled: key missing items could move it from Doubtful to Probable - see follow-up questions",
+          "Investigational drug: Naranjo q1 cannot score; WHO-UMC weighs this less"
+        ]
+      },
+      {
+        "case_id": "NOV-006",
+        "naranjo": {
+          "score": 6,
+          "category": "Probable",
+          "range_if_unknowns_answered": [
+            4,
+            12
+          ],
+          "range_if_key_items_answered": [
+            5,
+            8
+          ],
+          "category_range": [
+            "Possible",
+            "Probable",
+            "Definite"
+          ],
+          "unknown_questions": [
+            "q4_reappeared_on_readministration",
+            "q6_reaction_on_placebo",
+            "q7_toxic_drug_level",
+            "q8_dose_response",
+            "q9_similar_reaction_before"
+          ],
+          "settled": true
+        },
+        "who_umc": {
+          "category": "Probable",
+          "rationale": "positive dechallenge, no alternative documented",
+          "criteria": {
+            "plausible_time_relationship": "YES",
+            "alternative_explanation": "NO",
+            "dechallenge_positive": "YES",
+            "rechallenge_positive": "UNKNOWN"
+          }
+        },
+        "answers": {
+          "q1_previous_conclusive_reports": {
+            "answer": "NO",
+            "evidence": "Investigational drug: no prior conclusive reports can exist yet"
+          },
+          "q2_event_after_drug": {
+            "answer": "YES",
+            "evidence": "Structured dates: drug start 2026-07-01, event onset 2026-11-06"
+          },
+          "q3_improved_on_discontinuation_or_antagonist": {
+            "answer": "YES",
+            "evidence": "He was admitted, PVX-202 was stopped and he recovered over 6 days."
+          },
+          "q4_reappeared_on_readministration": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q5_alternative_causes": {
+            "answer": "NO",
+            "evidence": "Gallstones were not seen on ultrasound and triglycerides were normal."
+          },
+          "q6_reaction_on_placebo": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q7_toxic_drug_level": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q8_dose_response": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q9_similar_reaction_before": {
+            "answer": "UNKNOWN",
+            "evidence": null
+          },
+          "q10_objective_evidence": {
+            "answer": "YES",
+            "evidence": "Serum lipase was 1,850 U/L (12 x ULN) and CT showed peripancreatic stranding consistent with acute pancreatitis."
+          }
+        },
+        "follow_up_questions": [
+          {
+            "question": "Was the drug restarted, and did the event come back?",
+            "naranjo_item": "q4_reappeared_on_readministration",
+            "score_swing": 3
+          },
+          {
+            "question": "Were drug levels measured, and were they above the therapeutic range?",
+            "naranjo_item": "q7_toxic_drug_level",
+            "score_swing": 1
+          }
+        ],
+        "flags": [
+          "Investigational drug: Naranjo q1 cannot score; WHO-UMC weighs this less"
+        ]
+      }
+    ]
+  },
+  "quality_control": {
+    "as_of": "2026-11-27",
+    "findings": [
+      {
+        "case_id": "NOV-004",
+        "check": "seriousness",
+        "severity": "CRITICAL",
+        "detail": "Narrative implies Death but case is coded NON-SERIOUS. Recode; this may change the reporting timeline."
+      },
+      {
+        "case_id": "NOV-005",
+        "check": "validity",
+        "severity": "CRITICAL",
+        "detail": "Not a valid ICSR - missing identifiable patient, identifiable reporter. Do not submit; seek follow-up."
+      },
+      {
+        "case_id": "NOV-006",
+        "check": "reporting clock",
+        "severity": "CRITICAL",
+        "detail": "15-day expedited (serious, unexpected) was due 2026-11-25 - OVERDUE by 2 days."
+      },
+      {
+        "case_id": "NOV-001",
+        "check": "reporting clock",
+        "severity": "MAJOR",
+        "detail": "7-day expedited (serious, unexpected, fatal/life-threatening, clinical trial) due 2026-11-27 - 0 days left."
+      },
+      {
+        "case_id": "NOV-003",
+        "check": "duplicate",
+        "severity": "MAJOR",
+        "detail": "Probable duplicate of NOV-002 (same drug and event; matching age, sex, onset date, narrative overlap 34%). Merge before counting toward a signal."
+      },
+      {
+        "case_id": "NOV-004",
+        "check": "dates",
+        "severity": "MAJOR",
+        "detail": "Event onset 2026-10-03 is before drug start 2026-10-20. Likely a data-entry error; if real, causality changes to Unlikely."
+      },
+      {
+        "case_id": "NOV-003",
+        "check": "dates",
+        "severity": "MINOR",
+        "detail": "Drug start date missing - request at follow-up."
+      }
+    ],
+    "reporting_clocks": [
+      {
+        "case_id": "NOV-001",
+        "rule": "7-day expedited (serious, unexpected, fatal/life-threatening, clinical trial)",
+        "receipt": "2026-11-20",
+        "due": "2026-11-27",
+        "days_left": 0
+      },
+      {
+        "case_id": "NOV-002",
+        "rule": "15-day expedited (serious, unexpected)",
+        "receipt": "2026-11-18",
+        "due": "2026-12-03",
+        "days_left": 6
+      },
+      {
+        "case_id": "NOV-003",
+        "rule": "15-day expedited (serious, unexpected)",
+        "receipt": "2026-11-19",
+        "due": "2026-12-04",
+        "days_left": 7
+      },
+      {
+        "case_id": "NOV-006",
+        "rule": "15-day expedited (serious, unexpected)",
+        "receipt": "2026-11-10",
+        "due": "2026-11-25",
+        "days_left": -2
+      }
+    ],
+    "integrity": {
+      "original_records": [
+        {
+          "case_id": "SYN-001",
+          "hash_matches": true
+        },
+        {
+          "case_id": "SYN-002",
+          "hash_matches": true
+        },
+        {
+          "case_id": "SYN-003",
+          "hash_matches": true
+        },
+        {
+          "case_id": "SYN-004",
+          "hash_matches": true
+        },
+        {
+          "case_id": "SYN-005",
+          "hash_matches": true
+        },
+        {
+          "case_id": "SYN-006",
+          "hash_matches": true
+        },
+        {
+          "case_id": "SYN-101",
+          "hash_matches": true
+        },
+        {
+          "case_id": "SYN-102",
+          "hash_matches": true
+        },
+        {
+          "case_id": "SYN-103",
+          "hash_matches": true
+        }
+      ],
+      "tamper_demo": {
+        "case_id": "SYN-001",
+        "hash_matches": false,
+        "edit": "seriousness flipped after signing"
+      }
+    },
+    "planted_issue_recall": {
+      "NOV-003": {
+        "planted": [
+          "duplicate of NOV-002"
+        ],
+        "checks_that_fired": [
+          "dates",
+          "duplicate"
+        ]
+      },
+      "NOV-004": {
+        "planted": [
+          "fatal outcome coded non-serious",
+          "event onset before drug start"
+        ],
+        "checks_that_fired": [
+          "dates",
+          "seriousness"
+        ]
+      },
+      "NOV-005": {
+        "planted": [
+          "no identifiable patient or reporter - not a valid ICSR"
+        ],
+        "checks_that_fired": [
+          "validity"
+        ]
+      },
+      "NOV-006": {
+        "planted": [
+          "expedited report overdue at the QC date (2026-11-27)"
+        ],
+        "checks_that_fired": [
+          "reporting clock"
+        ]
+      }
+    },
+    "false_alarms_on_clean_cases": []
+  }
+}

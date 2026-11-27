@@ -1,0 +1,297 @@
+{
+  "ade_sentence_classifier": {
+    "test_sentences": 4183,
+    "test_positive": 844,
+    "model": {
+      "precision": 0.857,
+      "recall": 0.929,
+      "f1": 0.891,
+      "auroc": 0.987
+    },
+    "keyword_baseline": {
+      "precision": 0.48,
+      "recall": 0.028,
+      "f1": 0.054,
+      "note": "the 6-term keyword list from inference_engine.py"
+    }
+  },
+  "conformal_routing": {
+    "target_coverage_95pct": {
+      "q_hat": 0.5886,
+      "empirical_coverage": 0.963,
+      "routed_to_human_pct": 1.7,
+      "accuracy_on_auto_handled": 0.963
+    },
+    "target_coverage_90pct": {
+      "q_hat": 0.1803,
+      "empirical_coverage": 0.954,
+      "routed_to_human_pct": 7.3,
+      "accuracy_on_auto_handled": 0.979
+    }
+  },
+  "drug_effect_extraction": {
+    "test_sentences": 844,
+    "precision": 0.857,
+    "recall": 0.917,
+    "f1": 0.886,
+    "per_type": {
+      "DRUG": {
+        "precision": 0.942,
+        "recall": 0.975,
+        "f1-score": 0.958,
+        "support": 1025
+      },
+      "EFFECT": {
+        "precision": 0.785,
+        "recall": 0.865,
+        "f1-score": 0.823,
+        "support": 1133
+      }
+    }
+  },
+  "synthetic_narratives": [
+    {
+      "case_id": "SYN-001",
+      "split": "dev",
+      "reference_event": "Interstitial lung disease",
+      "most_ade_like_sentence": "Trastuzumab deruxtecan was permanently discontinued and IV methylprednisolone was started, with clinical resolution over 14 days.",
+      "ade_probability": 0.156,
+      "extracted_effects": [
+        "bilateral ground-glass opacities",
+        "dry cough",
+        "hypoxia",
+        "interstitial lung disease",
+        "pneumonitis",
+        "progressive dyspnea"
+      ],
+      "extracted_drugs": [
+        "Trastuzumab deruxtecan",
+        "lisinopril",
+        "metformin",
+        "trastuzumab deruxtecan"
+      ]
+    },
+    {
+      "case_id": "SYN-002",
+      "split": "dev",
+      "reference_event": "Nausea",
+      "most_ade_like_sentence": "He reports mild intermittent nausea and two episodes of non-bloody vomiting 48 hours after his second dose at the 1 mg step.",
+      "ade_probability": 0.066,
+      "extracted_effects": [
+        "abdominal tenderness",
+        "mild intermittent nausea",
+        "non-bloody vomiting"
+      ],
+      "extracted_drugs": [
+        "semaglutide"
+      ]
+    },
+    {
+      "case_id": "SYN-003",
+      "split": "dev",
+      "reference_event": "Cerebral haemorrhage",
+      "most_ade_like_sentence": "Fourteen days after randomization he developed sudden severe headache, left-sided weakness and slurred speech.",
+      "ade_probability": 0.038,
+      "extracted_effects": [
+        "acute right basal ganglia intracerebral hemorrhage",
+        "left-sided weakness",
+        "severe headache",
+        "slurred speech"
+      ],
+      "extracted_drugs": [
+        "PVX-101",
+        "aspirin"
+      ]
+    },
+    {
+      "case_id": "SYN-004",
+      "split": "dev",
+      "reference_event": "Conjunctivitis allergic",
+      "most_ade_like_sentence": "A 45-year-old female receiving dupilumab 300 mg every 2 weeks for severe atopic dermatitis developed bilateral conjunctival injection, tearing and ocular itching 6 weeks after starting treatment.",
+      "ade_probability": 0.983,
+      "extracted_effects": [
+        "bilateral conjunctival injection",
+        "conjunctivitis",
+        "ocular itching",
+        "tearing"
+      ],
+      "extracted_drugs": [
+        "Dupilumab",
+        "dupilumab"
+      ]
+    },
+    {
+      "case_id": "SYN-005",
+      "split": "dev",
+      "reference_event": "Rhabdomyolysis",
+      "most_ade_like_sentence": "He was admitted for IV hydration and atorvastatin was stopped; creatine kinase trended down over 5 days.",
+      "ade_probability": 0.198,
+      "extracted_effects": [
+        "dark tea-colored urine",
+        "rhabdomyolysis",
+        "severe thigh muscle pain",
+        "weakness"
+      ],
+      "extracted_drugs": [
+        "atorvastatin"
+      ]
+    },
+    {
+      "case_id": "SYN-006",
+      "split": "dev",
+      "reference_event": "Immune effector cell-associated neurotoxicity syndrome",
+      "most_ade_like_sentence": "Six days post-infusion she developed fever of 39.8 C, hypotension requiring norepinephrine, confusion, expressive aphasia and tremor (ICE score 2/10).",
+      "ade_probability": 0.087,
+      "extracted_effects": [
+        "CRS",
+        "ICANS",
+        "confusion",
+        "expressive aphasia",
+        "fever",
+        "hypotension",
+        "neurotoxicity syndrome",
+        "tremor"
+      ],
+      "extracted_drugs": [
+        "axicabtagene ciloleucel",
+        "cyclophosphamide",
+        "fludarabine"
+      ]
+    },
+    {
+      "case_id": "SYN-101",
+      "split": "held_out",
+      "reference_event": "Angioedema",
+      "most_ade_like_sentence": "A 61-year-old female on lisinopril 20 mg daily for 3 years presented with rapidly progressive swelling of the lips and tongue without urticaria.",
+      "ade_probability": 0.985,
+      "extracted_effects": [
+        "swelling",
+        "swelling of the lips",
+        "tongue"
+      ],
+      "extracted_drugs": [
+        "lisinopril"
+      ]
+    },
+    {
+      "case_id": "SYN-102",
+      "split": "held_out",
+      "reference_event": "Colitis",
+      "most_ade_like_sentence": "A 66-year-old male with metastatic melanoma developed watery diarrhea up to 8 times daily and abdominal cramping 9 weeks after starting pembrolizumab.",
+      "ade_probability": 0.989,
+      "extracted_effects": [
+        "abdominal cramping",
+        "colitis",
+        "watery diarrhea"
+      ],
+      "extracted_drugs": [
+        "pembrolizumab"
+      ]
+    },
+    {
+      "case_id": "SYN-103",
+      "split": "held_out",
+      "reference_event": "Acute kidney injury",
+      "most_ade_like_sentence": "Vancomycin was stopped and creatinine improved to 1.3 mg/dL over one week.",
+      "ade_probability": 0.081,
+      "extracted_effects": [
+        "creatinine",
+        "serum creatinine rose"
+      ],
+      "extracted_drugs": [
+        "Vancomycin",
+        "piperacillin-tazobactam",
+        "vancomycin"
+      ]
+    },
+    {
+      "case_id": "NOV-001",
+      "split": "novel",
+      "reference_event": "Acute hepatic failure",
+      "most_ade_like_sentence": "A 58-year-old female in a Phase 2 trial had received PVX-101 for 10 weeks when she developed jaundice, fatigue and confusion.",
+      "ade_probability": 0.978,
+      "extracted_effects": [
+        "acute hepatic failure",
+        "confusion",
+        "fatigue",
+        "jaundice"
+      ],
+      "extracted_drugs": [
+        "PVX-101"
+      ]
+    },
+    {
+      "case_id": "NOV-002",
+      "split": "novel",
+      "reference_event": "Cerebral haemorrhage",
+      "most_ade_like_sentence": "Three months after starting treatment he developed acute headache and vomiting.",
+      "ade_probability": 0.039,
+      "extracted_effects": [
+        "acute headache",
+        "left lobar intracerebral hemorrhage",
+        "vomiting"
+      ],
+      "extracted_drugs": [
+        "PVX-101"
+      ]
+    },
+    {
+      "case_id": "NOV-003",
+      "split": "novel",
+      "reference_event": "Cerebral haemorrhage",
+      "most_ade_like_sentence": "77 year old man on study drug PVX-101 admitted to stroke unit with intracerebral hemorrhage (left lobar) on CT after sudden headache and vomiting.",
+      "ade_probability": 0.926,
+      "extracted_effects": [
+        "headache",
+        "intracerebral hemorrhage",
+        "vomiting"
+      ],
+      "extracted_drugs": [
+        "PVX-101"
+      ]
+    },
+    {
+      "case_id": "NOV-004",
+      "split": "novel",
+      "reference_event": "Vomiting",
+      "most_ade_like_sentence": "Daughter reports that her 69-year-old mother on PVX-202 had persistent vomiting for several days, became severely dehydrated and died at home before she could be taken to hospital.",
+      "ade_probability": 0.899,
+      "extracted_effects": [
+        "severely dehydrated",
+        "vomiting"
+      ],
+      "extracted_drugs": [
+        "PVX-202"
+      ]
+    },
+    {
+      "case_id": "NOV-005",
+      "split": "novel",
+      "reference_event": "Nausea",
+      "most_ade_like_sentence": "Anonymous post: someone said PVX-202 makes people feel sick.",
+      "ade_probability": 0.116,
+      "extracted_effects": [
+        "sick"
+      ],
+      "extracted_drugs": [
+        "PVX-202"
+      ]
+    },
+    {
+      "case_id": "NOV-006",
+      "split": "novel",
+      "reference_event": "Pancreatitis acute",
+      "most_ade_like_sentence": "A 63-year-old male receiving PVX-202 developed severe epigastric pain radiating to the back.",
+      "ade_probability": 0.982,
+      "extracted_effects": [
+        "acute pancreatitis",
+        "peripancreatic stranding",
+        "radiating",
+        "severe epigastric pain"
+      ],
+      "extracted_drugs": [
+        "PVX-202"
+      ]
+    }
+  ]
+}
