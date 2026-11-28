@@ -4,7 +4,7 @@ Reads adverse event reports the way a drug-safety scientist does, and hands the 
 
 Pharmacovigilance teams turn free-text reports into coded, assessed cases: what happened, to whom, on which drug, how serious, and whether the drug caused it. `pvslm` does that triage with two small trained models and a transparent rule layer. It also handles three things standard tools are weak at: signals from only one or two cases, causality when information is missing, and quality control.
 
-**Status: research prototype.** All case examples are synthetic, PVX-101 and PVX-202 are fictional compounds, and nothing here is validated for regulated (GxP) use.
+**Status: research prototype.** Worked examples are synthetic (PVX-101 and PVX-202 are fictional compounds); the real-world test uses published PubMed case reports. Nothing here is validated for regulated (GxP) use.
 
 ## Benchmark
 
@@ -18,10 +18,19 @@ Scored on held-out data that no model or rule saw during development. Full metho
 | Known FDA label warnings recovered from FAERS | 5 of 5 flagged (BCPNN IC025 > 0) |
 | QC on cases with planted errors | 5 of 5 caught, 0 false alarms |
 
+**Real-world test** on 210 published PubMed case reports (2021–2024), labelled by NLM indexers, none seen in training:
+
+| Task | Result |
+|---|---|
+| Spotting drug-reaction reports | **F1 0.92**, AUROC 0.97 |
+| Suspect drug found (MeSH-normalised) | 86% |
+| Event coded to the same MeSH heading as NLM | 82% |
+| Real reaction reports wrongly closed | 7 of 109 by default; 3 of 109 in strict mode |
+
 ## What it does
 
 1. **Reads the report.** A fine-tuned BiomedBERT model finds the sentences that describe an adverse drug event; a second extracts the drug and the effect.
-2. **Triage.** Seriousness (ICH E2A), label expectedness and a MedDRA term from a demo subset. Unknown terms are routed to a coder, never guessed.
+2. **Triage.** Seriousness (ICH E2A), label expectedness, and open coding of drug and event to MeSH (NLM's free vocabulary), plus a MedDRA demo subset. Each report ends as *not an ADE*, *human review* or *accepted*; terms that match nothing are routed to a coder, never guessed.
 3. **Causality.** All ten Naranjo questions answered yes / no / unknown with the sentence behind each answer, the range the score could reach once unknowns are filled, WHO-UMC criteria, and the follow-up questions worth asking the reporter.
 4. **Signals from one or two cases.** Observed vs expected with an exact Poisson test, a Bayesian estimate that can borrow from the drug class, and single-case rules (designated medical events, Hy's law), alongside standard PRR / ROR / BCPNN on live openFDA counts.
 5. **Quality control.** Validity criteria (ICH E2D), date logic, seriousness vs narrative, coding support, duplicates, 7- and 15-day reporting clocks, and a SHA-256 check that catches edited records.
@@ -44,18 +53,23 @@ python3 train_ade_models.py cls        # ~18 min on 2 CPU cores
 python3 train_ade_models.py ner        # ~11 min
 python3 evaluate_ade_models.py         # reproduces the benchmark numbers
 python3 model_engine.py                # model-assisted processing of the example cases
+
+python3 mesh_normalise.py download     # MeSH 2025 from NLM (~150 MB), builds the local index
+python3 pubmed_realworld.py fetch      # downloads the 300 test abstracts listed in benchmark/pubmed_testset.json
+python3 evaluate_realworld.py          # real-world benchmark (~5 min on CPU)
 ```
 
 `train_pv_slm.py` is a QLoRA scaffold for a larger (8B) model. It has not been run and needs a GPU.
 
 ## Limits
 
-- The trained models learned from published case-report sentences, not company case narratives. They transfer less well to long, multi-sentence reports.
+- The trained models learned from published case-report sentences, not company case narratives. Published case reports are written to describe a reaction, so they are easier than spontaneous reports.
+- The default closing rule still misses about 6% of real reaction reports, mostly when a drug class or procedure is named instead of a drug. Use `strict=True` when misses matter more than workload.
 - ADE-Corpus-V2 is listed with an unknown licence. Treat the trained models as research demos; any commercial use needs retraining on clearly licensed data.
-- MedDRA terms here are a small demo subset. Real use needs a licensed MedDRA dictionary.
+- MedDRA terms here are a small demo subset. Real use needs a licensed MedDRA dictionary; MeSH is the open stand-in.
 - Background incidence rates in the signal examples are illustrative placeholders.
 - No component is validated for regulated use, and none replaces a qualified safety physician.
 
 ## Data and references
 
-ADE-Corpus-V2 (Gurulingappa et al., *J Biomed Inform* 2012) · BiomedBERT (Gu et al., *ACM Trans Comput Healthc* 2021; MIT licence) · openFDA FAERS · Naranjo et al., *Clin Pharmacol Ther* 1981 · WHO-UMC causality system · ICH E2A, E2D · Norén et al., *Stat Methods Med Res* 2013 · FDA DILI guidance 2009 (Hy's law) · Angelopoulos & Bates, arXiv:2107.07511.
+ADE-Corpus-V2 (Gurulingappa et al., *J Biomed Inform* 2012) · BiomedBERT (Gu et al., *ACM Trans Comput Healthc* 2021; MIT licence) · openFDA FAERS · Naranjo et al., *Clin Pharmacol Ther* 1981 · WHO-UMC causality system · ICH E2A, E2D · Norén et al., *Stat Methods Med Res* 2013 · FDA DILI guidance 2009 (Hy's law) · Angelopoulos & Bates, arXiv:2107.07511 · PubMed and MeSH 2025, courtesy of the U.S. National Library of Medicine (use does not imply NLM endorsement).

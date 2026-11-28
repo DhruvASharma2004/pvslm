@@ -84,3 +84,37 @@ False alarms on clean cases: 0. An edited record was detected by the SHA-256 che
 | Semaglutide / Nausea | 11,150 | 3.84 | 1.89 | True |
 
 Known label warnings used to check the statistics, not new signals. Counts are reports, not patients.
+
+## 7. Real-world test: published case reports (PubMed, 2021–2024)
+
+**Data.** 300 PubMed case reports published 2021–2024. 150 are indexed by NLM with a drug in the Chemicals and Drugs branch tagged *adverse effects* plus an event tagged *chemically induced* (drug-reaction reports); 150 are case reports with no adverse-effect, chemically-induced, poisoning or toxicity indexing. Labels come from NLM's MeSH indexers, not from the author. A fixed random 30% (90 reports) was used to choose the closing rule; the other 210 (109 reaction reports) were scored once. 0 abstract sentences appear in the ADE-Corpus-V2 training data. Only PMIDs and MeSH labels are stored in the repository (`benchmark/pubmed_testset.json`); the copyrighted abstracts are downloaded at run time. Raw output: `realworld.json`.
+
+| Measure (210 test reports) | Result |
+|---|---|
+| Reaction report detection, AUROC | 0.969 |
+| Reaction report detection, precision / recall / F1 (p > 0.5) | 0.96 / 0.89 / 0.92 |
+| Same, titles removed | F1 0.91 |
+| Document-level logistic model on top (fitted on tune split) | F1 0.92, no gain, not used |
+| Suspect drug found, matched to NLM's heading via MeSH (incl. drug class) | 86% (crude name match: 70%) |
+| Event coded to the same MeSH heading NLM chose | 82% |
+
+**Open coding.** Extracted drugs and events are mapped to MeSH 2025 (NLM, free to use) with `mesh_normalise.py`, including supplementary records for new drugs (pembrolizumab → *Antibodies, Monoclonal, Humanized*; pharmacological action *Immune Checkpoint Inhibitors*). MedDRA remains the regulatory standard and needs a licence; MeSH coding lets most reports proceed without the demo MedDRA subset.
+
+**Outcomes per report (default rule).**
+
+| True label | Closed as "not an ADE" | Sent to human review | Accepted automatically |
+|---|---|---|---|
+| Not a reaction report (101) | 90 | 7 | 4 |
+| Reaction report (109) | **7** | 23 | 79 |
+
+**Closing rule.** Missing a real reaction report is the costliest error, so the threshold for closing a report was chosen on the tune split only: the rule that closed the most non-reaction reports with zero missed reaction reports there (best sentence p < 0.05). On the test split it still missed 7 of 109 (6.4%). A stricter mode (`ModelAssistedEngine(strict=True)`, also requires that no drug was extracted) missed 3 of 109 and closed 73 of 101 non-reaction reports.
+
+| Rule | Tune: missed / closed | Test: missed / closed |
+|---|---|---|
+| p < 0.5 (previous behaviour) | 5/41 · 48/49 | 12/109 · 97/101 |
+| **p < 0.05 (default)** | 0/41 · 43/49 | **7/109 · 90/101** |
+| strict, p < 0.05 | 0/41 · 36/49 | 3/109 · 73/101 |
+
+**What the misses look like.** Of the 7 reports the default rule closed, two have debatable labels (one patient was explicitly "gadolinium-naïve"; one report is about surgery for dystonia). The rest are real misses where the narrative names a drug class or procedure rather than a drug (local anaesthetic spread, antiretroviral-associated ptosis, steroid-related haematoma, TNF inhibitor and malignancy). Drug extraction also misses abbreviations (ICIs, ICS) and COVID-19 vaccines, which post-date the training corpus. On the synthetic cases, SYN-003 (intracerebral haemorrhage on an anticoagulant) is now closed by the default rule; strict mode keeps it.
+
+**Caveat.** Published case reports are written to describe a reaction, so they are easier than spontaneous reports or company case narratives. This is the first test on real text, not a validation.

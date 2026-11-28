@@ -1,0 +1,2905 @@
+{
+ "source": "PubMed case reports 2021-2024, MeSH-indexed by NLM",
+ "positive_query": "\"case reports\"[pt] AND \"adverse effects\"[sh] AND \"chemically induced\"[sh] AND hasabstract AND english[la] AND 2021:2024[dp]",
+ "negative_query": "\"case reports\"[pt] AND hasabstract AND english[la] AND 2021:2024[dp] NOT \"adverse effects\"[sh] NOT \"chemically induced\"[sh] NOT \"poisoning\"[sh] NOT \"toxicity\"[sh] NOT \"drug-related side effects and adverse reactions\"[mh]",
+ "seed": 7,
+ "items": [
+  {
+   "pmid": "39368744",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "37930203",
+   "label": 1,
+   "mesh_drugs": [
+    "Alprazolam"
+   ],
+   "mesh_events": [
+    "Delirium"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "38336484",
+   "label": 1,
+   "mesh_drugs": [
+    "Primaquine"
+   ],
+   "mesh_events": [
+    "Methemoglobinemia"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "38311849",
+   "label": 1,
+   "mesh_drugs": [
+    "Naproxen"
+   ],
+   "mesh_events": [
+    "Reye Syndrome"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39106356",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39088142",
+   "label": 1,
+   "mesh_drugs": [
+    "Lidocaine",
+    "Anesthetics, Local"
+   ],
+   "mesh_events": [
+    "Seizures"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39811742",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39917868",
+   "label": 1,
+   "mesh_drugs": [
+    "Fingolimod Hydrochloride",
+    "Immunosuppressive Agents"
+   ],
+   "mesh_events": [
+    "Cryptococcosis",
+    "Choroiditis"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "37501199",
+   "label": 1,
+   "mesh_drugs": [
+    "Nifedipine"
+   ],
+   "mesh_events": [
+    "Tetany",
+    "Hypocalcemia"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "38561954",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39231671",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39689719",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "35037506",
+   "label": 1,
+   "mesh_drugs": [
+    "Anti-Inflammatory Agents, Non-Steroidal",
+    "Ketoprofen",
+    "Tromethamine"
+   ],
+   "mesh_events": [
+    "Skin Ulcer"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "37438165",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "37994013",
+   "label": 1,
+   "mesh_drugs": [
+    "Lanthanum"
+   ],
+   "mesh_events": [
+    "Hyperphosphatemia"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "36586471",
+   "label": 1,
+   "mesh_drugs": [
+    "Antipsychotic Agents"
+   ],
+   "mesh_events": [
+    "Autism Spectrum Disorder",
+    "Cerebral Palsy",
+    "Paralysis"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39652518",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39048368",
+   "label": 1,
+   "mesh_drugs": [
+    "Gemcitabine",
+    "Paclitaxel",
+    "Tegafur",
+    "Antimetabolites, Antineoplastic"
+   ],
+   "mesh_events": [
+    "Pneumonia",
+    "Hyperammonemia"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "40247969",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "36775665",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "37515355",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "38985380",
+   "label": 1,
+   "mesh_drugs": [
+    "Biological Products"
+   ],
+   "mesh_events": [
+    "Fanconi Syndrome"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "37384573",
+   "label": 1,
+   "mesh_drugs": [
+    "Denosumab"
+   ],
+   "mesh_events": [
+    "Hypocalcemia",
+    "Hypophosphatemia"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "37933002",
+   "label": 1,
+   "mesh_drugs": [
+    "Papillomavirus Vaccines"
+   ],
+   "mesh_events": [
+    "Isaacs Syndrome"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "38841300",
+   "label": 1,
+   "mesh_drugs": [
+    "Immune Checkpoint Inhibitors",
+    "Nivolumab",
+    "Ipilimumab"
+   ],
+   "mesh_events": [
+    "Diabetes Mellitus, Type 1"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "38214494",
+   "label": 1,
+   "mesh_drugs": [
+    "Dipeptidyl-Peptidase IV Inhibitors",
+    "Sitagliptin Phosphate"
+   ],
+   "mesh_events": [
+    "Pemphigoid, Bullous"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "38897945",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "35943957",
+   "label": 1,
+   "mesh_drugs": [
+    "Sertraline"
+   ],
+   "mesh_events": [
+    "Tics"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39297644",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39089402",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "37314119",
+   "label": 1,
+   "mesh_drugs": [
+    "Infliximab",
+    "Antibodies, Monoclonal"
+   ],
+   "mesh_events": [
+    "Colitis, Ulcerative",
+    "Psoriasis"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39644477",
+   "label": 1,
+   "mesh_drugs": [
+    "Minoxidil",
+    "Vasodilator Agents"
+   ],
+   "mesh_events": [
+    "Hypertrichosis",
+    "Alopecia"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "36935245",
+   "label": 1,
+   "mesh_drugs": [
+    "Rivaroxaban"
+   ],
+   "mesh_events": [
+    "Hemorrhage",
+    "Heart Arrest"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39652155",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "38877280",
+   "label": 1,
+   "mesh_drugs": [
+    "Antibodies, Monoclonal, Humanized",
+    "Immune Checkpoint Inhibitors"
+   ],
+   "mesh_events": [
+    "Lichen Planus",
+    "Carcinoma, Squamous Cell"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39597085",
+   "label": 1,
+   "mesh_drugs": [
+    "Abortifacient Agents, Nonsteroidal",
+    "Methotrexate"
+   ],
+   "mesh_events": [
+    "Pancytopenia"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39094581",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39722433",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39231663",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39703768",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "38502574",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "38872965",
+   "label": 1,
+   "mesh_drugs": [
+    "Etomidate"
+   ],
+   "mesh_events": [
+    "Hypokalemia"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39450164",
+   "label": 1,
+   "mesh_drugs": [
+    "Antibodies, Monoclonal, Humanized",
+    "Immune Checkpoint Inhibitors"
+   ],
+   "mesh_events": [
+    "Diabetic Ketoacidosis"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39037717",
+   "label": 1,
+   "mesh_drugs": [
+    "Imidazoles",
+    "Oximes",
+    "Pyrimidinones",
+    "Pyridones"
+   ],
+   "mesh_events": [
+    "Lymphohistiocytosis, Hemophagocytic"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "38681104",
+   "label": 1,
+   "mesh_drugs": [
+    "COVID-19 Vaccines"
+   ],
+   "mesh_events": [
+    "Polyradiculoneuropathy, Chronic Inflammatory Demyelinating"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "36722392",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "38451541",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "38842408",
+   "label": 1,
+   "mesh_drugs": [
+    "Trazodone"
+   ],
+   "mesh_events": [
+    "Blister",
+    "Coma"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "37743776",
+   "label": 1,
+   "mesh_drugs": [
+    "Vancomycin",
+    "Anti-Bacterial Agents"
+   ],
+   "mesh_events": [
+    "Peritonitis"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "37431670",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "38466152",
+   "label": 1,
+   "mesh_drugs": [
+    "Aromatase Inhibitors"
+   ],
+   "mesh_events": [
+    "Joint Instability",
+    "Tendon Injuries"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "36624210",
+   "label": 1,
+   "mesh_drugs": [
+    "Bevacizumab",
+    "Angiogenesis Inhibitors"
+   ],
+   "mesh_events": [
+    "Ulcer",
+    "Varicose Ulcer"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "38636321",
+   "label": 1,
+   "mesh_drugs": [
+    "Anticoagulants",
+    "Antithrombins",
+    "Heparin",
+    "Peptide Fragments",
+    "Recombinant Proteins"
+   ],
+   "mesh_events": [
+    "Thrombocytopenia"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39544274",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "38494929",
+   "label": 1,
+   "mesh_drugs": [
+    "Hydroxychloroquine",
+    "Azathioprine",
+    "Antirheumatic Agents",
+    "Immunosuppressive Agents"
+   ],
+   "mesh_events": [
+    "Lupus Erythematosus, Systemic",
+    "Erythema Multiforme"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "37872769",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "37957092",
+   "label": 1,
+   "mesh_drugs": [
+    "Fluoxetine"
+   ],
+   "mesh_events": [
+    "Seizures"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39250693",
+   "label": 1,
+   "mesh_drugs": [
+    "Pyrimidinones",
+    "Pyridones",
+    "Imidazoles",
+    "Oximes"
+   ],
+   "mesh_events": [
+    "Uveomeningoencephalitic Syndrome",
+    "Uveitis"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "40755475",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39291492",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "40385673",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39428527",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39665222",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39349897",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39696784",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39085475",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39434174",
+   "label": 1,
+   "mesh_drugs": [
+    "Antitubercular Agents",
+    "Ethambutol",
+    "Pyrazinamide",
+    "Isoniazid",
+    "Rifampin"
+   ],
+   "mesh_events": [
+    "Intestinal Obstruction"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39557402",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39601993",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "38098118",
+   "label": 1,
+   "mesh_drugs": [
+    "COVID-19 Vaccines"
+   ],
+   "mesh_events": [
+    "Thyroiditis"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39544261",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "40521319",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39079171",
+   "label": 1,
+   "mesh_drugs": [
+    "Antineoplastic Agents, Immunological",
+    "Rituximab"
+   ],
+   "mesh_events": [
+    "Vasculitis, Leukocytoclastic, Cutaneous"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39383512",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "37608729",
+   "label": 1,
+   "mesh_drugs": [
+    "COVID-19 Vaccines",
+    "BNT162 Vaccine"
+   ],
+   "mesh_events": [
+    "Graves Disease"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39283014",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "40390939",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "40657172",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "36919575",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "38658458",
+   "label": 1,
+   "mesh_drugs": [
+    "Quinazolines",
+    "Bisoprolol",
+    "Platelet Aggregation Inhibitors"
+   ],
+   "mesh_events": [
+    "Kidney Tubular Necrosis, Acute"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39353830",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "37981758",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "40144603",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39522997",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "39295461",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "38500192",
+   "label": 1,
+   "mesh_drugs": [
+    "Cannabinoids"
+   ],
+   "mesh_events": [
+    "Vomiting"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "39638937",
+   "label": 1,
+   "mesh_drugs": [
+    "Tacrolimus",
+    "Azathioprine",
+    "Immunosuppressive Agents"
+   ],
+   "mesh_events": [
+    "Lymphoma, Large B-Cell, Diffuse",
+    "Stomach Neoplasms",
+    "Duodenal Neoplasms"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "36745208",
+   "label": 1,
+   "mesh_drugs": [
+    "Dermal Fillers",
+    "Hyaluronic Acid"
+   ],
+   "mesh_events": [
+    "Pulmonary Embolism"
+   ],
+   "split": "tune"
+  },
+  {
+   "pmid": "37599376",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "40485795",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "tune"
+  },
+  {
+   "pmid": "36977328",
+   "label": 1,
+   "mesh_drugs": [
+    "Methotrexate",
+    "Vemurafenib",
+    "Antimetabolites, Antineoplastic",
+    "Antineoplastic Agents"
+   ],
+   "mesh_events": [
+    "Uveitis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "36250423",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38501631",
+   "label": 1,
+   "mesh_drugs": [
+    "Paclitaxel",
+    "Taxoids"
+   ],
+   "mesh_events": [
+    "Onycholysis",
+    "Breast Neoplasms"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39462595",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37837370",
+   "label": 1,
+   "mesh_drugs": [
+    "Antineoplastic Agents, Immunological",
+    "Immune Checkpoint Inhibitors",
+    "Nivolumab"
+   ],
+   "mesh_events": [
+    "Lambert-Eaton Myasthenic Syndrome"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39530431",
+   "label": 1,
+   "mesh_drugs": [
+    "Antibodies, Monoclonal",
+    "Antibodies, Monoclonal, Humanized",
+    "Antineoplastic Agents"
+   ],
+   "mesh_events": [
+    "Atypical Hemolytic Uremic Syndrome"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40475171",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "36750296",
+   "label": 1,
+   "mesh_drugs": [
+    "Nitrous Oxide"
+   ],
+   "mesh_events": [
+    "Spinal Cord Diseases"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38041226",
+   "label": 1,
+   "mesh_drugs": [
+    "Adrenergic alpha-Agonists",
+    "Midodrine"
+   ],
+   "mesh_events": [
+    "Hypotension, Orthostatic"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "36437812",
+   "label": 1,
+   "mesh_drugs": [
+    "COVID-19 Vaccines"
+   ],
+   "mesh_events": [
+    "Lymphoma",
+    "Lymphomatoid Papulosis",
+    "Skin Neoplasms"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38345991",
+   "label": 1,
+   "mesh_drugs": [
+    "Lamotrigine",
+    "Anticonvulsants"
+   ],
+   "mesh_events": [
+    "Lymphohistiocytosis, Hemophagocytic"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "32563229",
+   "label": 1,
+   "mesh_drugs": [
+    "Epoetin Alfa",
+    "Darbepoetin alfa",
+    "Hematinics",
+    "Recombinant Proteins"
+   ],
+   "mesh_events": [
+    "Anemia",
+    "Pruritus"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39787338",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39424129",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37632333",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38129899",
+   "label": 1,
+   "mesh_drugs": [
+    "Methotrexate"
+   ],
+   "mesh_events": [
+    "Lymphoproliferative Disorders"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39690497",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38115308",
+   "label": 1,
+   "mesh_drugs": [
+    "Cetuximab"
+   ],
+   "mesh_events": [
+    "Lung Diseases, Interstitial"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40144601",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39623287",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39222127",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39552464",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39933065",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "40177004",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38717744",
+   "label": 1,
+   "mesh_drugs": [
+    "Antibodies, Monoclonal, Humanized",
+    "Antineoplastic Agents, Immunological",
+    "Immune Checkpoint Inhibitors"
+   ],
+   "mesh_events": [
+    "Hypertension, Pulmonary"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40365155",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39787433",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "36935105",
+   "label": 1,
+   "mesh_drugs": [
+    "Potassium Compounds"
+   ],
+   "mesh_events": [
+    "Exanthema"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38184107",
+   "label": 1,
+   "mesh_drugs": [
+    "Ritonavir",
+    "Alanine"
+   ],
+   "mesh_events": [
+    "Acalculous Cholecystitis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "37319353",
+   "label": 1,
+   "mesh_drugs": [
+    "Fluoroquinolones",
+    "Anti-Bacterial Agents"
+   ],
+   "mesh_events": [
+    "Seizures"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38963120",
+   "label": 1,
+   "mesh_drugs": [
+    "Mesalamine",
+    "Anti-Inflammatory Agents, Non-Steroidal"
+   ],
+   "mesh_events": [
+    "Myocarditis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39727108",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39068595",
+   "label": 1,
+   "mesh_drugs": [
+    "Cefepime",
+    "Anti-Bacterial Agents",
+    "Cephalosporins"
+   ],
+   "mesh_events": [
+    "Brain Diseases"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38270186",
+   "label": 1,
+   "mesh_drugs": [
+    "Fibrinolytic Agents",
+    "Tissue Plasminogen Activator"
+   ],
+   "mesh_events": [
+    "Angioedema"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "37652406",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39710607",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39034335",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39078429",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39652161",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38380623",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39513639",
+   "label": 1,
+   "mesh_drugs": [
+    "Adrenal Cortex Hormones",
+    "Anti-Asthmatic Agents"
+   ],
+   "mesh_events": [
+    "Cushing Syndrome"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39648230",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39425823",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39659186",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37604747",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39545214",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39539147",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39629746",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38719253",
+   "label": 1,
+   "mesh_drugs": [
+    "Pyridones",
+    "Pyrimidinones",
+    "Imidazoles",
+    "Oximes",
+    "Protein Kinase Inhibitors",
+    "Methotrexate"
+   ],
+   "mesh_events": [
+    "Vasculitis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38428837",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38727413",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39604553",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39563083",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38858093",
+   "label": 1,
+   "mesh_drugs": [
+    "Antibodies, Monoclonal, Humanized"
+   ],
+   "mesh_events": [
+    "Granuloma, Pyogenic",
+    "Nail Diseases"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39143758",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38172886",
+   "label": 1,
+   "mesh_drugs": [
+    "Toremifene"
+   ],
+   "mesh_events": [
+    "Breast Neoplasms",
+    "Thrombosis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38350702",
+   "label": 1,
+   "mesh_drugs": [
+    "Gadolinium",
+    "Contrast Media"
+   ],
+   "mesh_events": [
+    "Nephrogenic Fibrosing Dermopathy",
+    "Calciphylaxis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38864768",
+   "label": 1,
+   "mesh_drugs": [
+    "Povidone-Iodine",
+    "Anti-Infective Agents, Local",
+    "Epinephrine",
+    "Ophthalmic Solutions"
+   ],
+   "mesh_events": [
+    "Anaphylaxis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39226130",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39177466",
+   "label": 1,
+   "mesh_drugs": [
+    "Methotrexate",
+    "Morphine",
+    "Analgesics, Opioid",
+    "Antirheumatic Agents"
+   ],
+   "mesh_events": [
+    "Stomatitis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40525166",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38640292",
+   "label": 1,
+   "mesh_drugs": [
+    "Photosensitizing Agents"
+   ],
+   "mesh_events": [
+    "Central Serous Chorioretinopathy"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "32536259",
+   "label": 1,
+   "mesh_drugs": [
+    "Granulocyte Colony-Stimulating Factor"
+   ],
+   "mesh_events": [
+    "Vasculitis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39582804",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37222131",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39367921",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "36950926",
+   "label": 1,
+   "mesh_drugs": [
+    "Antipsychotic Agents"
+   ],
+   "mesh_events": [
+    "Torticollis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39192668",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39134332",
+   "label": 1,
+   "mesh_drugs": [
+    "Antibodies, Monoclonal"
+   ],
+   "mesh_events": [
+    "Alopecia"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "37435072",
+   "label": 1,
+   "mesh_drugs": [
+    "Ipilimumab"
+   ],
+   "mesh_events": [
+    "Colitis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39489674",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38703038",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "36949518",
+   "label": 1,
+   "mesh_drugs": [
+    "Vitamin K"
+   ],
+   "mesh_events": [
+    "Blood Coagulation Disorders",
+    "Hemorrhage"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39292377",
+   "label": 1,
+   "mesh_drugs": [
+    "Antibodies, Monoclonal",
+    "Lenalidomide"
+   ],
+   "mesh_events": [
+    "Hemorrhage"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "37596098",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39123151",
+   "label": 1,
+   "mesh_drugs": [
+    "Dexmedetomidine",
+    "Hypnotics and Sedatives",
+    "Propofol"
+   ],
+   "mesh_events": [
+    "Delirium"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39327941",
+   "label": 1,
+   "mesh_drugs": [
+    "Angiogenesis Inhibitors",
+    "Antibodies, Monoclonal, Humanized"
+   ],
+   "mesh_events": [
+    "Retinal Perforations"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39647836",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38613637",
+   "label": 1,
+   "mesh_drugs": [
+    "Bone Density Conservation Agents"
+   ],
+   "mesh_events": [
+    "Hypercalcemia"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38035682",
+   "label": 1,
+   "mesh_drugs": [
+    "Valproic Acid"
+   ],
+   "mesh_events": [
+    "Hyperammonemia",
+    "Brain Diseases"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39109534",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "40365145",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39475668",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38416306",
+   "label": 1,
+   "mesh_drugs": [
+    "Cocaine"
+   ],
+   "mesh_events": [
+    "Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39668186",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39590170",
+   "label": 1,
+   "mesh_drugs": [
+    "Antibodies, Monoclonal, Humanized",
+    "Immune Checkpoint Inhibitors",
+    "Antineoplastic Agents, Immunological"
+   ],
+   "mesh_events": [
+    "Sarcoidosis",
+    "Paraneoplastic Syndromes"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "36998215",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38031416",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39369404",
+   "label": 1,
+   "mesh_drugs": [
+    "Levamisole",
+    "Adjuvants, Immunologic"
+   ],
+   "mesh_events": [
+    "Agranulocytosis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "36734092",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39436766",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39533758",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39275843",
+   "label": 1,
+   "mesh_drugs": [
+    "Aromatase Inhibitors",
+    "Nitriles",
+    "Triazoles",
+    "Antineoplastic Agents"
+   ],
+   "mesh_events": [
+    "Heart Failure"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39692141",
+   "label": 1,
+   "mesh_drugs": [
+    "Nitric Acid"
+   ],
+   "mesh_events": [
+    "Methemoglobinemia"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "37461320",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39034999",
+   "label": 1,
+   "mesh_drugs": [
+    "Antibodies, Monoclonal, Humanized",
+    "Antineoplastic Agents, Immunological",
+    "Immune Checkpoint Inhibitors"
+   ],
+   "mesh_events": [
+    "Cystitis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "36949509",
+   "label": 1,
+   "mesh_drugs": [
+    "Alendronate"
+   ],
+   "mesh_events": [
+    "Fractures, Stress"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39168616",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38777710",
+   "label": 1,
+   "mesh_drugs": [
+    "Imatinib Mesylate",
+    "Antineoplastic Agents"
+   ],
+   "mesh_events": [
+    "Mouth Diseases"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38808926",
+   "label": 1,
+   "mesh_drugs": [
+    "Leuprolide"
+   ],
+   "mesh_events": [
+    "Puberty, Precocious"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39097170",
+   "label": 1,
+   "mesh_drugs": [
+    "Clarithromycin",
+    "Rifampin",
+    "Anti-Bacterial Agents"
+   ],
+   "mesh_events": [
+    "Hypoglycemia"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38965163",
+   "label": 1,
+   "mesh_drugs": [
+    "Central Nervous System Stimulants",
+    "Hypoglycemic Agents",
+    "Methamphetamine"
+   ],
+   "mesh_events": [
+    "Seizures",
+    "Unconsciousness"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38742325",
+   "label": 1,
+   "mesh_drugs": [
+    "Tigecycline",
+    "Anti-Bacterial Agents",
+    "Minocycline"
+   ],
+   "mesh_events": [
+    "Fatty Liver"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38336610",
+   "label": 1,
+   "mesh_drugs": [
+    "Nivolumab",
+    "Ipilimumab",
+    "Immune Checkpoint Inhibitors",
+    "Antineoplastic Agents, Immunological"
+   ],
+   "mesh_events": [
+    "Nephrotic Syndrome",
+    "Acute Kidney Injury",
+    "Nephritis, Interstitial"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38853685",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39585082",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "35880773",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37794556",
+   "label": 1,
+   "mesh_drugs": [
+    "Polymyxin B",
+    "Anti-Bacterial Agents"
+   ],
+   "mesh_events": [
+    "Hyperpigmentation"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39877423",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39730129",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37101053",
+   "label": 1,
+   "mesh_drugs": [
+    "Indoles"
+   ],
+   "mesh_events": [
+    "Thrombotic Microangiopathies",
+    "Proteinuria"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "37517923",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38417937",
+   "label": 1,
+   "mesh_drugs": [
+    "Mercaptopurine",
+    "Adrenal Cortex Hormones"
+   ],
+   "mesh_events": [
+    "Sweet Syndrome"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39523001",
+   "label": 1,
+   "mesh_drugs": [
+    "COVID-19 Vaccines"
+   ],
+   "mesh_events": [
+    "Colitis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39950626",
+   "label": 1,
+   "mesh_drugs": [
+    "Fluorouracil",
+    "Leucovorin",
+    "Organoplatinum Compounds"
+   ],
+   "mesh_events": [
+    "Hypocalcemia",
+    "Hypokalemia"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40740178",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37060029",
+   "label": 1,
+   "mesh_drugs": [
+    "Immune Checkpoint Inhibitors"
+   ],
+   "mesh_events": [
+    "Myocarditis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38939119",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "40463607",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38205655",
+   "label": 1,
+   "mesh_drugs": [
+    "Phosphates"
+   ],
+   "mesh_events": [
+    "Hypocalcemia",
+    "Hypernatremia",
+    "Dog Diseases"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39137934",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38432962",
+   "label": 1,
+   "mesh_drugs": [
+    "Anti-Bacterial Agents",
+    "Fluoroquinolones"
+   ],
+   "mesh_events": [
+    "Nephritis, Interstitial"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38153027",
+   "label": 1,
+   "mesh_drugs": [
+    "Heparin"
+   ],
+   "mesh_events": [
+    "Thrombocytopenia",
+    "Thrombosis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38690618",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37442750",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37820052",
+   "label": 1,
+   "mesh_drugs": [
+    "Botulinum Toxins, Type A",
+    "Neuromuscular Agents"
+   ],
+   "mesh_events": [
+    "Bruxism",
+    "Velopharyngeal Insufficiency"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40144609",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39058404",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "40525147",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38836951",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39503745",
+   "label": 1,
+   "mesh_drugs": [
+    "Anticonvulsants",
+    "Valproic Acid"
+   ],
+   "mesh_events": [
+    "Brain Diseases",
+    "Hyperammonemia"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "37495484",
+   "label": 1,
+   "mesh_drugs": [
+    "Immunosuppressive Agents",
+    "Tacrolimus"
+   ],
+   "mesh_events": [
+    "Essential Tremor"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38961587",
+   "label": 1,
+   "mesh_drugs": [
+    "Infliximab"
+   ],
+   "mesh_events": [
+    "Osteonecrosis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38423579",
+   "label": 1,
+   "mesh_drugs": [
+    "Anti-Bacterial Agents",
+    "Ciprofloxacin",
+    "Nitrofurantoin"
+   ],
+   "mesh_events": [
+    "Pancytopenia"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38977467",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37085406",
+   "label": 1,
+   "mesh_drugs": [
+    "Ondansetron",
+    "Antiemetics"
+   ],
+   "mesh_events": [
+    "Torsades de Pointes",
+    "Heart Arrest"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40525199",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37291905",
+   "label": 1,
+   "mesh_drugs": [
+    "Azacitidine"
+   ],
+   "mesh_events": [
+    "Arthritis, Reactive"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39603639",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39690785",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37451842",
+   "label": 1,
+   "mesh_drugs": [
+    "Hydroxymethylglutaryl-CoA Reductase Inhibitors",
+    "Rosuvastatin Calcium"
+   ],
+   "mesh_events": [
+    "Rhabdomyolysis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39110127",
+   "label": 1,
+   "mesh_drugs": [
+    "Metronidazole",
+    "Anti-Infective Agents"
+   ],
+   "mesh_events": [
+    "Brain Diseases"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38817686",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39703758",
+   "label": 1,
+   "mesh_drugs": [
+    "Anti-Bacterial Agents",
+    "Ceftriaxone"
+   ],
+   "mesh_events": [
+    "Anemia, Hemolytic"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39811747",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39672468",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39723723",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39054800",
+   "label": 1,
+   "mesh_drugs": [
+    "Calcium Channel Blockers",
+    "Cinnarizine",
+    "Flunarizine"
+   ],
+   "mesh_events": [
+    "Parkinson Disease, Secondary",
+    "Parkinsonian Disorders"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39266966",
+   "label": 1,
+   "mesh_drugs": [
+    "Anticoagulants"
+   ],
+   "mesh_events": [
+    "Acute Kidney Injury",
+    "Blood Coagulation Disorders"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38942715",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37158333",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38072405",
+   "label": 1,
+   "mesh_drugs": [
+    "Heparin",
+    "Anticoagulants"
+   ],
+   "mesh_events": [
+    "Thrombocytopenia",
+    "Anaphylaxis",
+    "Acute Kidney Injury"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39788496",
+   "label": 1,
+   "mesh_drugs": [
+    "Immune Checkpoint Inhibitors"
+   ],
+   "mesh_events": [
+    "Hypophysitis",
+    "Hyponatremia",
+    "Adrenal Insufficiency"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38285742",
+   "label": 1,
+   "mesh_drugs": [
+    "Leuprolide",
+    "Antineoplastic Agents, Hormonal",
+    "Androgen Antagonists"
+   ],
+   "mesh_events": [
+    "Pituitary Apoplexy"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39419092",
+   "label": 1,
+   "mesh_drugs": [
+    "Thiohydantoins"
+   ],
+   "mesh_events": [
+    "Hypothyroidism"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "35666356",
+   "label": 1,
+   "mesh_drugs": [
+    "Oxaliplatin",
+    "Antineoplastic Agents"
+   ],
+   "mesh_events": [
+    "Hepatic Veno-Occlusive Disease"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38441995",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "36628492",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37401805",
+   "label": 1,
+   "mesh_drugs": [
+    "Azathioprine"
+   ],
+   "mesh_events": [
+    "Sweet Syndrome"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38198605",
+   "label": 1,
+   "mesh_drugs": [
+    "Prostaglandins, Synthetic"
+   ],
+   "mesh_events": [
+    "Retinal Perforations",
+    "Macular Edema"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38717831",
+   "label": 1,
+   "mesh_drugs": [
+    "Dexmedetomidine",
+    "Hypnotics and Sedatives"
+   ],
+   "mesh_events": [
+    "Vomiting",
+    "Cat Diseases"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39721124",
+   "label": 1,
+   "mesh_drugs": [
+    "Anti-Retroviral Agents"
+   ],
+   "mesh_events": [
+    "Blepharoptosis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39655631",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "35531871",
+   "label": 1,
+   "mesh_drugs": [
+    "Lithium Compounds"
+   ],
+   "mesh_events": [
+    "Diabetes Insipidus, Nephrogenic"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "36460460",
+   "label": 1,
+   "mesh_drugs": [
+    "Fluvoxamine"
+   ],
+   "mesh_events": [
+    "Obsessive-Compulsive Disorder",
+    "Rhabdomyolysis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38745660",
+   "label": 1,
+   "mesh_drugs": [
+    "Imatinib Mesylate",
+    "Antineoplastic Agents"
+   ],
+   "mesh_events": [
+    "Dermatomyositis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38230957",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37259072",
+   "label": 1,
+   "mesh_drugs": [
+    "Contrast Media"
+   ],
+   "mesh_events": [
+    "Brain Diseases"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38277537",
+   "label": 1,
+   "mesh_drugs": [
+    "Ibuprofen",
+    "Delayed-Action Preparations"
+   ],
+   "mesh_events": [
+    "Liver Failure"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40182474",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39727084",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37540811",
+   "label": 1,
+   "mesh_drugs": [
+    "Dexmedetomidine",
+    "Hypnotics and Sedatives"
+   ],
+   "mesh_events": [
+    "Sinus Arrest, Cardiac"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38710370",
+   "label": 1,
+   "mesh_drugs": [
+    "Ciprofloxacin",
+    "Anti-Bacterial Agents"
+   ],
+   "mesh_events": [
+    "Corneal Diseases"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38385422",
+   "label": 1,
+   "mesh_drugs": [
+    "Tacrolimus",
+    "Immunosuppressive Agents"
+   ],
+   "mesh_events": [
+    "Cholestasis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39058625",
+   "label": 1,
+   "mesh_drugs": [
+    "Vasoconstrictor Agents"
+   ],
+   "mesh_events": [
+    "Gangrene"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38955457",
+   "label": 1,
+   "mesh_drugs": [
+    "Dermal Fillers",
+    "Durapatite",
+    "Hyaluronic Acid",
+    "Polyesters"
+   ],
+   "mesh_events": [
+    "Ischemia"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39223966",
+   "label": 1,
+   "mesh_drugs": [
+    "Etoposide",
+    "Cisplatin"
+   ],
+   "mesh_events": [
+    "Heart Arrest"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "37602749",
+   "label": 1,
+   "mesh_drugs": [
+    "Tumor Necrosis Factor Inhibitors",
+    "Antirheumatic Agents"
+   ],
+   "mesh_events": [
+    "Neoplasms"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39692771",
+   "label": 1,
+   "mesh_drugs": [
+    "Adalimumab",
+    "Antibodies, Monoclonal, Humanized",
+    "Antirheumatic Agents",
+    "Etanercept"
+   ],
+   "mesh_events": [
+    "Heart Failure"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39698972",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39395033",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37700598",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37501386",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "36802325",
+   "label": 1,
+   "mesh_drugs": [
+    "Tacrolimus",
+    "Granulocyte Colony-Stimulating Factor"
+   ],
+   "mesh_events": [
+    "Neutropenia"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40529963",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38529718",
+   "label": 1,
+   "mesh_drugs": [
+    "Antimanic Agents",
+    "Lithium Compounds"
+   ],
+   "mesh_events": [
+    "Polyhydramnios",
+    "Pregnancy Complications",
+    "Diabetes Insipidus, Nephrogenic"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38008449",
+   "label": 1,
+   "mesh_drugs": [
+    "Anticoagulants",
+    "Adrenal Cortex Hormones"
+   ],
+   "mesh_events": [
+    "Hematoma"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39261067",
+   "label": 1,
+   "mesh_drugs": [
+    "Tiopronin"
+   ],
+   "mesh_events": [
+    "Glomerulonephritis, Membranous",
+    "Nephrotic Syndrome"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "36474454",
+   "label": 1,
+   "mesh_drugs": [
+    "4-Aminopyridine"
+   ],
+   "mesh_events": [
+    "Status Epilepticus"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38367991",
+   "label": 1,
+   "mesh_drugs": [
+    "Nivolumab"
+   ],
+   "mesh_events": [
+    "Meningitis, Aseptic"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "34602002",
+   "label": 1,
+   "mesh_drugs": [
+    "Etanercept"
+   ],
+   "mesh_events": [
+    "Granuloma"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39566982",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38958292",
+   "label": 1,
+   "mesh_drugs": [
+    "Anesthetics, Local"
+   ],
+   "mesh_events": [
+    "Horner Syndrome"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40179843",
+   "label": 1,
+   "mesh_drugs": [
+    "Contrast Media"
+   ],
+   "mesh_events": [
+    "Sialadenitis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39711451",
+   "label": 1,
+   "mesh_drugs": [
+    "Sugammadex",
+    "Atropine",
+    "Neuromuscular Nondepolarizing Agents"
+   ],
+   "mesh_events": [
+    "Bradycardia",
+    "Sinus Arrest, Cardiac"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40697685",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "40291768",
+   "label": 1,
+   "mesh_drugs": [
+    "Methimazole",
+    "Antithyroid Agents"
+   ],
+   "mesh_events": [
+    "Parotitis"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "38032142",
+   "label": 1,
+   "mesh_drugs": [
+    "Antiviral Agents"
+   ],
+   "mesh_events": [
+    "Fanconi Syndrome",
+    "Hypophosphatemia",
+    "Glycosuria"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39673627",
+   "label": 1,
+   "mesh_drugs": [
+    "Maltose",
+    "Ferric Compounds"
+   ],
+   "mesh_events": [
+    "Osteomalacia",
+    "Hypophosphatemia"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "37120321",
+   "label": 1,
+   "mesh_drugs": [
+    "Tacrolimus"
+   ],
+   "mesh_events": [
+    "Vasospasm, Intracranial",
+    "Posterior Leukoencephalopathy Syndrome"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39664167",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39656382",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39731697",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39692828",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38609762",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "37321232",
+   "label": 1,
+   "mesh_drugs": [
+    "Pentosan Sulfuric Polyester"
+   ],
+   "mesh_events": [
+    "Retinal Perforations",
+    "Retinal Diseases"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "40365152",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "39428535",
+   "label": 1,
+   "mesh_drugs": [
+    "Trastuzumab",
+    "Antineoplastic Agents, Immunological"
+   ],
+   "mesh_events": [
+    "Ventricular Dysfunction, Left"
+   ],
+   "split": "test"
+  },
+  {
+   "pmid": "39295638",
+   "label": 0,
+   "mesh_drugs": [],
+   "mesh_events": [],
+   "split": "test"
+  },
+  {
+   "pmid": "38233180",
+   "label": 1,
+   "mesh_drugs": [
+    "Ceftazidime",
+    "Anti-Bacterial Agents",
+    "Vancomycin"
+   ],
+   "mesh_events": [
+    "Acute Kidney Injury"
+   ],
+   "split": "test"
+  }
+ ]
+}

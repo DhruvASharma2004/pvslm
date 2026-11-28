@@ -1,0 +1,206 @@
+{
+ "data": "PubMed case reports 2021-2024, labels from NLM MeSH indexing",
+ "n_test": 210,
+ "n_test_positive": 109,
+ "n_tune": 90,
+ "training_sentence_overlap": 0,
+ "detection_sentence_max": {
+  "auroc": 0.969,
+  "precision": 0.96,
+  "recall": 0.89,
+  "f1": 0.924
+ },
+ "detection_document_model": {
+  "auroc": 0.978,
+  "precision": 0.951,
+  "recall": 0.89,
+  "f1": 0.919,
+  "features": [
+   "max sentence p",
+   "mean of top-2 p",
+   "share of sentences p>0.5",
+   "drug and effect both extracted"
+  ],
+  "coefficients": [
+   2.081,
+   1.915,
+   0.603,
+   1.682
+  ]
+ },
+ "suspect_drug_recall": 0.697,
+ "event_recall_lenient": 0.826,
+ "suspect_drug_recall_mesh": 0.862,
+ "event_mesh_exact": 0.817,
+ "event_mesh_related": 0.826,
+ "outcomes_by_true_label": {
+  "not_ade_reports": {
+   "not_ade": 90,
+   "ade_review": 7,
+   "ade_auto": 4
+  },
+  "ade_reports": {
+   "not_ade": 7,
+   "ade_review": 23,
+   "ade_auto": 79
+  }
+ },
+ "closing_rules": {
+  "default p<0.5": {
+   "tune": {
+    "missed_ade": "5/41",
+    "non_ade_closed": "48/49"
+   },
+   "test": {
+    "missed_ade": "12/109",
+    "non_ade_closed": "97/101"
+   }
+  },
+  "default p<0.2": {
+   "tune": {
+    "missed_ade": "2/41",
+    "non_ade_closed": "47/49"
+   },
+   "test": {
+    "missed_ade": "10/109",
+    "non_ade_closed": "95/101"
+   }
+  },
+  "default p<0.05": {
+   "tune": {
+    "missed_ade": "0/41",
+    "non_ade_closed": "43/49"
+   },
+   "test": {
+    "missed_ade": "7/109",
+    "non_ade_closed": "90/101"
+   }
+  },
+  "strict p<0.5": {
+   "tune": {
+    "missed_ade": "0/41",
+    "non_ade_closed": "38/49"
+   },
+   "test": {
+    "missed_ade": "4/109",
+    "non_ade_closed": "75/101"
+   }
+  },
+  "strict p<0.2": {
+   "tune": {
+    "missed_ade": "0/41",
+    "non_ade_closed": "38/49"
+   },
+   "test": {
+    "missed_ade": "3/109",
+    "non_ade_closed": "74/101"
+   }
+  },
+  "strict p<0.05": {
+   "tune": {
+    "missed_ade": "0/41",
+    "non_ade_closed": "36/49"
+   },
+   "test": {
+    "missed_ade": "3/109",
+    "non_ade_closed": "73/101"
+   }
+  }
+ },
+ "closing_rule_selected": "default p<0.05 (zero missed ADE on tune, most closures)",
+ "routed_to_human_share": 0.143,
+ "mesh_release": 2025,
+ "misses_examples": [
+  {
+   "pmid": "36437812",
+   "mesh_drugs": [
+    "COVID-19 Vaccines"
+   ],
+   "extracted_drugs": [
+    "COVID-19",
+    "SARS-CoV-2"
+   ]
+  },
+  {
+   "pmid": "36935105",
+   "mesh_drugs": [
+    "Potassium Compounds"
+   ],
+   "extracted_drugs": [
+    "persulfates",
+    "potassium peroxymonopersulfate",
+    "PPMS"
+   ]
+  },
+  {
+   "pmid": "39513639",
+   "mesh_drugs": [
+    "Adrenal Cortex Hormones",
+    "Anti-Asthmatic Agents"
+   ],
+   "extracted_drugs": [
+    "ICS",
+    "INCS"
+   ]
+  },
+  {
+   "pmid": "38350702",
+   "mesh_drugs": [
+    "Gadolinium",
+    "Contrast Media"
+   ],
+   "extracted_drugs": [
+    "thiosulfate"
+   ]
+  },
+  {
+   "pmid": "38640292",
+   "mesh_drugs": [
+    "Photosensitizing Agents"
+   ],
+   "extracted_drugs": []
+  },
+  {
+   "pmid": "39523001",
+   "mesh_drugs": [
+    "COVID-19 Vaccines"
+   ],
+   "extracted_drugs": [
+    "COVID-19"
+   ]
+  },
+  {
+   "pmid": "37060029",
+   "mesh_drugs": [
+    "Immune Checkpoint Inhibitors"
+   ],
+   "extracted_drugs": [
+    "ICIs"
+   ]
+  },
+  {
+   "pmid": "39788496",
+   "mesh_drugs": [
+    "Immune Checkpoint Inhibitors"
+   ],
+   "extracted_drugs": []
+  },
+  {
+   "pmid": "38198605",
+   "mesh_drugs": [
+    "Prostaglandins, Synthetic"
+   ],
+   "extracted_drugs": [
+    "Prostaglandin",
+    "PGA"
+   ]
+  },
+  {
+   "pmid": "39721124",
+   "mesh_drugs": [
+    "Anti-Retroviral Agents"
+   ],
+   "extracted_drugs": []
+  }
+ ]
+}
