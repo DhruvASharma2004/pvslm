@@ -200,7 +200,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         </g>
         <g>
           <rect x="175" y="70" width="130" height="80" rx="18" fill="#1A1435" stroke="#7C5CFF" stroke-width="2"/>
-          <text x="240" y="100" fill="#F1EEFF" font-size="17" font-weight="700">1 · Read</text><text x="240" y="120" fill="#A49CC7" font-size="12">BiomedBERT finds</text><text x="240" y="136" fill="#A49CC7" font-size="12">drug + effect</text>
+          <text x="240" y="100" fill="#F1EEFF" font-size="17" font-weight="700">1 · Read</text><text x="240" y="120" fill="#A49CC7" font-size="12">BiomedBERT + MeSH</text><text x="240" y="136" fill="#A49CC7" font-size="12">find drug + effect</text>
         </g>
         <g>
           <rect x="335" y="70" width="130" height="80" rx="18" fill="#1A1435" stroke="#7C5CFF" stroke-width="2"/>
@@ -254,14 +254,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="stat"><div class="v">96<small>%</small></div><div class="d">Coverage of the uncertainty check, with 2–7% of sentences sent to a human.</div></div>
     <div class="stat"><div class="v">5/5</div><div class="d">Known FDA label warnings recovered from FAERS.</div></div>
   </div>
-  <div class="kick mono" style="margin-top:48px">Real-world test · 210 published case reports</div>
+  <div class="kick mono" style="margin-top:48px">Real-world test · 210 published case reports · open-licence models</div>
   <h2 style="font-size:clamp(26px,3.2vw,40px)">Then on real clinical writing.</h2>
-  <p class="sub">PubMed case reports from 2021–2024, labelled by the National Library of Medicine's indexers, not by me. None of their sentences appear in training.</p>
+  <p class="sub">PubMed case reports from 2021–2024, labelled by the National Library of Medicine's indexers, not by me. The default models are trained only on CC BY / CC0 case reports from 2012–2020, with drug and event names from MeSH, NLM's free vocabulary.</p>
   <div class="stats">
-    <div class="stat"><div class="v">0.92<small> F1</small></div><div class="d">Spotting which reports describe a drug reaction (AUROC 0.97).</div></div>
-    <div class="stat"><div class="v">86<small>%</small></div><div class="d">Suspect drug found, matched to NLM's heading through MeSH.</div></div>
-    <div class="stat"><div class="v">82<small>%</small></div><div class="d">Event coded to the same MeSH term NLM chose. No licence needed.</div></div>
-    <div class="stat"><div class="v">7<small>/109</small></div><div class="d">Real reactions wrongly closed. Strict mode: 3/109, at the cost of more manual review.</div></div>
+    <div class="stat"><div class="v">0.96<small> F1</small></div><div class="d">Spotting which reports describe a drug reaction (AUROC 0.99).</div></div>
+    <div class="stat"><div class="v">0<small>/109</small></div><div class="d">Real reactions wrongly closed. The older, unclear-licence model missed 7.</div></div>
+    <div class="stat"><div class="v">90<small>%</small></div><div class="d">Suspect drug found, matched to NLM's heading through MeSH.</div></div>
+    <div class="stat"><div class="v">79<small>%</small></div><div class="d">Event coded to the same MeSH term NLM chose. No licence needed.</div></div>
   </div>
   <div class="grid2">
     <div class="tblwrap"><table>
@@ -294,13 +294,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       </tbody></table>
       <p class="note">*All three left uncoded and routed to a human; none mis-coded.</p></div>
     <div class="tblwrap"><table>
-      <caption>Real-world outcomes (210 PubMed reports)</caption>
+      <caption>Real-world outcomes, open-licence models</caption>
       <thead><tr><th>True label</th><th class="n">Closed</th><th class="n">Review</th><th class="n">Accepted</th></tr></thead>
       <tbody>
-        <tr><td>Not a reaction (101)</td><td class="n">90</td><td class="n">7</td><td class="n">4</td></tr>
-        <tr><td>Drug reaction (109)</td><td class="n">7</td><td class="n">23</td><td class="n">79</td></tr>
+        <tr><td>Not a reaction (101)</td><td class="n">85</td><td class="n">13</td><td class="n">3</td></tr>
+        <tr><td>Drug reaction (109)</td><td class="n">0</td><td class="n">22</td><td class="n">87</td></tr>
       </tbody></table>
-      <p class="note">Closing threshold chosen on a separate 90-report tuning split. Misses are mostly reports naming a drug class or procedure rather than a drug.</p></div>
+      <p class="note">Closing threshold chosen on a separate 90-report tuning split. Trained and tested on the same kind of text, so spontaneous reports will be harder.</p></div>
     <div class="tblwrap"><table>
       <caption>FAERS positive controls</caption>
       <thead><tr><th>Drug / event</th><th class="n">Reports</th><th class="n">PRR</th><th class="n">IC025</th></tr></thead>
@@ -344,7 +344,7 @@ python3 evaluate_ade_models.py</pre>
     <li>Not validated for regulated (GxP) use, and not a substitute for a safety physician.</li>
     <li>Worked examples are synthetic (PVX-101, PVX-202 are fictional); the real-world test uses published case reports, which are easier than spontaneous reports.</li>
     <li>Models learned from published case-report sentences, not company case narratives.</li>
-    <li>The training corpus has an unknown licence, so this is a research demo only until the models are retrained.</li>
+    <li>Default models are trained on CC BY / CC0 text only; the older ADE-Corpus models (unknown licence) are kept for comparison, not use.</li>
     <li>MedDRA is a demo subset; real use needs a licensed dictionary. MeSH (free, from NLM) is the open stand-in.</li>
     <li>Background rates in the signal examples are illustrative placeholders.</li>
   </ul>

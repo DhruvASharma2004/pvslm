@@ -4,6 +4,8 @@ Reads adverse event reports the way a drug-safety scientist does, and hands the 
 
 Pharmacovigilance teams turn free-text reports into coded, assessed cases: what happened, to whom, on which drug, how serious, and whether the drug caused it. `pvslm` does that triage with two small trained models and a transparent rule layer. It also handles three things standard tools are weak at: signals from only one or two cases, causality when information is missing, and quality control.
 
+**Default: the open-licence stack.** The report classifier is trained only on CC BY / CC0 case reports and drug and event names come from MeSH, NLM's free vocabulary, so no component depends on data with an unknown licence. The older ADE-Corpus-V2 models are kept for comparison.
+
 **Status: research prototype.** Worked examples are synthetic (PVX-101 and PVX-202 are fictional compounds); the real-world test uses published PubMed case reports. Nothing here is validated for regulated (GxP) use.
 
 ## Benchmark
@@ -26,6 +28,15 @@ Scored on held-out data that no model or rule saw during development. Full metho
 | Suspect drug found (MeSH-normalised) | 86% |
 | Event coded to the same MeSH heading as NLM | 82% |
 | Real reaction reports wrongly closed | 7 of 109 by default; 3 of 109 in strict mode |
+
+**Open-licence stack** (default), same 210 reports:
+
+| Task | Result |
+|---|---|
+| Spotting drug-reaction reports | **F1 0.96**, AUROC 0.99 |
+| Real reaction reports wrongly closed | **0 of 109** |
+| Suspect drug found | 90% |
+| Event coded to the same MeSH heading as NLM | 79% |
 
 ## What it does
 
@@ -57,6 +68,19 @@ python3 model_engine.py                # model-assisted processing of the exampl
 python3 mesh_normalise.py download     # MeSH 2025 from NLM (~150 MB), builds the local index
 python3 pubmed_realworld.py fetch      # downloads the 300 test abstracts listed in benchmark/pubmed_testset.json
 python3 evaluate_realworld.py          # real-world benchmark (~5 min on CPU)
+
+# open-licence stack (default)
+python3 open_data.py build             # CC BY / CC0 PMC case reports 2012-2020 (~25 min, NCBI rate limits)
+python3 train_open_model.py            # ~30 min on 2 CPU cores
+python3 evaluate_open.py               # real-world benchmark for the open stack
+```
+
+```python
+from open_engine import OpenEngine
+eng = OpenEngine()
+r = eng.process(title, abstract_or_narrative)
+r["outcome"]           # "not_ade" | "ade_review" | "ade_auto"
+r["suspect_drugs"], r["events"], r["evidence_sentence"], r["reasons"]
 ```
 
 `train_pv_slm.py` is a QLoRA scaffold for a larger (8B) model. It has not been run and needs a GPU.
@@ -64,12 +88,13 @@ python3 evaluate_realworld.py          # real-world benchmark (~5 min on CPU)
 ## Limits
 
 - The trained models learned from published case-report sentences, not company case narratives. Published case reports are written to describe a reaction, so they are easier than spontaneous reports.
-- The default closing rule still misses about 6% of real reaction reports, mostly when a drug class or procedure is named instead of a drug. Use `strict=True` when misses matter more than workload.
-- ADE-Corpus-V2 is listed with an unknown licence. Treat the trained models as research demos; any commercial use needs retraining on clearly licensed data.
+- The older stack's closing rule misses about 6% of real reaction reports (`strict=True` lowers this). The open stack missed none of 109, but that is one test set.
+- ADE-Corpus-V2 is listed with an unknown licence, so the older sentence models are research demos only. The open stack avoids it: its training text is CC BY / CC0 (attribution list in `benchmark/open_training_sources.json`).
+- The open classifier is trained and tested on the same kind of text (MeSH-labelled case reports), so its scores are in-distribution. Spontaneous reports and company narratives will be harder.
 - MedDRA terms here are a small demo subset. Real use needs a licensed MedDRA dictionary; MeSH is the open stand-in.
 - Background incidence rates in the signal examples are illustrative placeholders.
 - No component is validated for regulated use, and none replaces a qualified safety physician.
 
 ## Data and references
 
-ADE-Corpus-V2 (Gurulingappa et al., *J Biomed Inform* 2012) · BiomedBERT (Gu et al., *ACM Trans Comput Healthc* 2021; MIT licence) · openFDA FAERS · Naranjo et al., *Clin Pharmacol Ther* 1981 · WHO-UMC causality system · ICH E2A, E2D · Norén et al., *Stat Methods Med Res* 2013 · FDA DILI guidance 2009 (Hy's law) · Angelopoulos & Bates, arXiv:2107.07511 · PubMed and MeSH 2025, courtesy of the U.S. National Library of Medicine (use does not imply NLM endorsement).
+ADE-Corpus-V2 (Gurulingappa et al., *J Biomed Inform* 2012) · BiomedBERT (Gu et al., *ACM Trans Comput Healthc* 2021; MIT licence) · openFDA FAERS · Naranjo et al., *Clin Pharmacol Ther* 1981 · WHO-UMC causality system · ICH E2A, E2D · Norén et al., *Stat Methods Med Res* 2013 · FDA DILI guidance 2009 (Hy's law) · Angelopoulos & Bates, arXiv:2107.07511 · PubMed and MeSH 2025, courtesy of the U.S. National Library of Medicine (use does not imply NLM endorsement) · Open-stack training text: 1,679 PubMed Central open-access case reports under CC BY / CC0, listed with licences in `benchmark/open_training_sources.json`.

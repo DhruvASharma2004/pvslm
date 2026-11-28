@@ -118,3 +118,35 @@ Known label warnings used to check the statistics, not new signals. Counts are r
 **What the misses look like.** Of the 7 reports the default rule closed, two have debatable labels (one patient was explicitly "gadolinium-naïve"; one report is about surgery for dystonia). The rest are real misses where the narrative names a drug class or procedure rather than a drug (local anaesthetic spread, antiretroviral-associated ptosis, steroid-related haematoma, TNF inhibitor and malignancy). Drug extraction also misses abbreviations (ICIs, ICS) and COVID-19 vaccines, which post-date the training corpus. On the synthetic cases, SYN-003 (intracerebral haemorrhage on an anticoagulant) is now closed by the default rule; strict mode keeps it.
 
 **Caveat.** Published case reports are written to describe a reaction, so they are easier than spontaneous reports or company case narratives. This is the first test on real text, not a validation.
+
+## 8. Open-licence stack (default from this version)
+
+ADE-Corpus-V2 has an unknown licence, so the models in sections 1 and 7 are research demos only. The open stack replaces every component that depended on it:
+
+| Component | Before | Open stack |
+|---|---|---|
+| Report classifier | BiomedBERT on ADE-Corpus-V2 sentences | BiomedBERT (MIT) fine-tuned on 1,427 PubMed Central case reports, 2012–2020, **CC BY or CC0 only** |
+| Drug and event extraction | BiomedBERT tagger on ADE-Corpus-V2 | MeSH 2025 dictionary matching (NLM, free to use), no training data |
+| Negation | none | events after "no / without / denied / ruled out …" dropped |
+
+**Training data.** `open_data.py` keeps an article only if PMC lists its licence as CC BY (any version) or CC0, so commercial use is allowed with attribution. Of 4,628 candidate open-access case reports checked, 1,882 qualified; 1,679 were kept after label filtering (865 reaction reports; licences: CC BY 4.0 1,215, CC BY 3.0 307, CC BY 2.0 122, CC BY 2.5 31, other CC BY 2, CC0 2). Labels use the same MeSH definition as the real-world test. Split: 1,427 train, 252 calibration. Training: 2 epochs, 256 tokens, effective batch 16, 30 minutes on 2 CPU cores. Every source article is listed with its licence URL in `open_training_sources.json`.
+
+**Same real-world test as section 7** (210 PubMed case reports 2021–2024; training ends 2020, so no overlap). The closing threshold was again chosen on the 90-report tune split with the same rule (most closures, zero missed reaction reports there): p < 0.01.
+
+| Measure (210 test reports) | ADE-Corpus models (§7) | **Open stack** |
+|---|---|---|
+| Reaction report detection, AUROC | 0.969 | **0.986** |
+| Precision / recall / F1 | 0.96 / 0.89 / 0.92 | **0.955 / 0.972 / 0.964** |
+| Real reaction reports closed as "not an ADE" | 7 / 109 | **0 / 109** |
+| Suspect drug found (MeSH-matched) | 86% (all extracted drugs) | **90%** (1.5 suspect drugs flagged per report) |
+| Event coded to NLM's exact heading | **82%** | 79% |
+| Reports sent to a human | 14% | 17% |
+
+| True label | Closed | Human review | Accepted |
+|---|---|---|---|
+| Not a reaction report (101) | 85 | 13 | 3 |
+| Reaction report (109) | 0 | 22 | 87 |
+
+**Tried and rejected.** Filtering events that read as the indication or history ("patient with …", "treated for …") and keeping only drugs with a MeSH pharmacological action lowered tune-split suspect-drug recall from 0.93 to 0.78 and event coding from 0.81 to 0.78, so they were dropped before the test split was scored. Negation filtering left tune and test results unchanged and fixes cases such as "swelling *without urticaria*".
+
+**Caveats.** Training and test data are both case reports labelled by the same MeSH rule, so the open classifier is tested in-distribution; the sentence-level ADE-Corpus model was not. On the synthetic narratives (no title, different style) every case is flagged as a reaction, including SYN-003, but all go to human review because the conformal check is unsure, and the dictionary often picks the indication (type 2 diabetes, hyperlipidaemia) rather than the reaction as the event. The model weights (≈440 MB) are not committed; `python3 train_open_model.py` rebuilds them.

@@ -42,7 +42,7 @@ NEG_Q = ('"case reports"[pt] AND hasabstract AND english[la] AND 2021:2024[dp] '
 
 
 def _get(url, params):
-    q = urllib.parse.urlencode(params)
+    q = urllib.parse.urlencode(params, doseq=True)
     for attempt in range(8):
         try:
             with urllib.request.urlopen(url + "?" + q, timeout=60) as r:

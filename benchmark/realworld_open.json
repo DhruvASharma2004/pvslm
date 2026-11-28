@@ -1,0 +1,36 @@
+{
+ "stack": "BiomedBERT fine-tuned on CC BY/CC0 PMC case reports + MeSH 2025 dictionary",
+ "n_test": 210,
+ "n_test_positive": 109,
+ "detection": {
+  "auroc": 0.986,
+  "precision": 0.955,
+  "recall": 0.972,
+  "f1": 0.964
+ },
+ "suspect_drug_recall": 0.899,
+ "suspect_drugs_per_report": 1.49,
+ "any_drug_recall": 0.927,
+ "event_mesh_exact": 0.789,
+ "tune_split": {
+  "suspect_drug_recall": 0.927,
+  "suspect_drugs_per_report": 1.49,
+  "event_mesh_exact": 0.805
+ },
+ "filters": true,
+ "close_threshold_chosen_on_tune": 0.01,
+ "outcomes_by_true_label": {
+  "not_ade_reports": {
+   "not_ade": 85,
+   "ade_review": 13,
+   "ade_auto": 3
+  },
+  "ade_reports": {
+   "not_ade": 0,
+   "ade_review": 22,
+   "ade_auto": 87
+  }
+ },
+ "routed_to_human_share": 0.167,
+ "missed_reaction_reports": []
+}

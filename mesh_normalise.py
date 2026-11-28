@@ -162,3 +162,44 @@ class Mesh:
 
 if __name__ == "__main__":
     {"download": download}[sys.argv[1]]()
+
+
+# ---- dictionary extraction (replaces the ADE-Corpus-trained extractor; no training data needed) ----
+GENERIC = {"disease", "diseases", "syndrome", "disorder", "disorders", "pain", "infection", "infections",
+           "neoplasms", "tumor", "tumour", "cancer", "lesion", "lesions", "drug", "drugs", "therapy",
+           "pharmaceutical preparations", "patient", "patients", "case", "report", "death", "recurrence",
+           "pathologic processes", "signs and symptoms", "inflammation", "toxicity", "water", "oxygen",
+           "agents", "vitamins", "hormones", "medication", "treatment", "dose", "control", "lead", "co"}
+
+
+def _ok_branch(m, ui, branch):
+    return m._branch_ok(ui, branch)
+
+
+def find_mentions(m, text, branch, max_len=6):
+    """Greedy longest-match of MeSH terms (with synonyms) in text. Returns [{text, mesh_ui, mesh_term, start}]."""
+    toks = [(mt.group(0), mt.start()) for mt in re.finditer(r"[A-Za-z0-9']+", text)]
+    out, i = [], 0
+    while i < len(toks):
+        hit = None
+        for n in range(min(max_len, len(toks) - i), 0, -1):
+            span = " ".join(t for t, _ in toks[i:i + n])
+            key = norm(span)
+            if len(key) < 4 or key in GENERIC:
+                continue
+            for ui in m.terms.get(key, []):
+                if _ok_branch(m, ui, branch):
+                    main = ui if ui.startswith("D") else (m.desc[ui].get("maps_to") or [ui])[0]
+                    if branch == "event" and all(t.count(".") < 1 for t in m.trees(main)):
+                        continue  # top-level categories ("Neoplasms") are too generic
+                    hit = (n, {"text": span, "mesh_ui": main, "record_ui": ui, "mesh_term": m.desc[main]["name"],
+                               "start": toks[i][1]})
+                    break
+            if hit:
+                break
+        if hit:
+            out.append(hit[1])
+            i += hit[0]
+        else:
+            i += 1
+    return out
