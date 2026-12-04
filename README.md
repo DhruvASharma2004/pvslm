@@ -98,3 +98,7 @@ r["suspect_drugs"], r["events"], r["evidence_sentence"], r["reasons"]
 ## Data and references
 
 ADE-Corpus-V2 (Gurulingappa et al., *J Biomed Inform* 2012) · BiomedBERT (Gu et al., *ACM Trans Comput Healthc* 2021; MIT licence) · openFDA FAERS · Naranjo et al., *Clin Pharmacol Ther* 1981 · WHO-UMC causality system · ICH E2A, E2D · Norén et al., *Stat Methods Med Res* 2013 · FDA DILI guidance 2009 (Hy's law) · Angelopoulos & Bates, arXiv:2107.07511 · PubMed and MeSH 2025, courtesy of the U.S. National Library of Medicine (use does not imply NLM endorsement) · Open-stack training text: 1,679 PubMed Central open-access case reports under CC BY / CC0, listed with licences in `benchmark/open_training_sources.json`.
+
+## License
+
+Copyright (C) 2026 Dhruv Akhilesh Sharma. Licensed under the GNU Affero General Public License v3.0 (see `LICENSE`). For a commercial licence, email dhruva.bioin@gmail.com.
