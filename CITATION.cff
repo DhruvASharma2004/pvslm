@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "PV-SLM: adverse event case triage"
+abstract: "Reads adverse event reports the way a drug-safety scientist does and hands the case to a human when it is unsure."
+authors:
+  - family-names: Sharma
+    given-names: Dhruv Akhilesh
+    orcid: "https://orcid.org/0009-0008-2445-7976"
+    email: dhruva.bioin@gmail.com
+    affiliation: Dhruva
+repository-code: "https://github.com/DhruvASharma2004/pvslm"
+url: "https://dhruvasharma2004.github.io/dhruva/"
+date-released: "2026-12-04"
+keywords:
+  - pharmacovigilance
+  - adverse events
+  - drug safety
+  - NLP
