@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-NwLcorvoSW5dBDs7h5GsKRdDZ0QtXRgLkfUz1rF4VXE=' 'sha256-HGnpLbl0sEqBQA8ceJJ+3hCyC8BlVkSwAUK/6VkOwLY='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xi9CZzwzxnWC0LrXcYQVrlwdvcuMFfXX+2rNyi1YSng=' 'sha256-HGnpLbl0sEqBQA8ceJJ+3hCyC8BlVkSwAUK/6VkOwLY='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>pvslm — reads safety reports, knows when to stop</title>
 <meta name="description" content="pvslm triages adverse event reports with two small trained models and a transparent rule layer. F1 0.89 on unseen sentences; uncertain cases go to a human. Open source research prototype.">
@@ -136,7 +136,7 @@ pre .c{color:#7D84A0}
   <div class="kick mono">How it works</div>
   <h2>From free text to a reviewed case.</h2>
   <p class="sub">Each report moves through five stages. Anything the system can't back with evidence goes down the human-review lane. It never guesses.</p>
-  <div class="diagram">
+  <section class="diagram" tabindex="0" aria-label="Pipeline diagram">
     <svg viewBox="0 0 1000 330" role="img" aria-label="Pipeline diagram: report, read, triage, causality, signals, QC, with uncertain cases routed to human review">
       <defs>
         <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
@@ -178,7 +178,7 @@ pre .c{color:#7D84A0}
         <text x="550" y="305" fill="#A49CC7" font-size="13">Conformal uncertainty check: 2–7% of sentences routed, 96% coverage</text>
       </g>
     </svg>
-  </div>
+  </section>
 </div></section>
 
 <section id="demo"><div class="wrap reveal">
@@ -189,7 +189,7 @@ pre .c{color:#7D84A0}
     <div class="tabs" role="tablist" id="tabs"></div>
     <div class="panel" id="panel" aria-live="polite">
       <div class="lab mono"><span>Synthetic case SYN-101</span><span id="steplab">step 1 / 5</span></div>
-      <p class="narr" id="narr"><span class="s1">A 61-year-old female on <span class="drug">lisinopril</span> 20 mg daily for 3 years presented with rapidly progressive <span class="eff">swelling of the lips</span> and <span class="eff">tongue</span> without urticaria.</span> She was admitted for airway observation. <span class="dech">Lisinopril was stopped and the swelling resolved within 48 hours.</span></p>
+      <p class="narr" id="narr"><span class="s1">A 61-year-old female on <span class="drug">lisinopril</span> 20 mg daily for 3 years presented with rapidly progressive <span class="eff">swelling of the lips</span> and <span class="eff">tongue</span> without urticaria.</span> She had no new foods, no insect stings and no history of allergy. She was admitted for airway observation, <span class="dech">lisinopril was stopped and the swelling resolved within 48 hours.</span></p>
       <div id="out"></div>
       <div class="ctrl"><button type="button" class="btn" id="prev">←</button><button type="button" class="btn solid" id="play">▶ Play</button><button type="button" class="btn" id="next">→</button><div class="prog"><i id="bar"></i></div></div>
     </div>
@@ -203,7 +203,7 @@ pre .c{color:#7D84A0}
   <div class="stats">
     <div class="stat"><div class="v">0.89<small> F1</small></div><div class="d">Finding adverse-event sentences, 4,183 unseen (AUROC 0.987). Keyword rules: 0.05.</div></div>
     <div class="stat"><div class="v">0.89<small> F1</small></div><div class="d">Extracting drug and effect, strict match on 844 unseen sentences.</div></div>
-    <div class="stat"><div class="v">96<small>%</small></div><div class="d">Coverage of the uncertainty check, with 2–7% of sentences sent to a human.</div></div>
+    <div class="stat"><div class="v">95–96<small>%</small></div><div class="d">Coverage of the uncertainty check, with 2–7% of sentences sent to a human.</div></div>
     <div class="stat"><div class="v">5/5</div><div class="d">Known FDA label warnings recovered from FAERS.</div></div>
   </div>
   <div class="kick mono gap">Real-world test · 210 published case reports · open-licence models</div>
@@ -280,7 +280,7 @@ pre .c{color:#7D84A0}
 <section><div class="wrap reveal">
   <div class="kick mono">Run it</div>
   <h2>Standard Python. No GPU.</h2>
-<pre class="mono"><span class="c"># rule baseline, live FAERS statistics, small-case signals, causality, QC</span>
+<pre class="mono" tabindex="0"><span class="c"># rule baseline, live FAERS statistics, small-case signals, causality, QC</span>
 python3 evaluate_pv_slm.py --live
 python3 run_feedback_modules.py
 <span class="c"># train and test the models (~30 min on 2 CPU cores)</span>
@@ -327,8 +327,8 @@ python3 evaluate_ade_models.py</pre>
 <script>
 (function(){
   var steps=[
-    {t:"Read",s:"Find the ADE sentence",cls:"show-sent",rows:[["ADE sentence","p = 0.98 (above threshold)","ok"],["Model","BiomedBERT sentence classifier",""]]},
-    {t:"Extract",s:"Drug and effect",cls:"show-sent show-drug show-eff",rows:[["Suspect drug","lisinopril",""],["Events","swelling of the lips, tongue",""],["Model","BiomedBERT token tagger",""]]},
+    {t:"Read",s:"Find the ADE sentence",cls:"show-sent",rows:[["ADE sentence","p = 0.985 (above threshold)","ok"],["Model","BiomedBERT sentence classifier",""]]},
+    {t:"Extract",s:"Drug and effect",cls:"show-sent show-drug show-eff",rows:[["Suspect drug","lisinopril",""],["Events","swelling; swelling of the lips; tongue",""],["Model","BiomedBERT token tagger",""]]},
     {t:"Triage",s:"Seriousness and coding",cls:"show-drug show-eff",rows:[["Serious","Yes: hospitalised","ok"],["Expected","Angioedema is labelled for ACE inhibitors","ok"],["MedDRA","Not in the demo list, so a coder assigns the term","warn"]]},
     {t:"Causality",s:"Naranjo + WHO-UMC",cls:"show-drug show-dech",rows:[["Dechallenge","Positive: resolved in 48 h after stopping","ok"],["Naranjo","Score given as a range; unknowns are shown, not assumed",""],["Follow-up","Ask: rechallenge? other causes ruled out?","warn"]]},
     {t:"Verdict",s:"Route or accept",cls:"show-drug show-eff show-dech",rows:[["Decision","ROUTE TO HUMAN","warn"],["Why","Unknown MedDRA term. It never guesses a code.",""],["Evidence","Every field links to a quoted sentence","ok"]],stamp:true}
