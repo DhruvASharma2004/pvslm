@@ -71,7 +71,7 @@ Planted errors in 6 structured cases (QC date 2026-11-27):
 | NOV-005 | no identifiable patient or reporter - not a valid ICSR | validity |
 | NOV-006 | expedited report overdue at the QC date (2026-11-27) | reporting clock |
 
-False alarms on clean cases: 0. An edited record was detected by the SHA-256 check. The same person wrote the checks and the test cases, so this shows the checks work as designed, not real-world performance.
+NOV-001 and NOV-002 are the clean controls. Error flags on them: 0 (NOV-001 gets a correct 7-day deadline reminder, which is not counted as an error). An edited record was detected by the SHA-256 check. The same person wrote the checks and the test cases, so this shows the checks work as designed, not real-world performance.
 
 ## 6. FAERS positive controls
 
