@@ -1,0 +1,10012 @@
+{
+"train": [
+{
+"vaers_id": "2566317",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2677189",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553538",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548274",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2631701",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2653861",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2724150",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2586901",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2650846",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2586269",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2636458",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2715904",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2585076",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2613152",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2619179",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2719999",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553501",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2727090",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2634611",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2624108",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553026",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2605736",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2605913",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2659059",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2688547",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2598638",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2578066",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2633811",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2636146",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2595228",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2650618",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2672388",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2646183",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2580300",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2677946",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2645195",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2630226",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2721018",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2568713",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2588610",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2552982",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2631749",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2679641",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2606809",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2694814",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2561488",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2611907",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2655677",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2646709",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2708277",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2558553",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2584727",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2611550",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2714325",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553127",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553526",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2720558",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2705728",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2688072",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2655941",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553075",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2683139",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2599448",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2594876",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2551399",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2568537",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2624137",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2714515",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2725384",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2688602",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2558635",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2698987",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2550111",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2713752",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2724436",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2568624",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2720030",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2568797",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2633591",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2671780",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548291",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2550119",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548105",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2724865",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2633011",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2726114",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2644632",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2689886",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2617646",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2687890",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2646456",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2681275",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2676892",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2593650",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2645963",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2675733",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2586991",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2679702",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2610444",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2602579",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2719079",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2549473",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2680799",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2607551",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2726878",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2714331",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2703913",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2576739",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2594415",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2640605",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2599560",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2560846",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2558716",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2628810",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2685213",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2660024",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2570554",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2605915",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2667722",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2569265",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2604424",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2719031",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2659982",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2610918",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2638723",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2603479",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2710205",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2695714",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2655055",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2692533",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2550075",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2591445",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2677218",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2570510",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2619579",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2582902",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2575180",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2648879",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2714953",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2624153",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2593648",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2606755",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2639650",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2713178",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2589957",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2720379",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2647898",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2605872",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2620121",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2610868",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2588950",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2563315",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2563334",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2596915",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2604437",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2655463",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2556195",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548384",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2677505",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2551520",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2570549",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548198",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2652086",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2713171",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2594393",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2627908",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2709404",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2611443",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2696562",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2650886",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2568718",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2554711",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2700573",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2655706",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2604368",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553074",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2591938",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2646893",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2696504",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2707293",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2629088",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2590282",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2573359",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2556004",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2721360",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2582729",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2632502",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2655708",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2645962",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2569004",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2552651",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2586710",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548211",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2709837",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2665123",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2688361",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2632267",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2592374",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2583827",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2617529",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2560013",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2593835",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2677501",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2588578",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2602060",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553130",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2632961",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2589026",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2562360",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2586943",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2679625",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2708249",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2573276",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2692436",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2568786",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2685433",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553515",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2647271",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2603744",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2688069",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2727077",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2697773",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2552961",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2672488",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2571269",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2582734",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2673704",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2681343",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2587798",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2559646",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2593996",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2707397",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2621686",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2691741",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553032",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2596155",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2593724",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2708215",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548432",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2582370",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2647221",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2712255",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2620012",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2670355",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2552883",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2589559",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2647268",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2727635",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2579433",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2708184",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2712691",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2588507",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2609128",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553573",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2551543",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2661273",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2570720",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2718471",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2610025",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2609997",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2654970",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2678786",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2621520",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2569242",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2579990",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2574303",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2725909",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548887",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2552948",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2551425",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2582892",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2727399",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2706095",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2690321",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2560650",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2695829",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2577930",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2604978",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2685928",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2586395",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2728124",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2679863",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2641713",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2716498",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2592403",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2631620",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2728393",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2586888",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2622886",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2671617",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2642941",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2552922",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553095",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2636251",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2605497",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2674282",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2674927",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2667782",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2551354",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2632749",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2580415",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2654378",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2687849",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2593631",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2716813",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2673503",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2726101",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2655498",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2638455",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2682796",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2672188",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2612254",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2640378",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2714551",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2568569",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2557491",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2551459",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2555782",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2665268",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2668625",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2554767",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2692467",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2593027",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2682784",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548135",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553496",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2694906",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2587014",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2624129",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2715741",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2726651",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2611617",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2652544",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2624979",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2628674",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2645945",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553103",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2642302",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2699093",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2700903",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2661550",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2635835",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2649382",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2648496",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2606651",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2552548",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2568816",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2686031",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2638423",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2710312",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2559185",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2642984",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2711278",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2719541",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2547492",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2687245",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2664146",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2569479",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2549076",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2561405",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2561573",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2692719",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2705675",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2569139",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2584406",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2603569",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2685101",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2724375",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2568573",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2684483",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2715000",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2641698",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2716177",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2550034",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2646432",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2687979",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548117",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2682648",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2580335",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2635789",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2664275",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2641092",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2568742",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2719527",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2689861",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2590875",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2682906",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2583467",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2701292",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2700717",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2662105",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2567661",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2550368",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2676915",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2691925",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2675655",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2695550",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2710140",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2653218",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2646983",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2675167",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2621009",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2612231",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2594144",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2582610",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2598080",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2634464",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2637889",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2652142",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2606990",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2691131",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2631674",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2612229",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2558297",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2712271",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2591408",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564101",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2604363",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2716915",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2631313",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2631334",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2584195",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2712331",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2674486",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2630197",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2648283",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2592181",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2608754",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2586934",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2683322",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2644255",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2615731",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2670269",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2719809",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2643753",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2714247",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571540",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2566220",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2612586",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2599043",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2667101",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2651085",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2641823",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2612553",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564037",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2620171",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571636",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2633890",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2648170",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2669566",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2652235",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2631550",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2717392",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2612554",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2583288",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2657915",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2554978",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2598877",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2547877",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564943",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2562881",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564198",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2653787",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2575621",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2572853",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2621876",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2667862",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2645510",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2572732",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2664354",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2635088",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564007",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2556636",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2622671",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2638686",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2725142",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2686972",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2657988",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2599066",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564044",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571559",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2599057",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2567217",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2678593",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2666918",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2637491",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2603677",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2631420",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2712268",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2715400",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2633213",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2720273",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2598126",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2706965",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2585284",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2685413",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2603021",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2658461",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2589012",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2687984",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2722886",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2599044",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2698182",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2625222",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2656613",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2768348",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2587016",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2617060",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2555029",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2592699",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2574619",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2689197",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2683784",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2651065",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2561033",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2662818",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2581010",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2652469",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2617991",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2707893",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2602941",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2728375",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2673845",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2718680",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2695269",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2582425",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2636936",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2662814",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2683326",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2657949",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2602733",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2570144",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571660",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2592228",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2658496",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2575598",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2686077",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2629483",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2561016",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2576115",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2673392",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2673833",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2681113",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2567379",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571358",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2630770",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2602954",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2634384",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2656105",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2583676",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2584116",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2635732",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2681690",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2653750",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2591435",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2561037",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2657290",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2666922",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2631412",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2610315",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2680274",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2637971",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2595506",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2670275",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2651094",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2595752",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2662906",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2610387",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2631276",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2642416",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2696026",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2639304",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2660102",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2588416",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2688789",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2716053",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2616468",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2641817",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2635158",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2653892",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2548024",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2632702",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2648303",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2631348",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2727507",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2641168",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2583785",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2588130",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2634380",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2559178",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2567173",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2639932",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2634390",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2652481",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2680272",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2697332",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2652236",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2670985",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2659514",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2562867",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2547947",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571378",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2657260",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2641893",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2589458",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2652504",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571671",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2614051",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2667921",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2681493",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2598876",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2643685",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2618602",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2652511",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2556632",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2703556",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2579322",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2690929",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2598081",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2655220",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2584422",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2635037",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2712270",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2646130",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2684857",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2665143",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2616422",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564018",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2667856",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2588425",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2623876",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2672758",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2612922",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564071",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2631333",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2673846",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2675914",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2593508",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2658445",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2647558",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2678012",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2686329",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2720856",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2583330",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2637490",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2690842",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2646850",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2643845",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2667861",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2617180",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2648999",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2761425",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571415",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2587267",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2606284",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2597116",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571715",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2608731",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2708006",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2643838",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2712267",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2602966",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2588925",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2576119",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2568253",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2581985",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2669551",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2617059",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2605630",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571642",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2625279",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2611982",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2678014",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2574415",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2669554",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2652119",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2715890",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571516",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2673625",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2576815",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2611219",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2634344",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2610328",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2585979",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2719341",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2659538",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2678472",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2570753",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564069",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2675206",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2648655",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2613312",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2650066",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2720858",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2613313",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2576877",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2584488",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2692156",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2656743",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2641786",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2675137",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2702315",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2607819",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571305",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2711314",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2643849",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2561379",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2638673",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2644869",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2566219",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2675146",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2584108",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571650",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2567186",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2643844",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2633345",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2551832",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2611162",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2599146",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2674482",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2649193",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2672874",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2593475",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2621905",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2586642",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2676486",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2679297",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2652145",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2594992",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2678389",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2669528",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2626939",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2603024",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2635239",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2614068",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2603022",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2649603",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2721490",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571523",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2673830",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571457",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2626917",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2590655",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571651",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2697534",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2650011",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2638691",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2610372",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2560996",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2724561",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2771450",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564043",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2569824",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2662811",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2621062",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2592678",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2636932",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2548004",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2561003",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2635082",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2673396",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2591335",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2588442",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2678595",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2641222",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2589057",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2641819",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2637972",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2642214",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2587186",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2588448",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2626944",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2614915",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2643847",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2643186",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2715882",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2575610",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2637919",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2687527",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2680751",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2547816",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2694667",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2583669",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2726902",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2684983",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2698899",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2579369",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2547876",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2667610",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2606286",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2574760",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2593510",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571515",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2626937",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2603665",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2587187",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2658450",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2662184",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2582620",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2547992",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2684086",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2675046",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2642938",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2639727",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2590354",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2689437",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2713701",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2639044",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2640991",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2698220",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2718175",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2616540",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2683499",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2626505",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2627904",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2664882",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2558530",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2618445",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2554247",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2624114",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2641621",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2674161",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2649327",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2686294",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2595854",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2550227",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2558506",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2660606",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2609391",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2591550",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2613385",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2679711",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2619440",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2683094",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2633931",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2584678",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2636166",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2641629",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2649390",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2636177",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2575863",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2566883",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2654306",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2557726",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2721606",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2699148",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2698366",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2696186",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2705525",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2588562",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2622426",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2713809",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2700313",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2653105",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2696998",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2557748",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2611485",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2727611",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2715477",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2633529",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2663024",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2582234",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2589027",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2696446",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2713775",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2619589",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2719576",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2635475",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2685161",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2611641",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2627583",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2581643",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2649918",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2682033",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2691010",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2682777",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2662724",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2630541",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2594856",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2725852",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2667043",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2628999",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2692891",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2581659",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2591603",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2686435",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2595842",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2589947",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2718177",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2617220",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2563452",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2591872",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2564534",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2664228",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2628717",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2677869",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2713806",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2682485",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2627545",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2716802",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2644626",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2710769",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2714062",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2603733",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2548814",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2644685",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2603188",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2681085",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2606296",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2654287",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2694893",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2554777",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2719008",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2599629",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2634863",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2564540",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2619133",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2619465",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2586965",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2559851",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2666035",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2685512",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2594657",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2697111",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2692098",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2703373",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2714543",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2628979",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2627913",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2651332",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2702582",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2561941",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2696833",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2654383",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2698525",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2587330",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2700718",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2715081",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2629890",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2725355",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2623187",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2641573",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2628416",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2613408",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2552452",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2639166",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2651589",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2660675",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2607022",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2609089",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2714474",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2692099",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2705554",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2616328",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2712789",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2683109",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2676225",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2648793",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2716319",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2637046",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2584669",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2567697",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2723528",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2577942",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2627323",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2586742",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2560048",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2703908",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2591869",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2684365",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2631121",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2703909",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2581542",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2584699",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2677511",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2643465",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2614011",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2621594",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2715502",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2622180",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2557658",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2560114",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2644881",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2620875",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2609189",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2678858",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2659941",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2642955",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2548793",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2659945",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2637623",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2656757",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2599581",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2624638",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2566851",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2564647",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2700219",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2560116",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2673414",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2623289",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2649700",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2707402",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2576439",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2613464",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2654397",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2728573",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2576736",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2672214",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2646316",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2625909",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2625830",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2699694",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2605028",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2715078",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2636729",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2647934",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2602025",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2624048",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2608367",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2708265",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2675720",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2602205",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2634805",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2666552",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2703945",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2637360",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2637318",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2674989",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2691601",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2705685",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2680103",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2691320",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2604925",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2588660",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2653426",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2616774",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2687836",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2687675",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2587855",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2658334",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2620753",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2677892",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2722072",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2676919",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2717632",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2624107",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2718107",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2697371",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "1913170",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2683958",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2632163",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2586250",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2634524",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2568519",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2596616",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2663711",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2559512",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2684283",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2643469",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2554890",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2661979",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2586352",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2631621",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2664915",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2680744",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2725439",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2705415",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2639068",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2597764",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2678839",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2580006",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2696477",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2607031",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2650644",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2722776",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2623218",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2574275",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2662696",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2702656",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2620092",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2658267",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2659920",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2721821",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2687130",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2688998",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2617585",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2621172",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2694767",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2702947",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2716495",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2697126",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2608839",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2646597",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2636868",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2717748",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2560839",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2613416",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2678719",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2635555",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2598667",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2548102",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2692433",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2726815",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2646915",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2599625",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2651253",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2636171",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2637422",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2559513",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2616314",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2693910",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2615857",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2572300",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2685485",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2616788",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2593893",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2705387",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2620280",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2633564",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2650952",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2727396",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2681244",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2548781",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2678785",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2216085",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2666987",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2589256",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2591047",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2616102",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2600172",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2618447",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2709113",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2654266",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2579582",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2716088",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2606307",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2691354",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2584009",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2720632",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2728954",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2569975",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2694934",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2585036",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2553896",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2622248",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2580970",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "1331281",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2712735",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2619037",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2709843",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2652762",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2562366",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2685942",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2614560",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2585625",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2613474",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2646879",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2718156",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2705798",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2713716",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2657753",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2605767",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2636095",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2578959",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2582748",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2725835",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2677529",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2677112",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2692834",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2673566",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2557666",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2692271",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2700131",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2565291",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2724415",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2711618",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2697887",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2629199",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2560828",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2683113",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2697760",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2595513",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2710273",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2570041",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2697744",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2629790",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2681272",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2613391",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2620892",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2580414",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2619984",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2618362",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2715718",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2661390",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2607506",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2678650",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2646192",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2684475",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2604554",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2718084",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2574655",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2651075",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2634127",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2713604",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2683284",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2621897",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2726577",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2599687",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2600168",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2618755",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2619009",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2592966",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2581086",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2619279",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2572743",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2647572",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2549623",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2593855",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2606054",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2719263",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2710528",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2596892",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2717465",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2720198",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2607519",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2589312",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2551861",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2649045",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2681054",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2615288",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2637506",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2719673",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2549700",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2715320",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2727002",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2618319",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2620049",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2707022",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2616163",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2591860",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2559957",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2581162",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2576608",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2562202",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2652908",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2590043",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2611835",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2613068",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2575153",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2698103",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2683875",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2663470",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2618963",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2581116",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2557650",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2698183",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2610715",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2550118",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2614048",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2648973",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2718859",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2547862",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2689915",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2726935",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2725612",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2727932",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2723849",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2699898",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2619024",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2616475",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2594330",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2596981",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2679727",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2550953",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2616471",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2624222",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2687596",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2564970",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2575090",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2696735",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2725677",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2686770",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2631575",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2581016",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2640441",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2603631",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2608847",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2613709",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2675899",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2623163",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2598995",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2616433",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2622732",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2623980",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2693850",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "1682016",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2634494",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2641207",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2632449",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2605581",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2651082",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2598279",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2625117",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2593541",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2635137",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2652897",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2596049",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2606799",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2601877",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2715384",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2695238",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2601805",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2599170",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2552494",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2632239",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2668627",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2550980",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2632725",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2596280",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2595668",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2630211",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2574687",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2609910",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2698101",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2689185",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2687375",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2703452",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2578597",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2617168",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2675251",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2684306",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2590645",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2644250",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2683740",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2555074",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2596061",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2605655",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2715825",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2679824",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2657267",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2620804",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2569846",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2621786",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2681072",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2679090",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2552809",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2652674",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2605032",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2562926",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2725154",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2568919",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2631538",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2551404",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2615224",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2654541",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2557470",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2554804",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2728366",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2624345",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2623988",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2622188",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2574748",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2689812",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2598083",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2622707",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2574649",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2644904",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2720200",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2564169",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2563403",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2678771",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2590027",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2611866",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2721565",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2611226",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2666416",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2726635",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2724776",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2556104",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2639027",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2599034",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2727473",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2552632",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2690914",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2598202",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2676830",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2559960",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2716488",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2682664",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2551952",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2611847",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2594996",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2598161",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2616092",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2603822",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2648163",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2570715",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2571800",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2615652",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2691589",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2685409",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2574620",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2599193",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2699447",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2664842",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2660783",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2649674",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2695995",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2715315",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2589982",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2579392",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2707033",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2548894",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2611210",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2726983",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2717517",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2724262",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2649062",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2679092",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2603876",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2708366",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2665813",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2610148",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2542972",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2576946",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2682716",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2588084",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2710486",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2646883",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2703517",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2708385",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2590377",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2606962",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2603666",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2726024",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2636956",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2657972",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2600069",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2655589",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2599007",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2568943",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2720595",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2618623",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2574241",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2575173",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2669589",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2713505",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2685398",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2687403",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2602399",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2549693",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2625125",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2622275",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2594730",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2560870",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2578602",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2712578",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2596578",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2641161",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2643103",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2555940",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2561885",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2552392",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2573883",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2712631",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2603082",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2624347",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2644340",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2613690",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2560897",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2608237",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2721941",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2600253",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2564015",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2685669",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2565621",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2575108",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2678022",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2606626",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2713492",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2712219",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2583679",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2605672",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2619938",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2634358",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2652680",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2684297",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2686726",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2618533",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2576553",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2635152",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2677280",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2711660",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2666872",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2656644",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2679257",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2599704",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2614032",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2571738",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2618529",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2584343",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2636995",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2592869",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2627688",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2634512",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2622838",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2603832",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2718707",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2652146",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2610005",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2583889",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2660794",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2629941",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2718826",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2609317",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2721919",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2592737",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2585321",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2603004",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2612505",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2689537",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2609168",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2705498",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2556159",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2633868",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2605881",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2657982",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2550983",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2726043",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2713044",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2630460",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2593143",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2567585",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2679159",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2602807",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2676494",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2617780",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2562353",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2568911",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2600046",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2605593",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2663426",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2610678",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2591380",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2614751",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2653795",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2633323",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2661431",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2627812",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2714678",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2636250",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2685368",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2574452",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2625990",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2649662",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2609882",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2698729",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2593162",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2713935",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2646890",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2568936",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2708396",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2598260",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2603840",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2711003",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2648452",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2679520",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2676986",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2590647",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2612225",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2641851",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2565687",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2604855",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2712213",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2600205",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2575202",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2574647",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2725634",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2565692",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2574634",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2651742",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2671397",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2623704",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2590891",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2637039",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2598600",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2621406",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2573868",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2602314",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2603589",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2670299",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2726034",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2616465",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2703498",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2604076",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2577222",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2723854",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2697413",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2727945",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2605642",
+"label": 1,
+"cell": "reaction_manufacturer"
+}
+],
+"calibration": [
+{
+"vaers_id": "2648428",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2686599",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2645863",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2630228",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2633009",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548414",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2701186",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2578109",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2579712",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2726644",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2694167",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2650817",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2594390",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2602069",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2722555",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2552915",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2651373",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2715091",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2679638",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2681621",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2682990",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2646453",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2564536",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2689374",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2719094",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2710993",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548299",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2684458",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2714950",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2715788",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2591843",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2700773",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2550262",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2691145",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548108",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2711960",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553456",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2701585",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2618271",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2689143",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2568725",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2631958",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2575922",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2610942",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2575693",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2601852",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2671612",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2619182",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2599525",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2644769",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2590873",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2551419",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2631761",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2616861",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548428",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2657740",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2653855",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2641669",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2644912",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2648634",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2691728",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2617528",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2630647",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2725870",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2660135",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2715999",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2578118",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2659629",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2634202",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2694289",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2645920",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2692401",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2624089",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2548504",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2683045",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2725840",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2670171",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2570569",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2648895",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2584404",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2584306",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2616803",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2713762",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2636863",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2603887",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2546616",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2624100",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2716328",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2593647",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2562367",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2551588",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2570659",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2603800",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2644672",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2551346",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2673512",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2553504",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2552921",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2705767",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2570556",
+"label": 0,
+"cell": "not_reaction_direct"
+},
+{
+"vaers_id": "2602748",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2676978",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2637531",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2651666",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2568904",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2659532",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571367",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2573891",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2593425",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2623526",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2580033",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564090",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2556638",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2634392",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2835737",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2581054",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2621151",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2679971",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2630744",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2691671",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2591329",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2556582",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2691347",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2641892",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2570757",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2598136",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2606994",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2670263",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2607948",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2688796",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2625224",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2588078",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2672480",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2617109",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2605701",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2617992",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2630815",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2668029",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2574466",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2656585",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2641885",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2610317",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2599060",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2625226",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2660772",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571603",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2658526",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2590716",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2625276",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2681515",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2641217",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2614128",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2602990",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2714318",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2677347",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2564028",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2602955",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2616464",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2591333",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2666925",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2610391",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2566247",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2556625",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2678594",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2681388",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2604303",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2589900",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2591410",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2644842",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2698637",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2596828",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2591399",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2592052",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2715884",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2635777",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2566236",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571499",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2635118",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2587166",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2669616",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2667139",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2635105",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2566257",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571382",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2549434",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2624374",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2574752",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2571474",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2697540",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2719372",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2632744",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2548564",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2577662",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2610429",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2595777",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2547828",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2649063",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2609633",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2658523",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2672171",
+"label": 0,
+"cell": "not_reaction_manufacturer"
+},
+{
+"vaers_id": "2649138",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2727573",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2708870",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2697063",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2614657",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2587923",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2691685",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2693620",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2672950",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2654286",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2669397",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2717759",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2717774",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2659938",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2578870",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2667147",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2693945",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2675303",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2724769",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2647713",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2681284",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2637354",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2624420",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2621692",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2652790",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2611417",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2520904",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2698554",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2682097",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2710818",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2657141",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2685645",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2650861",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2656758",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2624882",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2676893",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2623291",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2660706",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2715905",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2724805",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2591046",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2715472",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2664874",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2728608",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2573166",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2652817",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2706541",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2649859",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2693822",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2709823",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2661280",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2631087",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2720346",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2690028",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2686417",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2720042",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2656001",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2676499",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2697559",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2642267",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2701901",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2582904",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2198960",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2568351",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2689590",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2520043",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2640595",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2606554",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2574381",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2657710",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2624858",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2597664",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2655131",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2711499",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2652701",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2633665",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2715042",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2615416",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2652773",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2719403",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2619507",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2596192",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2619403",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2711911",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2726893",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2727061",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2623156",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2611436",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2722245",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2689992",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2582911",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2724059",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2582914",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2644390",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2670819",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2696033",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2713793",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2670876",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2629005",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2671696",
+"label": 1,
+"cell": "reaction_direct"
+},
+{
+"vaers_id": "2574457",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2615445",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2635759",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2701207",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2717672",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2605654",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2711645",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2602828",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2725587",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2711832",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2662917",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2647517",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2719283",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2555127",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2722389",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2641164",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2703499",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2709968",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2587851",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2665790",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2597076",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2610026",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2643573",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2616869",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2598264",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2603354",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2640985",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2677296",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2596579",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2643071",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2609360",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2621057",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2677653",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2679569",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2708380",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2681818",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2610340",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2709041",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2570498",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2700444",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2668546",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2551917",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2551926",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2586595",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2724632",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2551002",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2584690",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2697484",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2603038",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2592144",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2688146",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2675246",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2705253",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2698661",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2684240",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2661335",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2559158",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2552381",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2665793",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2650064",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2684300",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2709093",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2584328",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2703523",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2671423",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2641184",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "1694844",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2594099",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2722441",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2631377",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2617651",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2612331",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2610901",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2665808",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2567721",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2661459",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2693172",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2608520",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2678038",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2559952",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2721533",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2713520",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2625648",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2712221",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2559124",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2560967",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2662831",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2561587",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2598267",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2656612",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2582009",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2690826",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2606348",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2573354",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2696787",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2696801",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2702155",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2596595",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2581102",
+"label": 1,
+"cell": "reaction_manufacturer"
+},
+{
+"vaers_id": "2717912",
+"label": 1,
+"cell": "reaction_manufacturer"
+}
+],
+"eligible": {
+"not_reaction_direct": 5280,
+"not_reaction_manufacturer": 7824,
+"reaction_direct": 32628,
+"reaction_manufacturer": 26310
+}
+}

@@ -1,0 +1,11 @@
+{
+ "base_model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract",
+ "epochs": 2,
+ "batch": 16,
+ "max_len": 256,
+ "lr": 3e-05,
+ "n_train": 3027,
+ "n_vaers": 1600,
+ "data": "open_data.py (CC BY / CC0) + VAERS 2023 (public domain), source-balanced",
+ "minutes": 55.7
+}

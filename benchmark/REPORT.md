@@ -177,3 +177,23 @@ Protocol written and committed before any run ([`vaers_protocol.md`](vaers_proto
 
 **Conclusion.** The open stack should not be used on spontaneous reports. The PubMed results stand for published case reports only. A fix needs spontaneous-report training text (for example, VAERS narratives with their coded terms), followed by a fresh pre-registered test on a different year.
 
+
+## 10. Retraining on spontaneous reports (v2): interim, 2024 test pending
+
+Protocol and pass criteria committed before training: [`spontaneous_v2_protocol.md`](spontaneous_v2_protocol.md). Code: `train_spontaneous.py`, `seriousness_v2.py`, `OpenEngine.v2`. The default model is unchanged until the out-of-year VAERS 2024 test is run.
+
+- **Training:** the 1,427 open PMC case reports plus 1,600 VAERS 2023 reports (400 each: reaction or not, written by a manufacturer or directly), none from the 750 test IDs (`vaers_train_v2.json`). 55.7 minutes on 2 CPU cores.
+- **Closing threshold:** no candidate closed zero reactions in the 652-report calibration set (one reaction scored 0.00087), so the protocol's fallback of 0.001 applies (`doc_open_v2/calibration.json`).
+
+| Test | Model | AUROC | F1 | Reactions wrongly closed | Non-reactions closed | Sent to a human |
+|---|---|---|---|---|---|---|
+| VAERS 2023, same 750 held-out reports | v1 | 0.203 | 0.264 | 105 / 500 | 2 / 250 | 80.8% |
+| | **v2** | **0.999** | **0.996** | **1 / 500** | 237 / 250 | 45.3% |
+| PubMed open test, 210 reports | v1 | 0.99 | 0.964 | 0 / 109 | 85 / 101 | see §8 |
+| | **v2** | 0.989 | 0.940 | 0 / 109 | **0 / 101** | 64.3% |
+
+- On VAERS 2023, v2 finds the suspect vaccine in 38.2% of reactions (v1: 37.0%) and codes a matching event in 51.5% (v1: 19.9%).
+- Seriousness v2 (developed on 2023 reports outside the test set): sensitivity 0.520, specificity 0.980 on the 150 serious test reactions (v1: 0.293, 0.986).
+- **Cost:** with the 0.001 threshold, v2 closes none of the 101 PubMed non-reaction reports (v1 closed 85), so more reports go to a human.
+- **Post hoc check, not in the protocol:** 209 of the 250 VAERS non-event reports say in their text that there was no adverse event. Against the 41 that don't, v2's AUROC is 0.998 (v1: 0.236), so v2 is not just matching that phrase. But VAERS non-events are a narrow kind of report (product and dosing errors), so this measures separating reactions from those, not from every kind of non-event.
+- Same-year results are optimistic. The protocol's pass test is VAERS 2024, which no part of v2 has seen.

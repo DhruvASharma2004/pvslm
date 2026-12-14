@@ -48,19 +48,30 @@ def split_sentences(text):
 class OpenEngine:
     CLOSE_P = 0.01  # chosen on the PubMed tune split: most closures with zero missed reaction reports
 
-    def __init__(self, alpha=0.05, close_p=None, max_len=256, filters=True):
+    def __init__(self, alpha=0.05, close_p=None, max_len=256, filters=True, model=MODEL, calibration_rows=None):
+        """model / calibration_rows default to the shipped open stack. For the v2 spontaneous-report model,
+        use OpenEngine.v2(folder) (see train_spontaneous.py)."""
         self.filters = filters
-        self.tok = AutoTokenizer.from_pretrained(MODEL)
-        self.clf = AutoModelForSequenceClassification.from_pretrained(MODEL).eval()
+        self.tok = AutoTokenizer.from_pretrained(model)
+        self.clf = AutoModelForSequenceClassification.from_pretrained(model).eval()
         self.max_len = max_len
         self.mesh = Mesh()
         if close_p is not None:
             self.CLOSE_P = close_p
         from open_data import load
-        cal = load("calibration")
+        cal = calibration_rows if calibration_rows is not None else load("calibration")
         p = self.probs([r["text"] for r in cal])
+        self.calibration_rows, self.calibration_scores = cal, p
         self.conformal = SplitConformalCalibrator(alpha=alpha)
         self.conformal.calibrate([v if r["label"] else 1 - v for v, r in zip(p, cal)])
+
+    @classmethod
+    def v2(cls, vaers_2023_folder, **kw):
+        """v2 classifier (open data + VAERS 2023), its combined calibration set and its closing threshold."""
+        import json
+        from train_spontaneous import OUT, rows
+        close_p = json.load(open(os.path.join(OUT, "calibration.json")))["close_p"]
+        return cls(model=OUT, calibration_rows=rows(vaers_2023_folder, "calibration"), close_p=close_p, **kw)
 
     @torch.no_grad()
     def probs(self, texts, bs=16):

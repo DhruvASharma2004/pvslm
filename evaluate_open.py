@@ -19,9 +19,11 @@ from pubmed_realworld import load
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
-def main(filters=True):
+def main(filters=True, v2_folder=None):
+    """v2_folder: path to the unzipped VAERS 2023 data -> score the v2 model with its own calibrated
+    closing threshold (benchmark/spontaneous_v2_protocol.md) instead of choosing one on the tune split."""
     from open_engine import OpenEngine
-    eng = OpenEngine(filters=filters)
+    eng = OpenEngine.v2(v2_folder) if v2_folder else OpenEngine(filters=filters)
     M = eng.mesh
     items = load()
     rows = []
@@ -36,6 +38,8 @@ def main(filters=True):
     cands = [0.5, 0.3, 0.2, 0.1, 0.05, 0.02, 0.01]
     ok = [t for t in cands if not any(r["p_ade"] < t for r in tune if r["label"])]
     close_p = max(ok, key=lambda t: sum(r["p_ade"] < t for r in tune if not r["label"])) if ok else min(cands)
+    if v2_folder:
+        close_p = eng.CLOSE_P
 
     def outcome(r):
         if r["p_ade"] < close_p:
@@ -75,11 +79,15 @@ def main(filters=True):
         "missed_reaction_reports": [{"pmid": r["pmid"], "p": r["p_ade"], "mesh_drugs": r["mesh_drugs"]}
                                     for r in pos if outcome(r) == "not_ade"],
     }
-    name = "realworld_open.json" if filters else "realworld_open_nofilter.json"
+    name = "realworld_open_v2.json" if v2_folder else "realworld_open.json" if filters else "realworld_open_nofilter.json"
+    if v2_folder:
+        res["model"] = "doc_open_v2 (open data + VAERS 2023), close_p from its calibration set"
+        res.pop("close_threshold_chosen_on_tune"); res["close_threshold"] = close_p
     json.dump(res, open(os.path.join(HERE, "benchmark", name), "w"), indent=1)
     print(json.dumps({k: v for k, v in res.items() if k != "missed_reaction_reports"}, indent=1))
 
 
 if __name__ == "__main__":
     import sys
-    main(filters="--no-filters" not in sys.argv)
+    v2 = sys.argv[sys.argv.index("--v2") + 1] if "--v2" in sys.argv else None
+    main(filters="--no-filters" not in sys.argv, v2_folder=v2)

@@ -1,0 +1,122 @@
+{
+ "protocol_sha256": "ae387a30ea069f31cffdeccc7fe27fd6ba83c82ef9673267804e9b8308b0ebf8",
+ "testset_protocol_sha256": "ae387a30ea069f31cffdeccc7fe27fd6ba83c82ef9673267804e9b8308b0ebf8",
+ "data": "VAERS 2023, spontaneous vaccine reports; terms coded by VAERS",
+ "engine": "OpenEngine.v2: doc_open_v2, close_p 0.001, alpha 0.05, filters on",
+ "eligible": {
+  "reaction": 59438,
+  "not_reaction": 13354
+ },
+ "overall": {
+  "n": 750,
+  "n_reaction": 500,
+  "n_not_reaction": 250,
+  "auroc": 0.999,
+  "precision": 0.998,
+  "recall": 0.994,
+  "f1": 0.996,
+  "reaction_reports_wrongly_closed": 1,
+  "not_reaction_closed": 237,
+  "event_coding_hit": 0.515,
+  "n_with_mappable_term": 443
+ },
+ "routed_to_human_share": 0.453,
+ "outcomes_by_true_label": {
+  "not_reaction": {
+   "not_ade": 237,
+   "ade_review": 13,
+   "ade_auto": 0
+  },
+  "reaction": {
+   "not_ade": 1,
+   "ade_review": 327,
+   "ade_auto": 172
+  }
+ },
+ "suspect_vaccine_found": 0.382,
+ "any_vaccine_found": 0.446,
+ "event_coding": {
+  "positives_with_mappable_term": 443,
+  "share_mappable": 0.886,
+  "hit": 0.515
+ },
+ "seriousness_rules": {
+  "gold_serious": 150,
+  "sensitivity": 0.293,
+  "specificity": 0.986
+ },
+ "seriousness_rules_v2": {
+  "gold_serious": 150,
+  "sensitivity": 0.52,
+  "specificity": 0.98
+ },
+ "subgroups": {
+  "covid": {
+   "n": 471,
+   "n_reaction": 339,
+   "n_not_reaction": 132,
+   "auroc": 1.0,
+   "precision": 0.997,
+   "recall": 0.997,
+   "f1": 0.997,
+   "reaction_reports_wrongly_closed": 0,
+   "not_reaction_closed": 129,
+   "event_coding_hit": 0.518,
+   "n_with_mappable_term": 313
+  },
+  "other_vaccines": {
+   "n": 279,
+   "n_reaction": 161,
+   "n_not_reaction": 118,
+   "auroc": 0.997,
+   "precision": 1.0,
+   "recall": 0.988,
+   "f1": 0.994,
+   "reaction_reports_wrongly_closed": 1,
+   "not_reaction_closed": 108,
+   "event_coding_hit": 0.508,
+   "n_with_mappable_term": 130
+  },
+  "manufacturer_reports": {
+   "n": 361,
+   "n_reaction": 199,
+   "n_not_reaction": 162,
+   "auroc": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "reaction_reports_wrongly_closed": 0,
+   "not_reaction_closed": 154,
+   "event_coding_hit": 0.538,
+   "n_with_mappable_term": 171
+  },
+  "direct_reports": {
+   "n": 389,
+   "n_reaction": 301,
+   "n_not_reaction": 88,
+   "auroc": 0.999,
+   "precision": 0.997,
+   "recall": 0.99,
+   "f1": 0.993,
+   "reaction_reports_wrongly_closed": 1,
+   "not_reaction_closed": 83,
+   "event_coding_hit": 0.5,
+   "n_with_mappable_term": 272
+  }
+ },
+ "wrongly_closed_reaction_reports": [
+  {
+   "vaers_id": "2728654",
+   "p_ade": 0.001,
+   "terms": [
+    "Unevaluable event"
+   ]
+  }
+ ],
+ "post_hoc_median_p_ade": {
+  "reaction_manufacturer": 1.0,
+  "reaction_direct": 0.999,
+  "not_reaction_manufacturer": 0.001,
+  "not_reaction_direct": 0.001
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "close_p": 0.001,
+ "any_candidate_qualified": false,
+ "reaction_reports_below_close_p": 1,
+ "n_calibration": 652,
+ "n_calibration_reaction": 331,
+ "rule": "largest candidate that closes no reaction report in the calibration set; 0.001 if none qualifies"
+}
