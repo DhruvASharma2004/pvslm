@@ -58,3 +58,31 @@ All of these, otherwise v2 stays default and the results are still published:
 - VAERS 2025: v3 wrongly closes at most 10 of 500 reactions.
 - VAERS 2025: v3 finds the suspect vaccine in at least 10 percentage points more reactions than v2.
 - PubMed: v3 F1 at least 0.90 and at most 2 of 109 reactions wrongly closed.
+
+## Amendment v3.1 (committed before the 2025 data was downloaded or any 2025 report was run)
+
+Run on VAERS 2024 (the secondary test, now used as a development set): v3 with `source="spontaneous"` wrongly
+closed 9 of 500 reactions against v2's 3, to close 15 more non-events (249 vs 234 of 250); the extra closures
+included malaise with pain and itching, and abdominal pain. Vaccine names raised suspect-vaccine recall only
+from 55.2% to 57.4%: in most misses the narrative never names the vaccine, which VAERS (like any case-intake
+system) records in a structured product field. PubMed with `source="literature"` was identical to v2.
+
+Changes, replacing Change 1's default and the pass rules above:
+
+- **Thresholds:** the default stays 0.001 for every source. `source="spontaneous"` with 0.1 remains available
+  through `spontaneous_close_p` but is not the default and is not tested as v3.1.
+- **Vaccine names:** kept as specified.
+- **Structured product field (new):** `process(title, text, source=None, products=[...])`. Each product string
+  is coded with the same MeSH matcher (`find_mentions`, drug branch, aliases on); coded products become suspect
+  drugs alongside those found in the text. On VAERS the product strings are the report's `VAX_NAME` values.
+  The result also reports the text-only suspect drugs, so both are measured in one run.
+
+v3.1 = `OpenEngine(vaccine_aliases=True)`, `process("", text, products=VAX_NAMEs)` with the default threshold.
+
+**Tests:** VAERS 2025 as specified above (seed 2029), v2 and v3.1. PubMed: v3.1 with no products.
+
+**v3.1 becomes the default if all hold:**
+
+- VAERS 2025: at most 10 of 500 reactions wrongly closed, and no more than v2 plus 2.
+- VAERS 2025: suspect vaccine found from text alone at least v2's rate; with the product field at least 90%.
+- PubMed: F1 at least 0.90 and at most 2 of 109 reactions wrongly closed.
