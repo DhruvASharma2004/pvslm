@@ -47,10 +47,20 @@ def split_sentences(text):
     return [s for s in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", text) if s.strip()]
 
 
+THRESHOLD_CANDIDATES = [0.5, 0.3, 0.2, 0.1, 0.05, 0.02, 0.01, 0.005, 0.002, 0.001]
+
+
+def zero_miss_threshold(scores, labels):
+    """Largest candidate that closes no reaction report; 0.001 if none qualifies."""
+    ok = [t for t in THRESHOLD_CANDIDATES if not any(v < t and lab for v, lab in zip(scores, labels))]
+    return max(ok) if ok else 0.001
+
+
 class OpenEngine:
     CLOSE_P = 0.01  # chosen on the PubMed tune split: most closures with zero missed reaction reports
 
-    def __init__(self, alpha=0.05, close_p=None, max_len=256, filters=True, model=MODEL, calibration_rows=None):
+    def __init__(self, alpha=0.05, close_p=None, max_len=256, filters=True, model=MODEL, calibration_rows=None,
+                 vaccine_aliases=False, literature_close_p=None, spontaneous_close_p=None):
         """Default: the v2 classifier (open PMC case reports + VAERS 2023), its stored calibration scores and its
         closing threshold (artifacts/models/doc_open_v2/calibration.json, written by train_spontaneous.py).
         OpenEngine.v1() is the earlier case-report-only model. Pass calibration_rows to recalibrate from text."""
@@ -72,6 +82,22 @@ class OpenEngine:
         if close_p is not None:
             self.CLOSE_P = close_p
         self.calibration_rows, self.calibration_scores = cal, p
+        # v3: a closing threshold per report source (benchmark/v3_protocol.md). source=None keeps CLOSE_P.
+        self.SOURCE_CLOSE_P = {}
+        if model != MODEL_V1 and calibration_rows is None and os.path.exists(stored):
+            n_vaers = len(json.load(open(os.path.join(HERE, "benchmark", "vaers_train_v2.json")))["calibration"])
+            n_lit = len(p) - n_vaers
+            for name, part in (("literature", slice(0, n_lit)), ("spontaneous", slice(n_lit, None))):
+                self.SOURCE_CLOSE_P[name] = zero_miss_threshold(p[part], [r["label"] for r in cal[part]])
+        if literature_close_p is not None:
+            self.SOURCE_CLOSE_P["literature"] = literature_close_p
+        if spontaneous_close_p is not None:
+            self.SOURCE_CLOSE_P["spontaneous"] = spontaneous_close_p
+        if vaccine_aliases:
+            a = json.load(open(os.path.join(HERE, "vaccine_aliases.json")))["aliases"]
+            for k, ui in a.items():
+                if ui not in self.mesh.terms.setdefault(k, []):
+                    self.mesh.terms[k].append(ui)
         self.conformal = SplitConformalCalibrator(alpha=alpha)
         self.conformal.calibrate([v if r["label"] else 1 - v for v, r in zip(p, cal)])
 
@@ -96,7 +122,10 @@ class OpenEngine:
             out += torch.softmax(self.clf(**enc).logits, -1)[:, 1].tolist()
         return out
 
-    def process(self, title, abstract):
+    def process(self, title, abstract, source=None, products=None):
+        """source: "literature" (published case report), "spontaneous" (patient, clinician or manufacturer
+        report) or None (strictest threshold). products: the report's structured suspect-product names, if any;
+        each is coded to MeSH and added to the suspect drugs."""
         text = (title.rstrip(".") + ". " + abstract).strip()
         p_doc = self.probs([text])[0]
         pset, unsure = self.conformal.predict_set({"ADE": p_doc, "no ADE": 1 - p_doc})
@@ -108,12 +137,15 @@ class OpenEngine:
         if self.filters:
             events_by = [event_filter(s, ev) for s, ev in zip(sents, events_by)]
         top = next((i for i in ranked if drugs_by[i]), ranked[0])
-        suspect = {d["mesh_ui"]: d for d in drugs_by[top] + drugs_by[0]}
+        text_suspect = {d["mesh_ui"]: d for d in drugs_by[top] + drugs_by[0]}
+        coded = [dict(d, from_product_field=True) for name in (products or []) for d in find_mentions(self.mesh, name, "drug")]
+        suspect = {**{d["mesh_ui"]: d for d in coded}, **text_suspect}
         events = {e["mesh_ui"]: e for e in events_by[top] + events_by[0]}
         base = {"p_ade": round(p_doc, 3), "conformal_set": pset, "evidence_sentence": sents[top],
-                "suspect_drugs": list(suspect.values()), "events": list(events.values()),
+                "suspect_drugs": list(suspect.values()), "suspect_drugs_text_only": list(text_suspect.values()),
+                "events": list(events.values()),
                 "all_drugs": list({d["mesh_ui"]: d for x in drugs_by for d in x}.values())}
-        if p_doc < self.CLOSE_P:
+        if p_doc < self.SOURCE_CLOSE_P.get(source, self.CLOSE_P):
             return {"outcome": "not_ade", "reasons": [], **base}
         reasons = []
         if unsure:

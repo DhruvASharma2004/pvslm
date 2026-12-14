@@ -1,0 +1,221 @@
+{
+ "protocol_sha256": "ae387a30ea069f31cffdeccc7fe27fd6ba83c82ef9673267804e9b8308b0ebf8",
+ "testset_protocol_sha256": "ae387a30ea069f31cffdeccc7fe27fd6ba83c82ef9673267804e9b8308b0ebf8",
+ "data": "VAERS 2024, spontaneous vaccine reports; terms coded by VAERS",
+ "engine": "v3: doc_open_v2, spontaneous close_p 0.1, vaccine names",
+ "eligible": {
+  "reaction": 31506,
+  "not_reaction": 6940
+ },
+ "overall": {
+  "n": 750,
+  "n_reaction": 500,
+  "n_not_reaction": 250,
+  "auroc": 0.995,
+  "precision": 0.998,
+  "recall": 0.978,
+  "f1": 0.988,
+  "reaction_reports_wrongly_closed": 9,
+  "not_reaction_closed": 249,
+  "event_coding_hit": 0.554,
+  "n_with_mappable_term": 406
+ },
+ "routed_to_human_share": 0.353,
+ "outcomes_by_true_label": {
+  "not_reaction": {
+   "not_ade": 249,
+   "ade_review": 1,
+   "ade_auto": 0
+  },
+  "reaction": {
+   "not_ade": 9,
+   "ade_review": 264,
+   "ade_auto": 227
+  }
+ },
+ "suspect_vaccine_found": 0.574,
+ "any_vaccine_found": 0.636,
+ "event_coding": {
+  "positives_with_mappable_term": 406,
+  "share_mappable": 0.812,
+  "hit": 0.554
+ },
+ "seriousness_rules": {
+  "gold_serious": 56,
+  "sensitivity": 0.339,
+  "specificity": 0.993
+ },
+ "seriousness_rules_v2": {
+  "gold_serious": 56,
+  "sensitivity": 0.607,
+  "specificity": 0.984
+ },
+ "subgroups": {
+  "covid": {
+   "n": 275,
+   "n_reaction": 227,
+   "n_not_reaction": 48,
+   "auroc": 0.996,
+   "precision": 1.0,
+   "recall": 0.982,
+   "f1": 0.991,
+   "reaction_reports_wrongly_closed": 3,
+   "not_reaction_closed": 48,
+   "event_coding_hit": 0.567,
+   "n_with_mappable_term": 194
+  },
+  "other_vaccines": {
+   "n": 475,
+   "n_reaction": 273,
+   "n_not_reaction": 202,
+   "auroc": 0.995,
+   "precision": 0.996,
+   "recall": 0.974,
+   "f1": 0.985,
+   "reaction_reports_wrongly_closed": 6,
+   "not_reaction_closed": 201,
+   "event_coding_hit": 0.542,
+   "n_with_mappable_term": 212
+  },
+  "manufacturer_reports": {
+   "n": 293,
+   "n_reaction": 164,
+   "n_not_reaction": 129,
+   "auroc": 0.998,
+   "precision": 0.994,
+   "recall": 1.0,
+   "f1": 0.997,
+   "reaction_reports_wrongly_closed": 0,
+   "not_reaction_closed": 128,
+   "event_coding_hit": 0.608,
+   "n_with_mappable_term": 130
+  },
+  "direct_reports": {
+   "n": 457,
+   "n_reaction": 336,
+   "n_not_reaction": 121,
+   "auroc": 0.995,
+   "precision": 1.0,
+   "recall": 0.967,
+   "f1": 0.983,
+   "reaction_reports_wrongly_closed": 9,
+   "not_reaction_closed": 121,
+   "event_coding_hit": 0.529,
+   "n_with_mappable_term": 276
+  }
+ },
+ "wrongly_closed_reaction_reports": [
+  {
+   "vaers_id": "2782226",
+   "p_ade": 0.028,
+   "terms": [
+    "Abdominal pain upper",
+    "Abnormal behaviour",
+    "Balance disorder",
+    "Crying",
+    "Dehydration",
+    "Diarrhoea",
+    "Dizziness",
+    "Fall",
+    "Feeling abnormal",
+    "Gastroenteritis viral",
+    "Head injury",
+    "Irritability",
+    "Screaming"
+   ]
+  },
+  {
+   "vaers_id": "2752583",
+   "p_ade": 0.011,
+   "terms": [
+    "Abdominal discomfort",
+    "Abdominal pain",
+    "Blood urea increased",
+    "COVID-19",
+    "Dehydration",
+    "Diarrhoea",
+    "Dyspnoea",
+    "Electrocardiogram abnormal",
+    "Faeces discoloured",
+    "Fatigue",
+    "Hyperglycaemia",
+    "Hypophagia",
+    "Laboratory test abnormal",
+    "Nausea",
+    "Pulmonary imaging procedure normal",
+    "SARS-CoV-2 test positive",
+    "Sinus tachycardia",
+    "Tachycardia",
+    "Tachypnoea",
+    "White blood cell count increased"
+   ]
+  },
+  {
+   "vaers_id": "2785650",
+   "p_ade": 0.001,
+   "terms": [
+    "Unevaluable event"
+   ]
+  },
+  {
+   "vaers_id": "2788078",
+   "p_ade": 0.1,
+   "terms": [
+    "Injection site erythema",
+    "Injection site pain"
+   ]
+  },
+  {
+   "vaers_id": "2785284",
+   "p_ade": 0.001,
+   "terms": [
+    "Extra dose administered",
+    "Fatigue"
+   ]
+  },
+  {
+   "vaers_id": "2810077",
+   "p_ade": 0.04,
+   "terms": [
+    "Anxiety",
+    "Asthenia",
+    "Extra dose administered",
+    "Fatigue",
+    "Hypoaesthesia"
+   ]
+  },
+  {
+   "vaers_id": "2784705",
+   "p_ade": 0.002,
+   "terms": [
+    "Malaise",
+    "Pain",
+    "Pruritus",
+    "Rash macular",
+    "Skin warm",
+    "Tenderness"
+   ]
+  },
+  {
+   "vaers_id": "2797056",
+   "p_ade": 0.0,
+   "terms": [
+    "Injection site pain",
+    "Product administered to patient of inappropriate age"
+   ]
+  },
+  {
+   "vaers_id": "2772306",
+   "p_ade": 0.006,
+   "terms": [
+    "Unevaluable event"
+   ]
+  }
+ ],
+ "post_hoc_median_p_ade": {
+  "reaction_manufacturer": 0.999,
+  "reaction_direct": 1.0,
+  "not_reaction_manufacturer": 0.001,
+  "not_reaction_direct": 0.001
+ }
+}

@@ -79,6 +79,15 @@ def build(folder, seed=2026, path=TESTSET):
     print(f"eligible: {len(pos)} reaction, {len(neg)} not a reaction; sampled 500 + 250")
 
 
+def read_vax_names(folder):
+    year = read_year(folder)
+    out = {}
+    with open(os.path.join(folder, f"{year}VAERSVAX.csv"), encoding="latin-1", newline="") as fh:
+        for r in csv.DictReader(fh):
+            out.setdefault(r["VAERS_ID"].lstrip("0"), []).append(r["VAX_NAME"])
+    return out
+
+
 def read_year(folder):
     return next(f[:4] for f in os.listdir(folder) if f.endswith("VAERSDATA.csv"))
 
@@ -93,7 +102,7 @@ def sha(path):
     return hashlib.sha256(open(path, "rb").read()).hexdigest()
 
 
-def run(folder, engine=None, testset=TESTSET, out_path=OUT, label_engine="OpenEngine() as shipped: close_p 0.01, alpha 0.05, filters on"):
+def run(folder, engine=None, testset=TESTSET, out_path=OUT, label_engine="OpenEngine() as shipped: close_p 0.01, alpha 0.05, filters on", source=None, use_products=False):
     from sklearn.metrics import precision_recall_fscore_support, roc_auc_score
     from inference_engine import RuleBasedBaseline
     from mesh_normalise import norm
@@ -101,6 +110,7 @@ def run(folder, engine=None, testset=TESTSET, out_path=OUT, label_engine="OpenEn
     from seriousness_v2 import seriousness as seriousness_v2
 
     data, pts, vax = read(folder)
+    names = read_vax_names(folder) if use_products else {}
     ts = json.load(open(testset))
     eng, rules = engine or OpenEngine.v1(), RuleBasedBaseline()
     M = eng.mesh
@@ -121,7 +131,7 @@ def run(folder, engine=None, testset=TESTSET, out_path=OUT, label_engine="OpenEn
     rows = []
     for n, it in enumerate(ts["items"], 1):
         r = data[it["vaers_id"]]
-        res = eng.process("", r["SYMPTOM_TEXT"])
+        res = eng.process("", r["SYMPTOM_TEXT"], source=source, products=names.get(it["vaers_id"]))
         terms = sorted(pts[it["vaers_id"]])
         gold = gold_headings(terms)
         rows.append({
@@ -130,6 +140,7 @@ def run(folder, engine=None, testset=TESTSET, out_path=OUT, label_engine="OpenEn
             "manufacturer_report": bool(r["SPLTTYPE"].strip()),
             "terms": terms, "gold_headings": sorted(gold),
             "suspect_vaccine": any(is_vaccine(d["record_ui"]) for d in res["suspect_drugs"]),
+            "suspect_vaccine_text_only": any(is_vaccine(d["record_ui"]) for d in res.get("suspect_drugs_text_only", res["suspect_drugs"])),
             "any_vaccine": any(is_vaccine(d["record_ui"]) for d in res["all_drugs"]),
             "event_hit": bool(gold) and any(e["mesh_ui"] in gold for e in res["events"]),
             "gold_serious": any(r[c].strip() == "Y" for c in SERIOUS_COLS),
@@ -169,6 +180,8 @@ def run(folder, engine=None, testset=TESTSET, out_path=OUT, label_engine="OpenEn
                                           for o in ("not_ade", "ade_review", "ade_auto")}
                                    for lab, v in (("not_reaction", 0), ("reaction", 1))},
         "suspect_vaccine_found": round(sum(x["suspect_vaccine"] for x in pos) / len(pos), 3),
+        **({"suspect_vaccine_found_text_only": round(sum(x["suspect_vaccine_text_only"] for x in pos) / len(pos), 3),
+            "product_field_used": True} if use_products else {}),
         "any_vaccine_found": round(sum(x["any_vaccine"] for x in pos) / len(pos), 3),
         "event_coding": {"positives_with_mappable_term": len(mapp), "share_mappable": round(len(mapp) / len(pos), 3),
                          "hit": round(sum(x["event_hit"] for x in mapp) / len(mapp), 3)},
@@ -233,6 +246,42 @@ def run_2024(folder_2024, folder_2023):
     json.dump({"v2_protocol_sha256": sha(V2_PROTOCOL), **tmp}, open(os.path.join(HERE, "benchmark", "vaers_2024.json"), "w"), indent=1)
 
 
+V3_PROTOCOL = os.path.join(HERE, "benchmark", "v3_protocol.md")
+TESTSET_2025 = os.path.join(HERE, "benchmark", "vaers_testset_2025.json")
+
+
+def build_2025(folder_2025):
+    build(folder_2025, seed=2029, path=TESTSET_2025)
+    d = json.load(open(TESTSET_2025)); d["v3_protocol_sha256"] = sha(V3_PROTOCOL)
+    json.dump(d, open(TESTSET_2025, "w"), indent=1)
+
+
+def run_v3(folder, testset, tag, with_v2=True):
+    """v2 as shipped and v3 (vaccine names, source="spontaneous") on one test set."""
+    from open_engine import OpenEngine
+    out = {"v3_protocol_sha256": sha(V3_PROTOCOL)}
+    if tag == "2024":  # the pre-amendment v3, kept for the record
+        runs = [("v3", OpenEngine(vaccine_aliases=True), "v3: doc_open_v2, spontaneous close_p 0.1, vaccine names", "spontaneous", False)]
+    else:
+        runs = [("v31", OpenEngine(vaccine_aliases=True), "v3.1: doc_open_v2, close_p 0.001, vaccine names, product field", None, True)]
+    if with_v2:
+        runs.insert(0, ("v2", OpenEngine(), "v2: OpenEngine() as shipped, close_p 0.001", None, False))
+    for name, eng, lab, source, prods in runs:
+        path = os.path.join(HERE, "benchmark", f"vaers_{tag}_{name}.json")
+        run(folder, eng, testset, path, lab, source=source, use_products=prods)
+        out[name] = json.load(open(path))
+    json.dump(out, open(os.path.join(HERE, "benchmark", f"vaers_{tag}_v3test.json"), "w"), indent=1)
+
+
+def run_2025(folder_2025):
+    run_v3(folder_2025, TESTSET_2025, "2025")
+
+
+def run_2024_v3(folder_2024):
+    run_v3(folder_2024, TESTSET_2024, "2024", with_v2=False)
+
+
 if __name__ == "__main__":
-    cmd = {"build": build, "run": run, "run-v2": run_v2, "build-2024": build_2024, "run-2024": run_2024}[sys.argv[1]]
+    cmd = {"build": build, "run": run, "run-v2": run_v2, "build-2024": build_2024, "run-2024": run_2024,
+           "build-2025": build_2025, "run-2025": run_2025, "run-2024-v3": run_2024_v3}[sys.argv[1]]
     cmd(*sys.argv[2:])

@@ -19,16 +19,20 @@ from pubmed_realworld import load
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
-def main(filters=True, v2_folder=None):
+def main(filters=True, v2_folder=None, v3=False):
     """v2_folder: path to the unzipped VAERS 2023 data -> score the v2 model with its own calibrated
     closing threshold (benchmark/spontaneous_v2_protocol.md) instead of choosing one on the tune split."""
     from open_engine import OpenEngine
-    eng = OpenEngine.v2(v2_folder) if v2_folder else OpenEngine.v1(filters=filters)
+    if v3:  # benchmark/v3_protocol.md: stored v2 calibration, per-source threshold, vaccine names
+        eng = OpenEngine(vaccine_aliases=True)
+    else:
+        eng = OpenEngine.v2(v2_folder) if v2_folder else OpenEngine.v1(filters=filters)
+    source = "literature" if v3 else None
     M = eng.mesh
     items = load()
     rows = []
     for it in items:
-        r = eng.process(it["title"], it["abstract"])
+        r = eng.process(it["title"], it["abstract"], source=source)
         rows.append({**{k: it[k] for k in ("pmid", "label", "split", "mesh_drugs", "mesh_events")}, **r})
 
     tune = [r for r in rows if r["split"] == "tune"]
@@ -40,6 +44,8 @@ def main(filters=True, v2_folder=None):
     close_p = max(ok, key=lambda t: sum(r["p_ade"] < t for r in tune if not r["label"])) if ok else min(cands)
     if v2_folder:
         close_p = eng.CLOSE_P
+    if v3:
+        close_p = eng.SOURCE_CLOSE_P["literature"]
 
     def outcome(r):
         if r["p_ade"] < close_p:
@@ -79,7 +85,10 @@ def main(filters=True, v2_folder=None):
         "missed_reaction_reports": [{"pmid": r["pmid"], "p": r["p_ade"], "mesh_drugs": r["mesh_drugs"]}
                                     for r in pos if outcome(r) == "not_ade"],
     }
-    name = "realworld_open_v2.json" if v2_folder else "realworld_open.json" if filters else "realworld_open_nofilter.json"
+    name = "realworld_open_v3.json" if v3 else "realworld_open_v2.json" if v2_folder else "realworld_open.json" if filters else "realworld_open_nofilter.json"
+    if v3:
+        res["model"] = "v3: doc_open_v2, source=literature threshold, vaccine names (benchmark/v3_protocol.md)"
+        res.pop("close_threshold_chosen_on_tune"); res["close_threshold"] = close_p
     if v2_folder:
         res["model"] = "doc_open_v2 (open data + VAERS 2023), close_p from its calibration set"
         res.pop("close_threshold_chosen_on_tune"); res["close_threshold"] = close_p
@@ -90,4 +99,4 @@ def main(filters=True, v2_folder=None):
 if __name__ == "__main__":
     import sys
     v2 = sys.argv[sys.argv.index("--v2") + 1] if "--v2" in sys.argv else None
-    main(filters="--no-filters" not in sys.argv, v2_folder=v2)
+    main(filters="--no-filters" not in sys.argv, v2_folder=v2, v3="--v3" in sys.argv)
