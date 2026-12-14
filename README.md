@@ -8,6 +8,8 @@ Pharmacovigilance teams turn free-text reports into coded, assessed cases: what 
 
 **Status: research prototype.** Worked examples are synthetic (PVX-101 and PVX-202 are fictional compounds); the real-world test uses published PubMed case reports. Nothing here is validated for regulated (GxP) use.
 
+**It does not work on spontaneous reports.** On 750 VAERS reports it scored below chance (AUROC 0.20) and wrongly closed 105 of 500 real reactions: it learned the writing style of published case reports, not what a reaction is. Use it on published case reports only. Details below.
+
 ## Benchmark
 
 Scored on held-out data that no model or rule saw during development. Full method, every score and every failure: [`benchmark/REPORT.md`](benchmark/REPORT.md).
@@ -37,6 +39,19 @@ Scored on held-out data that no model or rule saw during development. Full metho
 | Real reaction reports wrongly closed | **0 of 109** |
 | Suspect drug found | 90% |
 | Event coded to the same MeSH heading as NLM | 79% |
+
+**Spontaneous-report test: failed.** 750 VAERS 2023 reports (500 reactions, 250 with no adverse event), terms coded by VAERS staff. Protocol committed before the run: [`benchmark/vaers_protocol.md`](benchmark/vaers_protocol.md).
+
+| Task | Result |
+|---|---|
+| Spotting reaction reports | **AUROC 0.20** (below chance), F1 0.26 |
+| Real reaction reports wrongly closed | **105 of 500** (89 of 301 written directly by patients or clinicians) |
+| Reports sent to a human | 81% |
+| Suspect vaccine found | 37% |
+| Event coded to a matching VAERS term | 20% |
+| Serious cases caught by the rule module | 29% (specificity 99%) |
+
+Why: manufacturer-written reports of product errors with no adverse event scored a median 0.91; reactions in a patient's or clinician's own words scored 0.02. The classifier rewards formal case-report phrasing. Fixing this needs spontaneous-report training text, not a threshold change.
 
 ## What it does
 
@@ -73,6 +88,10 @@ python3 evaluate_realworld.py          # real-world benchmark (~5 min on CPU)
 python3 open_data.py build             # CC BY / CC0 PMC case reports 2012-2020 (~25 min, NCBI rate limits)
 python3 train_open_model.py            # ~30 min on 2 CPU cores
 python3 evaluate_open.py               # real-world benchmark for the open stack
+
+# spontaneous-report test: download 2023VAERSData.zip from vaers.hhs.gov and unzip it
+python3 evaluate_vaers.py build 2023VAERSData   # sample per benchmark/vaers_protocol.md
+python3 evaluate_vaers.py run 2023VAERSData     # ~10 min on CPU -> benchmark/vaers.json
 ```
 
 ```python
@@ -90,7 +109,7 @@ r["suspect_drugs"], r["events"], r["evidence_sentence"], r["reasons"]
 - The trained models learned from published case-report sentences, not company case narratives. Published case reports are written to describe a reaction, so they are easier than spontaneous reports.
 - The older stack's closing rule misses about 6% of real reaction reports (`strict=True` lowers this). The open stack missed none of 109, but that is one test set.
 - ADE-Corpus-V2 is listed with an unknown licence, so the older sentence models are research demos only. The open stack avoids it: its training text is CC BY / CC0 (attribution list in `benchmark/open_training_sources.json`).
-- The open classifier is trained and tested on the same kind of text (MeSH-labelled case reports), so its scores are in-distribution. Spontaneous reports and company narratives will be harder.
+- The open classifier is trained and tested on the same kind of text (MeSH-labelled case reports), so its scores are in-distribution. On spontaneous VAERS reports it failed (AUROC 0.20, 105 of 500 reactions wrongly closed). Company narratives are untested.
 - MedDRA terms here are a small demo subset. Real use needs a licensed MedDRA dictionary; MeSH is the open stand-in.
 - Background incidence rates in the signal examples are illustrative placeholders.
 - No component is validated for regulated use, and none replaces a qualified safety physician.

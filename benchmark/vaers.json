@@ -1,0 +1,1535 @@
+{
+ "protocol_sha256": "ae387a30ea069f31cffdeccc7fe27fd6ba83c82ef9673267804e9b8308b0ebf8",
+ "testset_protocol_sha256": "ae387a30ea069f31cffdeccc7fe27fd6ba83c82ef9673267804e9b8308b0ebf8",
+ "data": "VAERS 2023 (files dated 2026-11-30), spontaneous vaccine reports; terms coded by VAERS",
+ "engine": "OpenEngine() as shipped: close_p 0.01, alpha 0.05, filters on",
+ "eligible": {
+  "reaction": 59438,
+  "not_reaction": 13354
+ },
+ "overall": {
+  "n": 750,
+  "n_reaction": 500,
+  "n_not_reaction": 250,
+  "auroc": 0.203,
+  "precision": 0.389,
+  "recall": 0.2,
+  "f1": 0.264,
+  "reaction_reports_wrongly_closed": 105,
+  "not_reaction_closed": 2,
+  "event_coding_hit": 0.199,
+  "n_with_mappable_term": 443
+ },
+ "routed_to_human_share": 0.808,
+ "outcomes_by_true_label": {
+  "not_reaction": {
+   "not_ade": 2,
+   "ade_review": 238,
+   "ade_auto": 10
+  },
+  "reaction": {
+   "not_ade": 105,
+   "ade_review": 368,
+   "ade_auto": 27
+  }
+ },
+ "suspect_vaccine_found": 0.37,
+ "any_vaccine_found": 0.446,
+ "event_coding": {
+  "positives_with_mappable_term": 443,
+  "share_mappable": 0.886,
+  "hit": 0.199
+ },
+ "seriousness_rules": {
+  "gold_serious": 150,
+  "sensitivity": 0.293,
+  "specificity": 0.986
+ },
+ "subgroups": {
+  "covid": {
+   "n": 471,
+   "n_reaction": 339,
+   "n_not_reaction": 132,
+   "auroc": 0.156,
+   "precision": 0.369,
+   "recall": 0.121,
+   "f1": 0.182,
+   "reaction_reports_wrongly_closed": 81,
+   "not_reaction_closed": 1,
+   "event_coding_hit": 0.169,
+   "n_with_mappable_term": 313
+  },
+  "other_vaccines": {
+   "n": 279,
+   "n_reaction": 161,
+   "n_not_reaction": 118,
+   "auroc": 0.31,
+   "precision": 0.404,
+   "recall": 0.366,
+   "f1": 0.384,
+   "reaction_reports_wrongly_closed": 24,
+   "not_reaction_closed": 1,
+   "event_coding_hit": 0.269,
+   "n_with_mappable_term": 130
+  },
+  "manufacturer_reports": {
+   "n": 361,
+   "n_reaction": 199,
+   "n_not_reaction": 162,
+   "auroc": 0.313,
+   "precision": 0.366,
+   "recall": 0.432,
+   "f1": 0.396,
+   "reaction_reports_wrongly_closed": 16,
+   "not_reaction_closed": 0,
+   "event_coding_hit": 0.281,
+   "n_with_mappable_term": 171
+  },
+  "direct_reports": {
+   "n": 389,
+   "n_reaction": 301,
+   "n_not_reaction": 88,
+   "auroc": 0.183,
+   "precision": 0.636,
+   "recall": 0.047,
+   "f1": 0.087,
+   "reaction_reports_wrongly_closed": 89,
+   "not_reaction_closed": 2,
+   "event_coding_hit": 0.147,
+   "n_with_mappable_term": 272
+  }
+ },
+ "wrongly_closed_reaction_reports": [
+  {
+   "vaers_id": "2570623",
+   "p_ade": 0.008,
+   "terms": [
+    "COVID-19",
+    "Cough",
+    "Fatigue",
+    "Feeling abnormal",
+    "Influenza like illness",
+    "Malaise",
+    "Oropharyngeal pain",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2629728",
+   "p_ade": 0.002,
+   "terms": [
+    "Anaemia",
+    "Asthenia",
+    "Bundle branch block right",
+    "COVID-19",
+    "Chest X-ray normal",
+    "Computerised tomogram head normal",
+    "Condition aggravated",
+    "Cough",
+    "Electrocardiogram abnormal",
+    "Fall",
+    "Full blood count abnormal",
+    "Gait disturbance",
+    "Hypertension",
+    "Loss of personal independence in daily activities",
+    "Magnetic resonance imaging head normal",
+    "Metabolic function test normal",
+    "SARS-CoV-2 test positive",
+    "Scan with contrast normal",
+    "Seizure like phenomena",
+    "Sinus rhythm",
+    "Skin laceration",
+    "Suture insertion",
+    "Tachypnoea",
+    "Troponin"
+   ]
+  },
+  {
+   "vaers_id": "2709806",
+   "p_ade": 0.005,
+   "terms": [
+    "Injection site erythema",
+    "Injection site swelling"
+   ]
+  },
+  {
+   "vaers_id": "2657745",
+   "p_ade": 0.008,
+   "terms": [
+    "Acute respiratory failure",
+    "COVID-19 pneumonia",
+    "Dyspnoea"
+   ]
+  },
+  {
+   "vaers_id": "2701447",
+   "p_ade": 0.007,
+   "terms": [
+    "Hypotonia",
+    "Immediate post-injection reaction",
+    "Pallor",
+    "Snoring"
+   ]
+  },
+  {
+   "vaers_id": "2599727",
+   "p_ade": 0.005,
+   "terms": [
+    "Bacterial infection",
+    "Biopsy bone marrow abnormal",
+    "COVID-19",
+    "Condition aggravated",
+    "Death",
+    "Leukaemia",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2215841",
+   "p_ade": 0.006,
+   "terms": [
+    "COVID-19",
+    "Dyspnoea",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2573450",
+   "p_ade": 0.005,
+   "terms": [
+    "Anticoagulant therapy",
+    "Chest X-ray",
+    "Coagulation test",
+    "Computerised tomogram abnormal",
+    "Deep vein thrombosis",
+    "Dyspnoea",
+    "Echocardiogram",
+    "Electrocardiogram",
+    "Full blood count",
+    "Metabolic function test",
+    "Oxygen saturation decreased",
+    "Pulmonary embolism",
+    "Tumour marker test",
+    "Ultrasound Doppler abnormal"
+   ]
+  },
+  {
+   "vaers_id": "2635221",
+   "p_ade": 0.007,
+   "terms": [
+    "Arthralgia",
+    "Contusion",
+    "Inflammation",
+    "Injection site pain",
+    "Injection site swelling"
+   ]
+  },
+  {
+   "vaers_id": "2612275",
+   "p_ade": 0.006,
+   "terms": [
+    "Acute left ventricular failure",
+    "Deep vein thrombosis"
+   ]
+  },
+  {
+   "vaers_id": "2621534",
+   "p_ade": 0.007,
+   "terms": [
+    "Burning sensation",
+    "COVID-19",
+    "Cough",
+    "Eye irritation",
+    "Fatigue",
+    "Pain",
+    "Pruritus",
+    "Pyrexia",
+    "SARS-CoV-2 test positive",
+    "Toothache"
+   ]
+  },
+  {
+   "vaers_id": "2567640",
+   "p_ade": 0.009,
+   "terms": [
+    "Injection site erythema",
+    "Malaise",
+    "Pyrexia",
+    "Vaccination site swelling",
+    "Vaccination site warmth"
+   ]
+  },
+  {
+   "vaers_id": "2655108",
+   "p_ade": 0.003,
+   "terms": [
+    "Acute respiratory failure",
+    "Angiogram pulmonary normal",
+    "Blast cells present",
+    "Blood culture negative",
+    "Blood lactic acid increased",
+    "Blood potassium decreased",
+    "Body temperature increased",
+    "Brain natriuretic peptide increased",
+    "COVID-19 pneumonia",
+    "Computerised tomogram thorax abnormal",
+    "Cough",
+    "Dyspnoea",
+    "Echocardiogram normal",
+    "Ejection fraction",
+    "Glycosylated haemoglobin increased",
+    "Hypokalaemia",
+    "Hypovolaemia",
+    "Hypoxia",
+    "Infection",
+    "Leukocytosis",
+    "Lung infiltration",
+    "Malaise",
+    "Monocyte count",
+    "Mycoplasma test negative",
+    "Platelet count decreased",
+    "Procalcitonin",
+    "Respiratory tract congestion",
+    "SARS-CoV-2 test positive",
+    "Sepsis",
+    "Sinus tachycardia",
+    "Smear test",
+    "Sputum culture",
+    "Tachycardia",
+    "Tachypnoea",
+    "Thrombocytopenia",
+    "Urine antigen test",
+    "White blood cell count increased"
+   ]
+  },
+  {
+   "vaers_id": "2608378",
+   "p_ade": 0.01,
+   "terms": [
+    "COVID-19",
+    "Fatigue",
+    "Headache",
+    "Oropharyngeal pain",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2636728",
+   "p_ade": 0.009,
+   "terms": [
+    "Rash",
+    "Rash pruritic"
+   ]
+  },
+  {
+   "vaers_id": "2552222",
+   "p_ade": 0.01,
+   "terms": [
+    "Arthralgia"
+   ]
+  },
+  {
+   "vaers_id": "2567747",
+   "p_ade": 0.003,
+   "terms": [
+    "Acute respiratory failure",
+    "Asthenia",
+    "COVID-19",
+    "COVID-19 pneumonia",
+    "Chills",
+    "Cough",
+    "Dyspnoea",
+    "Hyperhidrosis",
+    "Oxygen saturation increased",
+    "Pyrexia",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2625635",
+   "p_ade": 0.004,
+   "terms": [
+    "Acute respiratory failure",
+    "Atrial fibrillation",
+    "COVID-19",
+    "Death",
+    "Dyspnoea",
+    "Endotracheal intubation",
+    "Hypervolaemia",
+    "Pneumonia",
+    "Renal failure",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2574707",
+   "p_ade": 0.009,
+   "terms": [
+    "Cerebral haematoma",
+    "Haemorrhagic stroke",
+    "Laboratory test"
+   ]
+  },
+  {
+   "vaers_id": "2722494",
+   "p_ade": 0.008,
+   "terms": [
+    "Ascending flaccid paralysis",
+    "CSF protein increased",
+    "Endotracheal intubation",
+    "Guillain-Barre syndrome"
+   ]
+  },
+  {
+   "vaers_id": "2651378",
+   "p_ade": 0.006,
+   "terms": [
+    "Acute respiratory failure",
+    "Chronic respiratory failure",
+    "Hypoxia",
+    "Obstructive sleep apnoea syndrome",
+    "Respiratory failure",
+    "Symptom recurrence"
+   ]
+  },
+  {
+   "vaers_id": "2705727",
+   "p_ade": 0.007,
+   "terms": [
+    "Arthralgia",
+    "Joint swelling",
+    "Pyrexia"
+   ]
+  },
+  {
+   "vaers_id": "2679322",
+   "p_ade": 0.007,
+   "terms": [
+    "Delivery",
+    "Live birth",
+    "Obstructive sleep apnoea syndrome"
+   ]
+  },
+  {
+   "vaers_id": "2639616",
+   "p_ade": 0.007,
+   "terms": [
+    "Cerebellar artery occlusion",
+    "Cerebrovascular accident",
+    "Ischaemic stroke"
+   ]
+  },
+  {
+   "vaers_id": "2581477",
+   "p_ade": 0.003,
+   "terms": [
+    "Alanine aminotransferase normal",
+    "Anion gap",
+    "Aspartate aminotransferase increased",
+    "Bacterial test positive",
+    "Balance disorder",
+    "Basophil count decreased",
+    "Basophil percentage decreased",
+    "Benign prostatic hyperplasia",
+    "Bilirubin urine",
+    "Blood albumin normal",
+    "Blood alkaline phosphatase decreased",
+    "Blood bilirubin normal",
+    "Blood calcium decreased",
+    "Blood chloride decreased",
+    "Blood creatine phosphokinase normal",
+    "Blood creatinine normal",
+    "Blood glucose increased",
+    "Blood lactic acid normal",
+    "Blood potassium normal",
+    "Blood sodium decreased",
+    "Blood urea normal",
+    "Brain natriuretic peptide increased",
+    "COVID-19",
+    "COVID-19 pneumonia",
+    "Carbon dioxide normal",
+    "Cardiac failure congestive",
+    "Chromaturia",
+    "Coma scale",
+    "Computerised tomogram abdomen normal",
+    "Computerised tomogram head normal",
+    "Condition aggravated",
+    "Confusional state",
+    "Constipation",
+    "Coronary artery disease",
+    "Cough",
+    "Creatinine renal clearance decreased",
+    "Dehydration",
+    "Depression",
+    "Diabetes mellitus",
+    "Eosinophil count decreased",
+    "Eosinophil percentage decreased",
+    "Fall",
+    "Gastrooesophageal reflux disease",
+    "Glomerular filtration rate normal",
+    "Glucose urine present",
+    "Haematocrit normal",
+    "Haematology test abnormal",
+    "Haemoglobin normal",
+    "Haemoglobin urine present",
+    "Hepatic cirrhosis",
+    "Hyperlipidaemia",
+    "Hypertension",
+    "Hyponatraemia",
+    "Hypoxia",
+    "Influenza A virus test negative",
+    "Influenza B virus test",
+    "Laboratory test abnormal",
+    "Lung opacity",
+    "Lymphocyte count decreased",
+    "Lymphocyte percentage decreased",
+    "Mean cell haemoglobin concentration normal",
+    "Mean cell haemoglobin normal",
+    "Mean cell volume normal",
+    "Mean platelet volume normal",
+    "Mental status changes",
+    "Monocyte count",
+    "Monocyte percentage",
+    "Nausea",
+    "Neutrophil count increased",
+    "Neutrophil percentage increased",
+    "Nitrite urine absent",
+    "Pallor",
+    "Platelet count decreased",
+    "Pneumonia",
+    "Pneumonia bacterial",
+    "Protein total decreased",
+    "Protein urine",
+    "Pulmonary oedema",
+    "Pyrexia",
+    "Red blood cell count normal",
+    "Red blood cells urine negative",
+    "Red cell distribution width increased",
+    "Rhinitis allergic",
+    "SARS-CoV-2 test positive",
+    "Sepsis",
+    "Specific gravity urine normal",
+    "Superinfection",
+    "Tachycardia",
+    "Troponin I",
+    "Urinary sediment",
+    "Urine analysis abnormal",
+    "Urine ketone body absent",
+    "Urine leukocyte esterase",
+    "Urobilinogen urine",
+    "Vomiting",
+    "White blood cell count increased",
+    "White blood cells urine negative",
+    "pH urine normal"
+   ]
+  },
+  {
+   "vaers_id": "2719933",
+   "p_ade": 0.01,
+   "terms": [
+    "Arthralgia",
+    "Chills",
+    "Dysphagia",
+    "Eye swelling",
+    "Headache",
+    "Oral pruritus",
+    "Pruritus",
+    "Rash",
+    "Sleep disorder",
+    "Swelling",
+    "Urticaria"
+   ]
+  },
+  {
+   "vaers_id": "2657782",
+   "p_ade": 0.004,
+   "terms": [
+    "Aphasia",
+    "Back pain",
+    "Cognitive disorder",
+    "Confusional state",
+    "Headache",
+    "Hypoaesthesia",
+    "Injection site hypoaesthesia",
+    "Injection site pain",
+    "Ischaemic stroke",
+    "Neck pain",
+    "Reading disorder"
+   ]
+  },
+  {
+   "vaers_id": "2684104",
+   "p_ade": 0.005,
+   "terms": [
+    "Computerised tomogram abdomen",
+    "Culture urine",
+    "Pollakiuria",
+    "Ultrasound abdomen",
+    "Urinary tract infection"
+   ]
+  },
+  {
+   "vaers_id": "2641651",
+   "p_ade": 0.01,
+   "terms": [
+    "Anxiety",
+    "Brain fog",
+    "Depression",
+    "Disturbance in attention",
+    "Fatigue",
+    "Headache",
+    "Memory impairment",
+    "Mental disorder"
+   ]
+  },
+  {
+   "vaers_id": "2685633",
+   "p_ade": 0.008,
+   "terms": [
+    "Erythema",
+    "Inflammation",
+    "Neck pain",
+    "Pain",
+    "Pain in extremity",
+    "Skin warm"
+   ]
+  },
+  {
+   "vaers_id": "2673549",
+   "p_ade": 0.009,
+   "terms": [
+    "Bell's palsy",
+    "Facial paresis",
+    "Symptom recurrence"
+   ]
+  },
+  {
+   "vaers_id": "2712736",
+   "p_ade": 0.01,
+   "terms": [
+    "Arthralgia",
+    "Arthritis",
+    "Asthenia",
+    "Colitis",
+    "Condition aggravated",
+    "Dizziness",
+    "Dyspnoea",
+    "Metabolic function test normal",
+    "Mobility decreased"
+   ]
+  },
+  {
+   "vaers_id": "2650949",
+   "p_ade": 0.005,
+   "terms": [
+    "Acute myocardial infarction",
+    "Acute respiratory failure",
+    "Respiratory failure"
+   ]
+  },
+  {
+   "vaers_id": "2715997",
+   "p_ade": 0.007,
+   "terms": [
+    "Arthralgia",
+    "Injected limb mobility decreased",
+    "Muscular weakness",
+    "Pain"
+   ]
+  },
+  {
+   "vaers_id": "2636746",
+   "p_ade": 0.005,
+   "terms": [
+    "Acute respiratory failure",
+    "Deep vein thrombosis",
+    "Sleep apnoea syndrome"
+   ]
+  },
+  {
+   "vaers_id": "2695682",
+   "p_ade": 0.009,
+   "terms": [
+    "Deep vein thrombosis",
+    "Muscle spasms",
+    "Ultrasound Doppler abnormal"
+   ]
+  },
+  {
+   "vaers_id": "2684444",
+   "p_ade": 0.003,
+   "terms": [
+    "Asthenia",
+    "Benign prostatic hyperplasia",
+    "Blood creatine phosphokinase increased",
+    "COVID-19",
+    "Condition aggravated",
+    "Dysstasia",
+    "Essential hypertension",
+    "Rhabdomyolysis",
+    "SARS-CoV-2 test positive",
+    "Supraventricular tachycardia",
+    "Type 2 diabetes mellitus",
+    "Upper respiratory tract infection"
+   ]
+  },
+  {
+   "vaers_id": "2604820",
+   "p_ade": 0.005,
+   "terms": [
+    "Acute kidney injury",
+    "Acute respiratory failure",
+    "COVID-19",
+    "Death",
+    "Dyspnoea",
+    "Lethargy",
+    "Mental status changes",
+    "Sepsis",
+    "Urinary tract infection"
+   ]
+  },
+  {
+   "vaers_id": "2646060",
+   "p_ade": 0.008,
+   "terms": [
+    "Aortic valve thickening",
+    "Arrhythmia",
+    "Carditis",
+    "Chest pain",
+    "Echocardiogram",
+    "Electrocardiogram",
+    "Electrocardiogram ambulatory",
+    "Mitral valve thickening",
+    "Palpitations",
+    "Tricuspid valve incompetence"
+   ]
+  },
+  {
+   "vaers_id": "2550025",
+   "p_ade": 0.005,
+   "terms": [
+    "Asthenia",
+    "COVID-19",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2711507",
+   "p_ade": 0.006,
+   "terms": [
+    "Fatigue",
+    "Neck pain",
+    "Pain in extremity"
+   ]
+  },
+  {
+   "vaers_id": "2701577",
+   "p_ade": 0.007,
+   "terms": [
+    "Demyelination",
+    "Dysarthria",
+    "Dysgraphia",
+    "Magnetic resonance imaging abnormal",
+    "Muscular weakness"
+   ]
+  },
+  {
+   "vaers_id": "2657357",
+   "p_ade": 0.005,
+   "terms": [
+    "COVID-19",
+    "Drug ineffective",
+    "Interchange of vaccine products"
+   ]
+  },
+  {
+   "vaers_id": "2604991",
+   "p_ade": 0.009,
+   "terms": [
+    "COVID-19",
+    "Facial pain",
+    "Malaise",
+    "SARS-CoV-2 test positive",
+    "Wheezing"
+   ]
+  },
+  {
+   "vaers_id": "2687882",
+   "p_ade": 0.007,
+   "terms": [
+    "Acute respiratory failure",
+    "Respiratory failure"
+   ]
+  },
+  {
+   "vaers_id": "2681931",
+   "p_ade": 0.005,
+   "terms": [
+    "Blood test",
+    "Electroencephalogram",
+    "Mental status changes",
+    "Seizure like phenomena",
+    "Unresponsive to stimuli"
+   ]
+  },
+  {
+   "vaers_id": "2668871",
+   "p_ade": 0.003,
+   "terms": [
+    "Acute respiratory failure",
+    "COVID-19 pneumonia",
+    "Cough",
+    "Diarrhoea",
+    "Dyspnoea",
+    "Hypervolaemia",
+    "Malaise",
+    "Pyrexia",
+    "Respiratory tract congestion"
+   ]
+  },
+  {
+   "vaers_id": "2579446",
+   "p_ade": 0.007,
+   "terms": [
+    "COVID-19",
+    "SARS-CoV-2 test"
+   ]
+  },
+  {
+   "vaers_id": "2657270",
+   "p_ade": 0.008,
+   "terms": [
+    "Acute respiratory failure",
+    "Hypoxia",
+    "Pneumothorax"
+   ]
+  },
+  {
+   "vaers_id": "2640271",
+   "p_ade": 0.009,
+   "terms": [
+    "Adult failure to thrive",
+    "Chronic obstructive pulmonary disease",
+    "Pulmonary embolism"
+   ]
+  },
+  {
+   "vaers_id": "2670832",
+   "p_ade": 0.009,
+   "terms": [
+    "Dizziness",
+    "Hyperhidrosis",
+    "Pallor"
+   ]
+  },
+  {
+   "vaers_id": "2691884",
+   "p_ade": 0.007,
+   "terms": [
+    "CSF test normal",
+    "Cerebral disorder",
+    "Dysstasia",
+    "Fatigue",
+    "Gait inability",
+    "Magnetic resonance imaging head abnormal",
+    "Magnetic resonance imaging spinal abnormal",
+    "Mycoplasma test positive",
+    "Nasopharyngitis",
+    "Neurological symptom",
+    "Pain in extremity",
+    "Spinal cord disorder",
+    "Urinary incontinence",
+    "Urinary retention"
+   ]
+  },
+  {
+   "vaers_id": "2628153",
+   "p_ade": 0.007,
+   "terms": [
+    "Anticoagulant therapy",
+    "COVID-19",
+    "Thrombosis",
+    "Ultrasound Doppler abnormal"
+   ]
+  },
+  {
+   "vaers_id": "2582647",
+   "p_ade": 0.009,
+   "terms": [
+    "COVID-19",
+    "SARS-CoV-2 test",
+    "Vaccination failure"
+   ]
+  },
+  {
+   "vaers_id": "2713269",
+   "p_ade": 0.003,
+   "terms": [
+    "Blood glucose normal",
+    "Blood pressure increased",
+    "COVID-19",
+    "Chest X-ray normal",
+    "Cough",
+    "Dyspnoea",
+    "Full blood count normal",
+    "Hypoxia",
+    "Metabolic function test normal",
+    "Oxygen saturation decreased",
+    "Pyrexia",
+    "Respiratory rate increased",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2572161",
+   "p_ade": 0.004,
+   "terms": [
+    "Acute respiratory failure",
+    "Ammonia normal",
+    "Atelectasis",
+    "Blood bicarbonate increased",
+    "Blood gases",
+    "Blood lactic acid normal",
+    "Blood pH",
+    "Blood potassium increased",
+    "Brain natriuretic peptide increased",
+    "COVID-19",
+    "Cardiac failure congestive",
+    "Cardiomegaly",
+    "Chest X-ray normal",
+    "Computerised tomogram thorax abnormal",
+    "Condition aggravated",
+    "Cough",
+    "Drug screen negative",
+    "Echocardiogram",
+    "Echocardiogram abnormal",
+    "Ejection fraction",
+    "Fatigue",
+    "Hypercapnia",
+    "Hyperkalaemia",
+    "Laboratory test normal",
+    "Left ventricular dysfunction",
+    "Lung consolidation",
+    "Mental status changes",
+    "Metabolic encephalopathy",
+    "PCO2 increased",
+    "Pneumonia",
+    "Pneumonitis",
+    "Respiratory acidosis",
+    "Respiratory disorder",
+    "Respiratory failure",
+    "SARS-CoV-2 test positive",
+    "Somnolence",
+    "Staphylococcus test negative",
+    "Urine antigen test"
+   ]
+  },
+  {
+   "vaers_id": "2616806",
+   "p_ade": 0.006,
+   "terms": [
+    "Abdominal distension",
+    "Abdominal pain upper",
+    "Abdominal tenderness",
+    "Full blood count",
+    "Nausea"
+   ]
+  },
+  {
+   "vaers_id": "2552443",
+   "p_ade": 0.008,
+   "terms": [
+    "Asthenia",
+    "Blood pressure increased",
+    "Chills",
+    "Dysstasia",
+    "Flushing",
+    "Heart rate increased",
+    "Impaired work ability"
+   ]
+  },
+  {
+   "vaers_id": "2648410",
+   "p_ade": 0.005,
+   "terms": [
+    "Acute respiratory failure",
+    "Chronic kidney disease",
+    "Glomerular filtration rate",
+    "Hypoxia",
+    "Lower gastrointestinal haemorrhage"
+   ]
+  },
+  {
+   "vaers_id": "2613898",
+   "p_ade": 0.006,
+   "terms": [
+    "Head injury",
+    "Loss of consciousness",
+    "Pallor"
+   ]
+  },
+  {
+   "vaers_id": "2678617",
+   "p_ade": 0.004,
+   "terms": [
+    "COVID-19",
+    "COVID-19 pneumonia",
+    "Confusional state",
+    "Cough",
+    "Dyspnoea",
+    "Pyrexia",
+    "Respiratory tract congestion",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2671652",
+   "p_ade": 0.009,
+   "terms": [
+    "COVID-19",
+    "Drug ineffective"
+   ]
+  },
+  {
+   "vaers_id": "2594759",
+   "p_ade": 0.006,
+   "terms": [
+    "COVID-19",
+    "Cough",
+    "Dyspnoea",
+    "Respiratory tract congestion"
+   ]
+  },
+  {
+   "vaers_id": "2615257",
+   "p_ade": 0.003,
+   "terms": [
+    "Back pain",
+    "Muscular weakness",
+    "Pain"
+   ]
+  },
+  {
+   "vaers_id": "2587924",
+   "p_ade": 0.006,
+   "terms": [
+    "Atrial fibrillation",
+    "Blood test",
+    "Electrocardiogram",
+    "Electrocardiogram ambulatory",
+    "Palpitations"
+   ]
+  },
+  {
+   "vaers_id": "2558507",
+   "p_ade": 0.009,
+   "terms": [
+    "Diplegia",
+    "Hypoaesthesia"
+   ]
+  },
+  {
+   "vaers_id": "2657022",
+   "p_ade": 0.003,
+   "terms": [
+    "Acute respiratory failure",
+    "Angiogram pulmonary abnormal",
+    "Anticoagulant therapy",
+    "Atrial fibrillation",
+    "Blood lactic acid",
+    "Blood thyroid stimulating hormone",
+    "CHA2DS2-VASc-score",
+    "COVID-19",
+    "COVID-19 pneumonia",
+    "Chest X-ray abnormal",
+    "Cough",
+    "Dyspnoea",
+    "Electrocardiogram abnormal",
+    "Heart rate increased",
+    "Hypertension",
+    "Hypothyroidism",
+    "Lactic acidosis",
+    "Legionella test",
+    "Lung opacity",
+    "Pneumonia",
+    "Pneumonia viral",
+    "Right ventricular ejection fraction decreased",
+    "Sepsis"
+   ]
+  },
+  {
+   "vaers_id": "2689470",
+   "p_ade": 0.005,
+   "terms": [
+    "Seizure like phenomena"
+   ]
+  },
+  {
+   "vaers_id": "2724384",
+   "p_ade": 0.006,
+   "terms": [
+    "COVID-19",
+    "Cough",
+    "Diarrhoea",
+    "Haematocrit increased",
+    "Haemoglobin increased",
+    "Nasal congestion",
+    "Nausea",
+    "Pain",
+    "SARS-CoV-2 test positive",
+    "Splenomegaly",
+    "Ultrasound spleen"
+   ]
+  },
+  {
+   "vaers_id": "2551380",
+   "p_ade": 0.01,
+   "terms": [
+    "COVID-19",
+    "Cough",
+    "Exposure to SARS-CoV-2",
+    "Fatigue",
+    "Headache",
+    "Nasal congestion",
+    "Rhinorrhoea",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2683787",
+   "p_ade": 0.003,
+   "terms": [
+    "COVID-19",
+    "SARS-CoV-2 test positive",
+    "Syncope"
+   ]
+  },
+  {
+   "vaers_id": "2596332",
+   "p_ade": 0.008,
+   "terms": [
+    "Injection site erythema",
+    "Injection site irritation",
+    "Injection site pain",
+    "Injection site pruritus",
+    "Injection site swelling"
+   ]
+  },
+  {
+   "vaers_id": "2580019",
+   "p_ade": 0.006,
+   "terms": [
+    "Blister",
+    "Herpes zoster",
+    "Sensitive skin"
+   ]
+  },
+  {
+   "vaers_id": "2584855",
+   "p_ade": 0.006,
+   "terms": [
+    "Abdominal discomfort",
+    "COVID-19",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2628490",
+   "p_ade": 0.007,
+   "terms": [
+    "Acute myocardial infarction",
+    "Acute respiratory failure",
+    "Hypertension"
+   ]
+  },
+  {
+   "vaers_id": "2637979",
+   "p_ade": 0.009,
+   "terms": [
+    "Anxiety",
+    "Crying",
+    "Discomfort",
+    "Flushing",
+    "Hypophagia",
+    "Injection site erythema",
+    "Injection site pruritus",
+    "Injection site rash",
+    "Injection site reaction",
+    "Injection site swelling",
+    "Injection site warmth",
+    "Irritability",
+    "Pallor",
+    "Pruritus",
+    "Rash macular"
+   ]
+  },
+  {
+   "vaers_id": "2608382",
+   "p_ade": 0.01,
+   "terms": [
+    "Nasopharyngitis",
+    "Oropharyngeal pain",
+    "Respiratory tract congestion",
+    "SARS-CoV-2 test negative"
+   ]
+  },
+  {
+   "vaers_id": "2650334",
+   "p_ade": 0.009,
+   "terms": [
+    "Obesity",
+    "Sleep apnoea syndrome"
+   ]
+  },
+  {
+   "vaers_id": "2634300",
+   "p_ade": 0.008,
+   "terms": [
+    "Bowel movement irregularity",
+    "Cholelithiasis",
+    "Magnetic resonance imaging abdominal abnormal",
+    "Ultrasound abdomen abnormal"
+   ]
+  },
+  {
+   "vaers_id": "2575916",
+   "p_ade": 0.01,
+   "terms": [
+    "Corrective lens user",
+    "Eye inflammation",
+    "Vision blurred",
+    "Visual impairment"
+   ]
+  },
+  {
+   "vaers_id": "2568758",
+   "p_ade": 0.002,
+   "terms": [
+    "Blood pressure increased",
+    "COVID-19",
+    "Dizziness",
+    "Headache",
+    "Hyponatraemia",
+    "Nausea",
+    "SARS-CoV-2 test positive",
+    "Tremor"
+   ]
+  },
+  {
+   "vaers_id": "2724503",
+   "p_ade": 0.009,
+   "terms": [
+    "Atrial fibrillation",
+    "COVID-19",
+    "Chronic kidney disease",
+    "Femur fracture",
+    "Hip fracture",
+    "Hyperlipidaemia",
+    "Hypertension",
+    "Intramedullary rod insertion",
+    "Subacute endocarditis"
+   ]
+  },
+  {
+   "vaers_id": "2683792",
+   "p_ade": 0.005,
+   "terms": [
+    "COVID-19",
+    "Confusional state",
+    "Infection"
+   ]
+  },
+  {
+   "vaers_id": "2657066",
+   "p_ade": 0.01,
+   "terms": [
+    "Cardiac disorder",
+    "Catheter placement",
+    "Renal disorder",
+    "Respiratory distress"
+   ]
+  },
+  {
+   "vaers_id": "2695614",
+   "p_ade": 0.007,
+   "terms": [
+    "Injection site erythema",
+    "Injection site pain",
+    "Injection site urticaria",
+    "Injection site warmth"
+   ]
+  },
+  {
+   "vaers_id": "2663998",
+   "p_ade": 0.007,
+   "terms": [
+    "Atrial fibrillation",
+    "Atrial flutter",
+    "Cardiac ablation",
+    "Palpitations"
+   ]
+  },
+  {
+   "vaers_id": "2578866",
+   "p_ade": 0.002,
+   "terms": [
+    "Acute respiratory failure",
+    "COVID-19",
+    "Cardiac failure congestive",
+    "Chronic obstructive pulmonary disease",
+    "Condition aggravated",
+    "Diuretic therapy",
+    "Generalised oedema",
+    "Hypervolaemia",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2604161",
+   "p_ade": 0.002,
+   "terms": [
+    "Adrenal adenoma",
+    "Anaemia",
+    "Angiogram pulmonary abnormal",
+    "Arteriosclerosis coronary artery",
+    "Asthma",
+    "COVID-19",
+    "Chest X-ray normal",
+    "Chest pain",
+    "Dyspnoea exertional",
+    "Electrocardiogram normal",
+    "Emphysema",
+    "Fibrin D dimer increased",
+    "Hiatus hernia",
+    "Hypoxia",
+    "Oxygen saturation decreased",
+    "Pulmonary mass",
+    "Respiratory symptom",
+    "SARS-CoV-2 test positive",
+    "Ventricular extrasystoles"
+   ]
+  },
+  {
+   "vaers_id": "2618429",
+   "p_ade": 0.006,
+   "terms": [
+    "Coagulopathy",
+    "End stage renal disease",
+    "Large intestine polyp",
+    "Neuropathy peripheral"
+   ]
+  },
+  {
+   "vaers_id": "2696436",
+   "p_ade": 0.007,
+   "terms": [
+    "Biopsy bone",
+    "Biopsy skin",
+    "Blood immunoglobulin M increased",
+    "Blood test abnormal",
+    "Computerised tomogram",
+    "Electrophoresis protein",
+    "Laboratory test",
+    "Limb mass",
+    "Loss of personal independence in daily activities",
+    "Magnetic resonance imaging",
+    "Meniscus injury",
+    "Positron emission tomogram"
+   ]
+  },
+  {
+   "vaers_id": "2591059",
+   "p_ade": 0.005,
+   "terms": [
+    "Pyrexia",
+    "Seizure",
+    "Vomiting"
+   ]
+  },
+  {
+   "vaers_id": "2572185",
+   "p_ade": 0.003,
+   "terms": [
+    "Angiogram pulmonary abnormal",
+    "Brain natriuretic peptide increased",
+    "COVID-19",
+    "Computerised tomogram thorax abnormal",
+    "Dyspnoea",
+    "Echocardiogram",
+    "Lung consolidation",
+    "Lung opacity",
+    "Oedema peripheral",
+    "Orthopnoea",
+    "Pneumonia",
+    "Pulmonary mass",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2647836",
+   "p_ade": 0.005,
+   "terms": [
+    "Acute respiratory failure",
+    "Chronic respiratory failure",
+    "Respiratory failure"
+   ]
+  },
+  {
+   "vaers_id": "2612304",
+   "p_ade": 0.007,
+   "terms": [
+    "Cerebrovascular accident",
+    "Mental status changes",
+    "Neuropathy peripheral"
+   ]
+  },
+  {
+   "vaers_id": "2727603",
+   "p_ade": 0.009,
+   "terms": [
+    "Amyotrophic lateral sclerosis",
+    "Aphasia",
+    "Balance disorder",
+    "Death",
+    "Dysphagia",
+    "Feeding disorder",
+    "Gait inability",
+    "Laboratory test",
+    "Loss of personal independence in daily activities",
+    "Musculoskeletal disorder"
+   ]
+  },
+  {
+   "vaers_id": "2728897",
+   "p_ade": 0.003,
+   "terms": [
+    "Acute respiratory failure",
+    "COVID-19",
+    "Chest X-ray normal",
+    "Computerised tomogram head normal",
+    "Confusional state",
+    "Full blood count normal",
+    "Laboratory test normal",
+    "Mental status changes",
+    "Metabolic encephalopathy",
+    "Metabolic function test normal",
+    "SARS-CoV-2 test positive",
+    "Urine analysis normal"
+   ]
+  },
+  {
+   "vaers_id": "2628528",
+   "p_ade": 0.005,
+   "terms": [
+    "Acute respiratory failure",
+    "Asthma",
+    "Chronic kidney disease",
+    "Glomerular filtration rate",
+    "Pulmonary hypertension",
+    "Respiratory failure"
+   ]
+  },
+  {
+   "vaers_id": "2560696",
+   "p_ade": 0.005,
+   "terms": [
+    "COVID-19",
+    "Colonoscopy",
+    "Malaise"
+   ]
+  },
+  {
+   "vaers_id": "2612333",
+   "p_ade": 0.005,
+   "terms": [
+    "Dizziness",
+    "Dyspnoea",
+    "Pericardial drainage",
+    "Pericarditis"
+   ]
+  },
+  {
+   "vaers_id": "2709323",
+   "p_ade": 0.003,
+   "terms": [
+    "Abscess drainage",
+    "Abscess limb",
+    "Computerised tomogram abnormal",
+    "Culture wound",
+    "Incisional drainage",
+    "Muscle abscess",
+    "Purulent discharge",
+    "Subcutaneous abscess",
+    "Wound"
+   ]
+  },
+  {
+   "vaers_id": "2676187",
+   "p_ade": 0.007,
+   "terms": [
+    "Aphthous ulcer",
+    "Lip ulceration",
+    "Mouth ulceration",
+    "Tonsillar ulcer"
+   ]
+  },
+  {
+   "vaers_id": "2695356",
+   "p_ade": 0.009,
+   "terms": [
+    "Erythema",
+    "Hypoaesthesia",
+    "Peripheral swelling"
+   ]
+  },
+  {
+   "vaers_id": "2596052",
+   "p_ade": 0.006,
+   "terms": [
+    "COVID-19",
+    "Chills",
+    "Cough",
+    "Fatigue",
+    "Headache",
+    "Oropharyngeal pain",
+    "Pyrexia",
+    "SARS-CoV-2 test positive",
+    "Vaccine breakthrough infection"
+   ]
+  },
+  {
+   "vaers_id": "2623773",
+   "p_ade": 0.007,
+   "terms": [
+    "Fall",
+    "Hyperlipidaemia",
+    "Hypertension",
+    "Loss of consciousness",
+    "Wrist fracture"
+   ]
+  },
+  {
+   "vaers_id": "2695525",
+   "p_ade": 0.004,
+   "terms": [
+    "C-reactive protein increased",
+    "COVID-19 pneumonia",
+    "Chest X-ray abnormal",
+    "Encephalopathy",
+    "Fibrin D dimer",
+    "Hypoxia",
+    "Inflammatory marker test",
+    "Lung infiltration",
+    "Respiratory failure",
+    "SARS-CoV-2 test positive",
+    "Serum ferritin normal"
+   ]
+  }
+ ],
+ "post_hoc_median_p_ade": {
+  "reaction_manufacturer": 0.294,
+  "reaction_direct": 0.019,
+  "not_reaction_manufacturer": 0.913,
+  "not_reaction_direct": 0.194
+ }
+}

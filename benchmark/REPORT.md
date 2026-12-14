@@ -150,3 +150,30 @@ ADE-Corpus-V2 has an unknown licence, so the models in sections 1 and 7 are rese
 **Tried and rejected.** Filtering events that read as the indication or history ("patient with …", "treated for …") and keeping only drugs with a MeSH pharmacological action lowered tune-split suspect-drug recall from 0.93 to 0.78 and event coding from 0.81 to 0.78, so they were dropped before the test split was scored. Negation filtering left tune and test results unchanged and fixes cases such as "swelling *without urticaria*".
 
 **Caveats.** Training and test data are both case reports labelled by the same MeSH rule, so the open classifier is tested in-distribution; the sentence-level ADE-Corpus model was not. On the synthetic narratives (no title, different style) every case is flagged as a reaction, including SYN-003, but all go to human review because the conformal check is unsure, and the dictionary often picks the indication (type 2 diabetes, hyperlipidaemia) rather than the reaction as the event. The model weights (≈440 MB) are not committed; `python3 train_open_model.py` rebuilds them.
+
+## 9. Spontaneous reports (VAERS 2023): failed
+
+Protocol written and committed before any run ([`vaers_protocol.md`](vaers_protocol.md), SHA-256 `ae387a30…0ebf8`, recorded in `vaers.json`). Script: `evaluate_vaers.py`. Sample (seed 2026): 500 reaction reports and 250 reports coded "No adverse event" with only product or administration issues, drawn from 59,438 and 13,354 eligible. Engine run as shipped, nothing tuned. Two full runs gave identical results.
+
+| Measure | All | COVID-19 | Other vaccines | Manufacturer | Direct |
+|---|---|---|---|---|---|
+| Reports (reaction / not) | 500 / 250 | 339 / 132 | 161 / 118 | 199 / 162 | 301 / 88 |
+| AUROC | 0.203 | 0.156 | 0.310 | 0.313 | 0.183 |
+| F1 at 0.5 | 0.264 | 0.182 | 0.384 | 0.396 | 0.087 |
+| Reactions wrongly closed | 105 | 81 | 24 | 16 | 89 |
+| Event coding hit | 0.199 | 0.169 | 0.269 | 0.281 | 0.147 |
+
+| Outcome | Closed | Review | Accepted |
+|---|---|---|---|
+| Not a reaction (250) | 2 | 238 | 10 |
+| Reaction (500) | 105 | 368 | 27 |
+
+- Suspect vaccine found (MeSH Vaccines branch): 37.0% of reactions; any vaccine mentioned anywhere: 44.6%.
+- Event coding: 443 of 500 reactions (88.6%) had a VAERS term that maps to MeSH by name; 19.9% of those got a matching code.
+- Seriousness rules: 150 serious reactions; sensitivity 0.293, specificity 0.986.
+- Every wrongly closed report is listed by VAERS ID in `vaers.json`; per-report scores are in `vaers_rows.json` (IDs and scores only, no text).
+
+**Post hoc, not in the protocol.** Median report score: not a reaction, manufacturer-written 0.913; not a reaction, direct 0.194; reaction, manufacturer-written 0.294; reaction, direct 0.019. The classifier scores formal case-report phrasing, not whether a reaction occurred. Wrongly closed reports include an injection-site reaction 4 inches across and a child who went limp and pale right after vaccination.
+
+**Conclusion.** The open stack should not be used on spontaneous reports. The PubMed results stand for published case reports only. A fix needs spontaneous-report training text (for example, VAERS narratives with their coded terms), followed by a fresh pre-registered test on a different year.
+
