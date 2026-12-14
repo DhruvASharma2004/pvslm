@@ -189,7 +189,7 @@ Protocol and pass criteria committed before training: [`spontaneous_v2_protocol.
 |---|---|---|---|---|---|---|
 | VAERS 2023, same 750 held-out reports | v1 | 0.203 | 0.264 | 105 / 500 | 2 / 250 | 80.8% |
 | | **v2** | **0.999** | **0.996** | **1 / 500** | 237 / 250 | 45.3% |
-| PubMed open test, 210 reports | v1 | 0.99 | 0.964 | 0 / 109 | 85 / 101 | see §8 |
+| PubMed open test, 210 reports | v1 | 0.986 | 0.964 | 0 / 109 | 85 / 101 | see §8 |
 | | **v2** | 0.989 | 0.940 | 0 / 109 | **0 / 101** | 64.3% |
 
 - On VAERS 2023, v2 finds the suspect vaccine in 38.2% of reactions (v1: 37.0%) and codes a matching event in 51.5% (v1: 19.9%).
