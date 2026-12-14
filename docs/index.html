@@ -128,7 +128,7 @@ pre .c{color:#7D84A0}
   <div class="wrap"><div class="copy">
     <p class="kick">Planet 05 · Open-source pharmacovigilance prototype</p>
     <h1 id="h">Reads safety reports. <em>Knows when to stop.</em></h1>
-    <p class="lede">Drug-safety teams turn free-text adverse event reports into coded, assessed cases. pvslm does that first pass with two small trained models and a transparent rule layer. It quotes the sentence behind every answer and sends the cases it is unsure about to a human. It works on published case reports; on spontaneous reports it failed, as shown below.</p>
+    <p class="lede">Drug-safety teams turn free-text adverse event reports into coded, assessed cases. pvslm does that first pass with two small trained models and a transparent rule layer. It quotes the sentence behind every answer and sends the cases it is unsure about to a human. Its first model failed on spontaneous reports; the retrained model passed a test, fixed in advance, on 750 VAERS reports it had never seen.</p>
     <div class="btns"><a class="b1" href="#demo">Watch the demo</a><a class="b3" href="https://github.com/DhruvASharma2004/pvslm">View the code</a></div>
   </div></div>
 </section>
@@ -208,23 +208,24 @@ pre .c{color:#7D84A0}
   </div>
   <div class="kick mono gap">Real-world test · 210 published case reports · open-licence models</div>
   <h2 class="h2s">Then on real clinical writing.</h2>
-  <p class="sub">PubMed case reports from 2021–2024, labelled by the National Library of Medicine's indexers, not by me. The default models are trained only on CC BY / CC0 case reports from 2012–2020, with drug and event names from MeSH, NLM's free vocabulary.</p>
+  <p class="sub">PubMed case reports from 2021–2024, labelled by the National Library of Medicine's indexers, not by me. The first open model (v1) is trained only on CC BY / CC0 case reports from 2012–2020, with drug and event names from MeSH, NLM's free vocabulary. Figures below are v1; the retrained default (v2) scores F1 0.94 with 0 of 109 reactions closed, but sends all 101 non-reactions to a human instead of closing 85.</p>
   <div class="stats">
     <div class="stat"><div class="v">0.96<small> F1</small></div><div class="d">Spotting which reports describe a drug reaction (AUROC 0.99).</div></div>
     <div class="stat"><div class="v">0<small>/109</small></div><div class="d">Real reactions wrongly closed. The older, unclear-licence model missed 7.</div></div>
     <div class="stat"><div class="v">90<small>%</small></div><div class="d">Suspect drug found, matched to NLM's heading through MeSH.</div></div>
     <div class="stat"><div class="v">79<small>%</small></div><div class="d">Event coded to the same MeSH term NLM chose. No licence needed.</div></div>
   </div>
-  <div class="kick mono gap">Spontaneous-report test · 750 VAERS 2023 reports · protocol committed first</div>
-  <h2 class="h2s">Then on spontaneous reports. It failed.</h2>
-  <p class="sub">Reports written by patients, clinicians and vaccine makers, with terms coded by VAERS staff: 500 real reactions and 250 product errors with no adverse event. Scoring rules were committed to the repository before the run, and nothing was tuned.</p>
+  <div class="kick mono gap">Spontaneous reports · VAERS · rules committed before each run</div>
+  <h2 class="h2s">Then on spontaneous reports. It failed, so I retrained it.</h2>
+  <p class="sub">Reports written by patients, clinicians and vaccine makers, with terms coded by VAERS staff: real reactions, and product errors with no adverse event. On 750 reports from 2023, v1 scored below chance. It had learned the style of a published case report, not what a reaction is: product-error reports written by manufacturers scored a median 0.91, and reactions in a patient's own words 0.02.</p>
+  <p class="sub">v2 adds 1,600 VAERS 2023 reports to the training text, balanced so that who wrote a report can't stand in for the answer. Pass rules were committed before training, and it was then tested on 750 reports from 2024 that no part of it had seen.</p>
   <div class="stats">
-    <div class="stat"><div class="v">0.20<small> AUROC</small></div><div class="d">Below chance at telling reactions from non-events.</div></div>
-    <div class="stat"><div class="v">105<small>/500</small></div><div class="d">Real reactions wrongly closed, 89 of them written by patients or clinicians.</div></div>
-    <div class="stat"><div class="v">37<small>%</small></div><div class="d">Suspect vaccine found.</div></div>
-    <div class="stat"><div class="v">20<small>%</small></div><div class="d">Event coded to a matching VAERS term.</div></div>
+    <div class="stat"><div class="v">0.20<small> AUROC</small></div><div class="d">v1 on VAERS 2023: below chance, 105 of 500 real reactions wrongly closed.</div></div>
+    <div class="stat"><div class="v">0.995<small> AUROC</small></div><div class="d">v2 on unseen VAERS 2024. Pass rule: at least 0.85.</div></div>
+    <div class="stat"><div class="v">3<small>/500</small></div><div class="d">Real reactions v2 wrongly closed, all borderline. Pass rule: at most 10. v1: 90.</div></div>
+    <div class="stat"><div class="v">55<small>%</small></div><div class="d">Event coded to a matching VAERS term (v1: 30%). Suspect vaccine found: 55%.</div></div>
   </div>
-  <p class="sub">Why: product-error reports written by manufacturers scored a median 0.91, and reactions in a patient's own words scored 0.02. The model learned the style of a published case report, not what a reaction is. Use it on published case reports only; fixing this needs spontaneous-report training text.</p>
+  <p class="sub">Caveat: VAERS non-events are mostly dosing and storage errors, so this tests separating reactions from those, not from every kind of non-event. VAERS covers vaccines only.</p>
   <div class="grid2">
     <div class="tblwrap"><table>
       <caption>Trained models</caption>
@@ -256,21 +257,29 @@ pre .c{color:#7D84A0}
       </tbody></table>
       <p class="note">*All three left uncoded and routed to a human; none mis-coded.</p></div>
     <div class="tblwrap"><table>
-      <caption>Real-world outcomes, open-licence models</caption>
+      <caption>Real-world outcomes, open-licence model v1</caption>
       <thead><tr><th scope="col">True label</th><th scope="col" class="n">Closed</th><th scope="col" class="n">Review</th><th scope="col" class="n">Accepted</th></tr></thead>
       <tbody>
         <tr><td>Not a reaction (101)</td><td class="n">85</td><td class="n">13</td><td class="n">3</td></tr>
         <tr><td>Drug reaction (109)</td><td class="n">0</td><td class="n">22</td><td class="n">87</td></tr>
       </tbody></table>
-      <p class="note">Closing threshold chosen on a separate 90-report tuning split. Trained and tested on the same kind of text; on spontaneous reports it failed (see the VAERS table).</p></div>
+      <p class="note">Closing threshold chosen on a separate 90-report tuning split. Figures for v1. v2 on the same reports: non-reactions 0 closed, 99 review, 2 accepted; reactions 0 closed, 36 review, 73 accepted.</p></div>
     <div class="tblwrap"><table>
-      <caption>Spontaneous-report outcomes, VAERS 2023</caption>
+      <caption>Spontaneous-report outcomes, v2 on VAERS 2024</caption>
+      <thead><tr><th scope="col">True label</th><th scope="col" class="n">Closed</th><th scope="col" class="n">Review</th><th scope="col" class="n">Accepted</th></tr></thead>
+      <tbody>
+        <tr><td>Not a reaction (250)</td><td class="n">234</td><td class="n">16</td><td class="n">0</td></tr>
+        <tr><td>Reaction (500)</td><td class="n">3</td><td class="n">276</td><td class="n">221</td></tr>
+      </tbody></table>
+      <p class="note">Serious cases caught by the rule module: 61% with the v2 rules (specificity 98%), 34% with v1. Subgroups in the benchmark report.</p></div>
+    <div class="tblwrap"><table>
+      <caption>Spontaneous-report outcomes, v1 on VAERS 2023</caption>
       <thead><tr><th scope="col">True label</th><th scope="col" class="n">Closed</th><th scope="col" class="n">Review</th><th scope="col" class="n">Accepted</th></tr></thead>
       <tbody>
         <tr><td>Not a reaction (250)</td><td class="n">2</td><td class="n">238</td><td class="n">10</td></tr>
         <tr><td>Reaction (500)</td><td class="n">105</td><td class="n">368</td><td class="n">27</td></tr>
       </tbody></table>
-      <p class="note">Serious cases caught by the rule module: 29% (specificity 99%). Full split by vaccine and report source in the benchmark report.</p></div>
+      <p class="note">The failed first model. Serious cases caught by the v1 rule module: 29% (specificity 99%).</p></div>
     <div class="tblwrap"><table>
       <caption>FAERS positive controls</caption>
       <thead><tr><th scope="col">Drug / event</th><th scope="col" class="n">Reports</th><th scope="col" class="n">PRR</th><th scope="col" class="n">IC025</th></tr></thead>
@@ -312,7 +321,7 @@ python3 evaluate_ade_models.py</pre>
   <h2>What it is not.</h2>
   <ul class="limits">
     <li>Not validated for regulated (GxP) use, and not a substitute for a safety physician.</li>
-    <li>Worked examples are synthetic (PVX-101, PVX-202 are fictional); the real-world test uses published case reports. On spontaneous VAERS reports it failed (AUROC 0.20).</li>
+    <li>Worked examples are synthetic (PVX-101, PVX-202 are fictional); the real-world test uses published case reports. On spontaneous VAERS reports v1 failed (AUROC 0.20); the retrained v2 passed on unseen 2024 reports (AUROC 0.995), but VAERS covers vaccines only and company narratives are untested.</li>
     <li>Models learned from published case-report sentences, not company case narratives.</li>
     <li>Default models are trained on CC BY / CC0 text only; the older ADE-Corpus models (unknown licence) are kept for comparison, not use.</li>
     <li>MedDRA is a demo subset; real use needs a licensed dictionary. MeSH (free, from NLM) is the open stand-in.</li>

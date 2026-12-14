@@ -11,6 +11,7 @@ pvslm open stack: no component depends on data with an unknown licence.
 Outcome per report: not_ade (closed), ade_review (human), ade_auto (accepted).
 """
 
+import json
 import os
 import re
 
@@ -23,7 +24,8 @@ from mesh_normalise import Mesh, find_mentions
 from model_architecture import SplitConformalCalibrator
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MODEL = os.path.join(HERE, "artifacts", "models", "doc_open")
+MODEL_V1 = os.path.join(HERE, "artifacts", "models", "doc_open")      # PMC case reports only
+MODEL = os.path.join(HERE, "artifacts", "models", "doc_open_v2")      # default: + VAERS 2023 spontaneous reports
 
 
 NEG = re.compile(r"\b(no|not|without|denied|denies|negative for|absence of|ruled out|free of|resolution of)\b[^.;:]{0,30}$", re.I)
@@ -49,21 +51,34 @@ class OpenEngine:
     CLOSE_P = 0.01  # chosen on the PubMed tune split: most closures with zero missed reaction reports
 
     def __init__(self, alpha=0.05, close_p=None, max_len=256, filters=True, model=MODEL, calibration_rows=None):
-        """model / calibration_rows default to the shipped open stack. For the v2 spontaneous-report model,
-        use OpenEngine.v2(folder) (see train_spontaneous.py)."""
+        """Default: the v2 classifier (open PMC case reports + VAERS 2023), its stored calibration scores and its
+        closing threshold (artifacts/models/doc_open_v2/calibration.json, written by train_spontaneous.py).
+        OpenEngine.v1() is the earlier case-report-only model. Pass calibration_rows to recalibrate from text."""
         self.filters = filters
         self.tok = AutoTokenizer.from_pretrained(model)
         self.clf = AutoModelForSequenceClassification.from_pretrained(model).eval()
         self.max_len = max_len
         self.mesh = Mesh()
+        stored = os.path.join(model, "calibration.json")
+        if calibration_rows is None and model != MODEL_V1 and os.path.exists(stored):
+            c = json.load(open(stored))
+            cal = [{"label": lab} for _, lab in c["scores"]]
+            p = [v for v, _ in c["scores"]]
+            self.CLOSE_P = c["close_p"]
+        else:
+            from open_data import load
+            cal = calibration_rows if calibration_rows is not None else load("calibration")
+            p = self.probs([r["text"] for r in cal])
         if close_p is not None:
             self.CLOSE_P = close_p
-        from open_data import load
-        cal = calibration_rows if calibration_rows is not None else load("calibration")
-        p = self.probs([r["text"] for r in cal])
         self.calibration_rows, self.calibration_scores = cal, p
         self.conformal = SplitConformalCalibrator(alpha=alpha)
         self.conformal.calibrate([v if r["label"] else 1 - v for v, r in zip(p, cal)])
+
+    @classmethod
+    def v1(cls, **kw):
+        """The earlier open classifier: PMC case reports only, closing threshold 0.01. Fails on spontaneous reports."""
+        return cls(model=MODEL_V1, close_p=0.01, **kw)
 
     @classmethod
     def v2(cls, vaers_2023_folder, **kw):

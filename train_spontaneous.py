@@ -108,6 +108,7 @@ def calibrate(folder):
     json.dump({"close_p": close_p, "any_candidate_qualified": bool(ok),
                "reaction_reports_below_close_p": sum(v < close_p for v, r in zip(p, cal) if r["label"]),
                "n_calibration": len(cal), "n_calibration_reaction": sum(r["label"] for r in cal),
+               "scores": [[round(v, 6), r["label"]] for v, r in zip(p, cal)],
                "rule": "largest candidate that closes no reaction report in the calibration set; 0.001 if none qualifies"},
               open(os.path.join(OUT, "calibration.json"), "w"), indent=1)
     print("close_p", close_p)

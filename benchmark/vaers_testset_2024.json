@@ -1,0 +1,3008 @@
+{
+ "protocol_sha256": "ae387a30ea069f31cffdeccc7fe27fd6ba83c82ef9673267804e9b8308b0ebf8",
+ "eligible_positive": 31506,
+ "eligible_negative": 6940,
+ "items": [
+  {
+   "vaers_id": "2765987",
+   "label": 1
+  },
+  {
+   "vaers_id": "2806406",
+   "label": 1
+  },
+  {
+   "vaers_id": "2748034",
+   "label": 1
+  },
+  {
+   "vaers_id": "2796719",
+   "label": 1
+  },
+  {
+   "vaers_id": "2730625",
+   "label": 1
+  },
+  {
+   "vaers_id": "2767895",
+   "label": 1
+  },
+  {
+   "vaers_id": "2766738",
+   "label": 1
+  },
+  {
+   "vaers_id": "2756097",
+   "label": 1
+  },
+  {
+   "vaers_id": "2746396",
+   "label": 1
+  },
+  {
+   "vaers_id": "2793263",
+   "label": 1
+  },
+  {
+   "vaers_id": "2729364",
+   "label": 1
+  },
+  {
+   "vaers_id": "2748898",
+   "label": 1
+  },
+  {
+   "vaers_id": "2760909",
+   "label": 1
+  },
+  {
+   "vaers_id": "2790820",
+   "label": 1
+  },
+  {
+   "vaers_id": "2789996",
+   "label": 1
+  },
+  {
+   "vaers_id": "2766021",
+   "label": 1
+  },
+  {
+   "vaers_id": "2781970",
+   "label": 1
+  },
+  {
+   "vaers_id": "1725775",
+   "label": 1
+  },
+  {
+   "vaers_id": "2786427",
+   "label": 1
+  },
+  {
+   "vaers_id": "2814311",
+   "label": 1
+  },
+  {
+   "vaers_id": "2781525",
+   "label": 1
+  },
+  {
+   "vaers_id": "2790058",
+   "label": 1
+  },
+  {
+   "vaers_id": "2814535",
+   "label": 1
+  },
+  {
+   "vaers_id": "2784801",
+   "label": 1
+  },
+  {
+   "vaers_id": "2732980",
+   "label": 1
+  },
+  {
+   "vaers_id": "2805630",
+   "label": 1
+  },
+  {
+   "vaers_id": "2790247",
+   "label": 1
+  },
+  {
+   "vaers_id": "2750804",
+   "label": 1
+  },
+  {
+   "vaers_id": "2729647",
+   "label": 1
+  },
+  {
+   "vaers_id": "2425250",
+   "label": 1
+  },
+  {
+   "vaers_id": "2760091",
+   "label": 1
+  },
+  {
+   "vaers_id": "2776026",
+   "label": 1
+  },
+  {
+   "vaers_id": "2787755",
+   "label": 1
+  },
+  {
+   "vaers_id": "2742703",
+   "label": 1
+  },
+  {
+   "vaers_id": "2759270",
+   "label": 1
+  },
+  {
+   "vaers_id": "2793708",
+   "label": 1
+  },
+  {
+   "vaers_id": "2753301",
+   "label": 1
+  },
+  {
+   "vaers_id": "2809153",
+   "label": 1
+  },
+  {
+   "vaers_id": "2772718",
+   "label": 1
+  },
+  {
+   "vaers_id": "2817595",
+   "label": 1
+  },
+  {
+   "vaers_id": "2779206",
+   "label": 1
+  },
+  {
+   "vaers_id": "2794474",
+   "label": 1
+  },
+  {
+   "vaers_id": "2813787",
+   "label": 1
+  },
+  {
+   "vaers_id": "2790731",
+   "label": 1
+  },
+  {
+   "vaers_id": "2775219",
+   "label": 1
+  },
+  {
+   "vaers_id": "2736883",
+   "label": 1
+  },
+  {
+   "vaers_id": "2775507",
+   "label": 1
+  },
+  {
+   "vaers_id": "2800754",
+   "label": 1
+  },
+  {
+   "vaers_id": "2746527",
+   "label": 1
+  },
+  {
+   "vaers_id": "2772302",
+   "label": 1
+  },
+  {
+   "vaers_id": "2768789",
+   "label": 1
+  },
+  {
+   "vaers_id": "2764024",
+   "label": 1
+  },
+  {
+   "vaers_id": "2802592",
+   "label": 1
+  },
+  {
+   "vaers_id": "2791952",
+   "label": 1
+  },
+  {
+   "vaers_id": "2753398",
+   "label": 1
+  },
+  {
+   "vaers_id": "2765272",
+   "label": 1
+  },
+  {
+   "vaers_id": "2785714",
+   "label": 1
+  },
+  {
+   "vaers_id": "2748924",
+   "label": 1
+  },
+  {
+   "vaers_id": "2784938",
+   "label": 1
+  },
+  {
+   "vaers_id": "2747769",
+   "label": 1
+  },
+  {
+   "vaers_id": "2767885",
+   "label": 1
+  },
+  {
+   "vaers_id": "2753963",
+   "label": 1
+  },
+  {
+   "vaers_id": "2757549",
+   "label": 1
+  },
+  {
+   "vaers_id": "2810893",
+   "label": 1
+  },
+  {
+   "vaers_id": "2729904",
+   "label": 1
+  },
+  {
+   "vaers_id": "2797992",
+   "label": 1
+  },
+  {
+   "vaers_id": "2776754",
+   "label": 1
+  },
+  {
+   "vaers_id": "2795254",
+   "label": 1
+  },
+  {
+   "vaers_id": "2805716",
+   "label": 1
+  },
+  {
+   "vaers_id": "2782226",
+   "label": 1
+  },
+  {
+   "vaers_id": "2776236",
+   "label": 1
+  },
+  {
+   "vaers_id": "2759102",
+   "label": 1
+  },
+  {
+   "vaers_id": "2752583",
+   "label": 1
+  },
+  {
+   "vaers_id": "2765724",
+   "label": 1
+  },
+  {
+   "vaers_id": "2796979",
+   "label": 1
+  },
+  {
+   "vaers_id": "2804559",
+   "label": 1
+  },
+  {
+   "vaers_id": "2777545",
+   "label": 1
+  },
+  {
+   "vaers_id": "2748460",
+   "label": 1
+  },
+  {
+   "vaers_id": "2787995",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803793",
+   "label": 1
+  },
+  {
+   "vaers_id": "2774549",
+   "label": 1
+  },
+  {
+   "vaers_id": "2781417",
+   "label": 1
+  },
+  {
+   "vaers_id": "2783503",
+   "label": 1
+  },
+  {
+   "vaers_id": "2793342",
+   "label": 1
+  },
+  {
+   "vaers_id": "2752714",
+   "label": 1
+  },
+  {
+   "vaers_id": "2798205",
+   "label": 1
+  },
+  {
+   "vaers_id": "2737921",
+   "label": 1
+  },
+  {
+   "vaers_id": "2733308",
+   "label": 1
+  },
+  {
+   "vaers_id": "2799001",
+   "label": 1
+  },
+  {
+   "vaers_id": "2798198",
+   "label": 1
+  },
+  {
+   "vaers_id": "2806162",
+   "label": 1
+  },
+  {
+   "vaers_id": "2777554",
+   "label": 1
+  },
+  {
+   "vaers_id": "2791060",
+   "label": 1
+  },
+  {
+   "vaers_id": "2816004",
+   "label": 1
+  },
+  {
+   "vaers_id": "2788350",
+   "label": 1
+  },
+  {
+   "vaers_id": "2751370",
+   "label": 1
+  },
+  {
+   "vaers_id": "2799031",
+   "label": 1
+  },
+  {
+   "vaers_id": "2815743",
+   "label": 1
+  },
+  {
+   "vaers_id": "2798932",
+   "label": 1
+  },
+  {
+   "vaers_id": "2755694",
+   "label": 1
+  },
+  {
+   "vaers_id": "2793187",
+   "label": 1
+  },
+  {
+   "vaers_id": "2769819",
+   "label": 1
+  },
+  {
+   "vaers_id": "2806413",
+   "label": 1
+  },
+  {
+   "vaers_id": "2816676",
+   "label": 1
+  },
+  {
+   "vaers_id": "2773817",
+   "label": 1
+  },
+  {
+   "vaers_id": "2802465",
+   "label": 1
+  },
+  {
+   "vaers_id": "2794076",
+   "label": 1
+  },
+  {
+   "vaers_id": "2767581",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801171",
+   "label": 1
+  },
+  {
+   "vaers_id": "2744241",
+   "label": 1
+  },
+  {
+   "vaers_id": "2782415",
+   "label": 1
+  },
+  {
+   "vaers_id": "2808299",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803154",
+   "label": 1
+  },
+  {
+   "vaers_id": "2757528",
+   "label": 1
+  },
+  {
+   "vaers_id": "2781553",
+   "label": 1
+  },
+  {
+   "vaers_id": "2750210",
+   "label": 1
+  },
+  {
+   "vaers_id": "2810845",
+   "label": 1
+  },
+  {
+   "vaers_id": "2771927",
+   "label": 1
+  },
+  {
+   "vaers_id": "2809338",
+   "label": 1
+  },
+  {
+   "vaers_id": "2773011",
+   "label": 1
+  },
+  {
+   "vaers_id": "2742296",
+   "label": 1
+  },
+  {
+   "vaers_id": "2807014",
+   "label": 1
+  },
+  {
+   "vaers_id": "2809314",
+   "label": 1
+  },
+  {
+   "vaers_id": "2789315",
+   "label": 1
+  },
+  {
+   "vaers_id": "2788107",
+   "label": 1
+  },
+  {
+   "vaers_id": "2802000",
+   "label": 1
+  },
+  {
+   "vaers_id": "2792784",
+   "label": 1
+  },
+  {
+   "vaers_id": "2795270",
+   "label": 1
+  },
+  {
+   "vaers_id": "2770638",
+   "label": 1
+  },
+  {
+   "vaers_id": "2792359",
+   "label": 1
+  },
+  {
+   "vaers_id": "2731940",
+   "label": 1
+  },
+  {
+   "vaers_id": "2787103",
+   "label": 1
+  },
+  {
+   "vaers_id": "2733675",
+   "label": 1
+  },
+  {
+   "vaers_id": "2786865",
+   "label": 1
+  },
+  {
+   "vaers_id": "2813378",
+   "label": 1
+  },
+  {
+   "vaers_id": "2753321",
+   "label": 1
+  },
+  {
+   "vaers_id": "2758244",
+   "label": 1
+  },
+  {
+   "vaers_id": "2810216",
+   "label": 1
+  },
+  {
+   "vaers_id": "2686465",
+   "label": 1
+  },
+  {
+   "vaers_id": "2797630",
+   "label": 1
+  },
+  {
+   "vaers_id": "2806587",
+   "label": 1
+  },
+  {
+   "vaers_id": "2785650",
+   "label": 1
+  },
+  {
+   "vaers_id": "2799380",
+   "label": 1
+  },
+  {
+   "vaers_id": "2781352",
+   "label": 1
+  },
+  {
+   "vaers_id": "2775370",
+   "label": 1
+  },
+  {
+   "vaers_id": "2773033",
+   "label": 1
+  },
+  {
+   "vaers_id": "2753486",
+   "label": 1
+  },
+  {
+   "vaers_id": "2814916",
+   "label": 1
+  },
+  {
+   "vaers_id": "2731743",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801570",
+   "label": 1
+  },
+  {
+   "vaers_id": "2805887",
+   "label": 1
+  },
+  {
+   "vaers_id": "2797864",
+   "label": 1
+  },
+  {
+   "vaers_id": "2722244",
+   "label": 1
+  },
+  {
+   "vaers_id": "2773749",
+   "label": 1
+  },
+  {
+   "vaers_id": "2812069",
+   "label": 1
+  },
+  {
+   "vaers_id": "2773952",
+   "label": 1
+  },
+  {
+   "vaers_id": "2738482",
+   "label": 1
+  },
+  {
+   "vaers_id": "2734683",
+   "label": 1
+  },
+  {
+   "vaers_id": "2804684",
+   "label": 1
+  },
+  {
+   "vaers_id": "2796108",
+   "label": 1
+  },
+  {
+   "vaers_id": "2768446",
+   "label": 1
+  },
+  {
+   "vaers_id": "2763399",
+   "label": 1
+  },
+  {
+   "vaers_id": "2806281",
+   "label": 1
+  },
+  {
+   "vaers_id": "2791404",
+   "label": 1
+  },
+  {
+   "vaers_id": "2798870",
+   "label": 1
+  },
+  {
+   "vaers_id": "2749014",
+   "label": 1
+  },
+  {
+   "vaers_id": "2812891",
+   "label": 1
+  },
+  {
+   "vaers_id": "2764653",
+   "label": 1
+  },
+  {
+   "vaers_id": "2797971",
+   "label": 1
+  },
+  {
+   "vaers_id": "2790798",
+   "label": 1
+  },
+  {
+   "vaers_id": "2810861",
+   "label": 1
+  },
+  {
+   "vaers_id": "2802821",
+   "label": 1
+  },
+  {
+   "vaers_id": "2800522",
+   "label": 1
+  },
+  {
+   "vaers_id": "2805105",
+   "label": 1
+  },
+  {
+   "vaers_id": "2763606",
+   "label": 1
+  },
+  {
+   "vaers_id": "2755513",
+   "label": 1
+  },
+  {
+   "vaers_id": "2773574",
+   "label": 1
+  },
+  {
+   "vaers_id": "2752046",
+   "label": 1
+  },
+  {
+   "vaers_id": "2779127",
+   "label": 1
+  },
+  {
+   "vaers_id": "2809342",
+   "label": 1
+  },
+  {
+   "vaers_id": "2751255",
+   "label": 1
+  },
+  {
+   "vaers_id": "2754468",
+   "label": 1
+  },
+  {
+   "vaers_id": "2774011",
+   "label": 1
+  },
+  {
+   "vaers_id": "2730540",
+   "label": 1
+  },
+  {
+   "vaers_id": "2729834",
+   "label": 1
+  },
+  {
+   "vaers_id": "2796474",
+   "label": 1
+  },
+  {
+   "vaers_id": "2759110",
+   "label": 1
+  },
+  {
+   "vaers_id": "2747508",
+   "label": 1
+  },
+  {
+   "vaers_id": "2806749",
+   "label": 1
+  },
+  {
+   "vaers_id": "2789284",
+   "label": 1
+  },
+  {
+   "vaers_id": "2745664",
+   "label": 1
+  },
+  {
+   "vaers_id": "2731324",
+   "label": 1
+  },
+  {
+   "vaers_id": "2739052",
+   "label": 1
+  },
+  {
+   "vaers_id": "2813505",
+   "label": 1
+  },
+  {
+   "vaers_id": "2794755",
+   "label": 1
+  },
+  {
+   "vaers_id": "2755135",
+   "label": 1
+  },
+  {
+   "vaers_id": "2782040",
+   "label": 1
+  },
+  {
+   "vaers_id": "2796418",
+   "label": 1
+  },
+  {
+   "vaers_id": "2775524",
+   "label": 1
+  },
+  {
+   "vaers_id": "2785096",
+   "label": 1
+  },
+  {
+   "vaers_id": "2746276",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801045",
+   "label": 1
+  },
+  {
+   "vaers_id": "2776516",
+   "label": 1
+  },
+  {
+   "vaers_id": "2802874",
+   "label": 1
+  },
+  {
+   "vaers_id": "2729160",
+   "label": 1
+  },
+  {
+   "vaers_id": "2730492",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803837",
+   "label": 1
+  },
+  {
+   "vaers_id": "2746232",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803395",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803902",
+   "label": 1
+  },
+  {
+   "vaers_id": "2793702",
+   "label": 1
+  },
+  {
+   "vaers_id": "2764796",
+   "label": 1
+  },
+  {
+   "vaers_id": "2772880",
+   "label": 1
+  },
+  {
+   "vaers_id": "2731876",
+   "label": 1
+  },
+  {
+   "vaers_id": "2774544",
+   "label": 1
+  },
+  {
+   "vaers_id": "2760343",
+   "label": 1
+  },
+  {
+   "vaers_id": "2794753",
+   "label": 1
+  },
+  {
+   "vaers_id": "2814745",
+   "label": 1
+  },
+  {
+   "vaers_id": "2783218",
+   "label": 1
+  },
+  {
+   "vaers_id": "2813732",
+   "label": 1
+  },
+  {
+   "vaers_id": "2743418",
+   "label": 1
+  },
+  {
+   "vaers_id": "2797457",
+   "label": 1
+  },
+  {
+   "vaers_id": "2797726",
+   "label": 1
+  },
+  {
+   "vaers_id": "2768005",
+   "label": 1
+  },
+  {
+   "vaers_id": "2816440",
+   "label": 1
+  },
+  {
+   "vaers_id": "2800579",
+   "label": 1
+  },
+  {
+   "vaers_id": "2767842",
+   "label": 1
+  },
+  {
+   "vaers_id": "2814809",
+   "label": 1
+  },
+  {
+   "vaers_id": "2754337",
+   "label": 1
+  },
+  {
+   "vaers_id": "2731893",
+   "label": 1
+  },
+  {
+   "vaers_id": "2802363",
+   "label": 1
+  },
+  {
+   "vaers_id": "2730200",
+   "label": 1
+  },
+  {
+   "vaers_id": "2760594",
+   "label": 1
+  },
+  {
+   "vaers_id": "2796419",
+   "label": 1
+  },
+  {
+   "vaers_id": "2781005",
+   "label": 1
+  },
+  {
+   "vaers_id": "2748857",
+   "label": 1
+  },
+  {
+   "vaers_id": "2785620",
+   "label": 1
+  },
+  {
+   "vaers_id": "2741472",
+   "label": 1
+  },
+  {
+   "vaers_id": "2773310",
+   "label": 1
+  },
+  {
+   "vaers_id": "2815514",
+   "label": 1
+  },
+  {
+   "vaers_id": "2809956",
+   "label": 1
+  },
+  {
+   "vaers_id": "2804775",
+   "label": 1
+  },
+  {
+   "vaers_id": "2731573",
+   "label": 1
+  },
+  {
+   "vaers_id": "2758166",
+   "label": 1
+  },
+  {
+   "vaers_id": "2812117",
+   "label": 1
+  },
+  {
+   "vaers_id": "2787745",
+   "label": 1
+  },
+  {
+   "vaers_id": "2739155",
+   "label": 1
+  },
+  {
+   "vaers_id": "2769234",
+   "label": 1
+  },
+  {
+   "vaers_id": "2757950",
+   "label": 1
+  },
+  {
+   "vaers_id": "2650957",
+   "label": 1
+  },
+  {
+   "vaers_id": "2775465",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801478",
+   "label": 1
+  },
+  {
+   "vaers_id": "2789914",
+   "label": 1
+  },
+  {
+   "vaers_id": "2789131",
+   "label": 1
+  },
+  {
+   "vaers_id": "2787996",
+   "label": 1
+  },
+  {
+   "vaers_id": "2764624",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803830",
+   "label": 1
+  },
+  {
+   "vaers_id": "2782860",
+   "label": 1
+  },
+  {
+   "vaers_id": "2814729",
+   "label": 1
+  },
+  {
+   "vaers_id": "2771835",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803896",
+   "label": 1
+  },
+  {
+   "vaers_id": "2815307",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803875",
+   "label": 1
+  },
+  {
+   "vaers_id": "2784341",
+   "label": 1
+  },
+  {
+   "vaers_id": "2784889",
+   "label": 1
+  },
+  {
+   "vaers_id": "2765760",
+   "label": 1
+  },
+  {
+   "vaers_id": "2790596",
+   "label": 1
+  },
+  {
+   "vaers_id": "2729831",
+   "label": 1
+  },
+  {
+   "vaers_id": "2799704",
+   "label": 1
+  },
+  {
+   "vaers_id": "2770196",
+   "label": 1
+  },
+  {
+   "vaers_id": "2754563",
+   "label": 1
+  },
+  {
+   "vaers_id": "2798822",
+   "label": 1
+  },
+  {
+   "vaers_id": "2764777",
+   "label": 1
+  },
+  {
+   "vaers_id": "2783246",
+   "label": 1
+  },
+  {
+   "vaers_id": "2763844",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801915",
+   "label": 1
+  },
+  {
+   "vaers_id": "2783647",
+   "label": 1
+  },
+  {
+   "vaers_id": "2802400",
+   "label": 1
+  },
+  {
+   "vaers_id": "2805326",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801004",
+   "label": 1
+  },
+  {
+   "vaers_id": "2733595",
+   "label": 1
+  },
+  {
+   "vaers_id": "2775151",
+   "label": 1
+  },
+  {
+   "vaers_id": "2785644",
+   "label": 1
+  },
+  {
+   "vaers_id": "2793353",
+   "label": 1
+  },
+  {
+   "vaers_id": "2766955",
+   "label": 1
+  },
+  {
+   "vaers_id": "2749691",
+   "label": 1
+  },
+  {
+   "vaers_id": "2802424",
+   "label": 1
+  },
+  {
+   "vaers_id": "2814867",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801475",
+   "label": 1
+  },
+  {
+   "vaers_id": "2782472",
+   "label": 1
+  },
+  {
+   "vaers_id": "2765510",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801712",
+   "label": 1
+  },
+  {
+   "vaers_id": "2729715",
+   "label": 1
+  },
+  {
+   "vaers_id": "2772129",
+   "label": 1
+  },
+  {
+   "vaers_id": "2746383",
+   "label": 1
+  },
+  {
+   "vaers_id": "2729822",
+   "label": 1
+  },
+  {
+   "vaers_id": "2814365",
+   "label": 1
+  },
+  {
+   "vaers_id": "2772853",
+   "label": 1
+  },
+  {
+   "vaers_id": "2808859",
+   "label": 1
+  },
+  {
+   "vaers_id": "2742344",
+   "label": 1
+  },
+  {
+   "vaers_id": "2812838",
+   "label": 1
+  },
+  {
+   "vaers_id": "2810874",
+   "label": 1
+  },
+  {
+   "vaers_id": "2772132",
+   "label": 1
+  },
+  {
+   "vaers_id": "2775234",
+   "label": 1
+  },
+  {
+   "vaers_id": "2788078",
+   "label": 1
+  },
+  {
+   "vaers_id": "2812057",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803964",
+   "label": 1
+  },
+  {
+   "vaers_id": "2814907",
+   "label": 1
+  },
+  {
+   "vaers_id": "2774215",
+   "label": 1
+  },
+  {
+   "vaers_id": "2809480",
+   "label": 1
+  },
+  {
+   "vaers_id": "2813092",
+   "label": 1
+  },
+  {
+   "vaers_id": "2771819",
+   "label": 1
+  },
+  {
+   "vaers_id": "2793495",
+   "label": 1
+  },
+  {
+   "vaers_id": "2731993",
+   "label": 1
+  },
+  {
+   "vaers_id": "2757433",
+   "label": 1
+  },
+  {
+   "vaers_id": "2740813",
+   "label": 1
+  },
+  {
+   "vaers_id": "2807918",
+   "label": 1
+  },
+  {
+   "vaers_id": "2743497",
+   "label": 1
+  },
+  {
+   "vaers_id": "2732977",
+   "label": 1
+  },
+  {
+   "vaers_id": "2794388",
+   "label": 1
+  },
+  {
+   "vaers_id": "2737813",
+   "label": 1
+  },
+  {
+   "vaers_id": "2747066",
+   "label": 1
+  },
+  {
+   "vaers_id": "2809619",
+   "label": 1
+  },
+  {
+   "vaers_id": "2774303",
+   "label": 1
+  },
+  {
+   "vaers_id": "2785284",
+   "label": 1
+  },
+  {
+   "vaers_id": "2766262",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803194",
+   "label": 1
+  },
+  {
+   "vaers_id": "2799781",
+   "label": 1
+  },
+  {
+   "vaers_id": "2774030",
+   "label": 1
+  },
+  {
+   "vaers_id": "2743532",
+   "label": 1
+  },
+  {
+   "vaers_id": "2807197",
+   "label": 1
+  },
+  {
+   "vaers_id": "2778421",
+   "label": 1
+  },
+  {
+   "vaers_id": "2754864",
+   "label": 1
+  },
+  {
+   "vaers_id": "2736131",
+   "label": 1
+  },
+  {
+   "vaers_id": "2730715",
+   "label": 1
+  },
+  {
+   "vaers_id": "2784911",
+   "label": 1
+  },
+  {
+   "vaers_id": "2757628",
+   "label": 1
+  },
+  {
+   "vaers_id": "2792879",
+   "label": 1
+  },
+  {
+   "vaers_id": "2748241",
+   "label": 1
+  },
+  {
+   "vaers_id": "2814003",
+   "label": 1
+  },
+  {
+   "vaers_id": "2790482",
+   "label": 1
+  },
+  {
+   "vaers_id": "2789245",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803540",
+   "label": 1
+  },
+  {
+   "vaers_id": "2775660",
+   "label": 1
+  },
+  {
+   "vaers_id": "2774202",
+   "label": 1
+  },
+  {
+   "vaers_id": "2776109",
+   "label": 1
+  },
+  {
+   "vaers_id": "2739809",
+   "label": 1
+  },
+  {
+   "vaers_id": "2766003",
+   "label": 1
+  },
+  {
+   "vaers_id": "2781527",
+   "label": 1
+  },
+  {
+   "vaers_id": "2761114",
+   "label": 1
+  },
+  {
+   "vaers_id": "2770867",
+   "label": 1
+  },
+  {
+   "vaers_id": "2756194",
+   "label": 1
+  },
+  {
+   "vaers_id": "2772217",
+   "label": 1
+  },
+  {
+   "vaers_id": "2762609",
+   "label": 1
+  },
+  {
+   "vaers_id": "2731329",
+   "label": 1
+  },
+  {
+   "vaers_id": "2796468",
+   "label": 1
+  },
+  {
+   "vaers_id": "2805085",
+   "label": 1
+  },
+  {
+   "vaers_id": "2772776",
+   "label": 1
+  },
+  {
+   "vaers_id": "2791744",
+   "label": 1
+  },
+  {
+   "vaers_id": "2785482",
+   "label": 1
+  },
+  {
+   "vaers_id": "2794249",
+   "label": 1
+  },
+  {
+   "vaers_id": "2796112",
+   "label": 1
+  },
+  {
+   "vaers_id": "2792197",
+   "label": 1
+  },
+  {
+   "vaers_id": "2766503",
+   "label": 1
+  },
+  {
+   "vaers_id": "2746399",
+   "label": 1
+  },
+  {
+   "vaers_id": "2818670",
+   "label": 1
+  },
+  {
+   "vaers_id": "2752315",
+   "label": 1
+  },
+  {
+   "vaers_id": "2731214",
+   "label": 1
+  },
+  {
+   "vaers_id": "2733046",
+   "label": 1
+  },
+  {
+   "vaers_id": "2796587",
+   "label": 1
+  },
+  {
+   "vaers_id": "2805636",
+   "label": 1
+  },
+  {
+   "vaers_id": "2776529",
+   "label": 1
+  },
+  {
+   "vaers_id": "2802136",
+   "label": 1
+  },
+  {
+   "vaers_id": "2792772",
+   "label": 1
+  },
+  {
+   "vaers_id": "2799036",
+   "label": 1
+  },
+  {
+   "vaers_id": "2779762",
+   "label": 1
+  },
+  {
+   "vaers_id": "2752093",
+   "label": 1
+  },
+  {
+   "vaers_id": "2742505",
+   "label": 1
+  },
+  {
+   "vaers_id": "2717951",
+   "label": 1
+  },
+  {
+   "vaers_id": "2767467",
+   "label": 1
+  },
+  {
+   "vaers_id": "2812849",
+   "label": 1
+  },
+  {
+   "vaers_id": "2752077",
+   "label": 1
+  },
+  {
+   "vaers_id": "2789323",
+   "label": 1
+  },
+  {
+   "vaers_id": "2730225",
+   "label": 1
+  },
+  {
+   "vaers_id": "2790160",
+   "label": 1
+  },
+  {
+   "vaers_id": "2741729",
+   "label": 1
+  },
+  {
+   "vaers_id": "2759602",
+   "label": 1
+  },
+  {
+   "vaers_id": "2754567",
+   "label": 1
+  },
+  {
+   "vaers_id": "2750336",
+   "label": 1
+  },
+  {
+   "vaers_id": "2794015",
+   "label": 1
+  },
+  {
+   "vaers_id": "2798403",
+   "label": 1
+  },
+  {
+   "vaers_id": "2797574",
+   "label": 1
+  },
+  {
+   "vaers_id": "2757369",
+   "label": 1
+  },
+  {
+   "vaers_id": "2818828",
+   "label": 1
+  },
+  {
+   "vaers_id": "2770026",
+   "label": 1
+  },
+  {
+   "vaers_id": "2778122",
+   "label": 1
+  },
+  {
+   "vaers_id": "2762310",
+   "label": 1
+  },
+  {
+   "vaers_id": "2792317",
+   "label": 1
+  },
+  {
+   "vaers_id": "2809760",
+   "label": 1
+  },
+  {
+   "vaers_id": "2788770",
+   "label": 1
+  },
+  {
+   "vaers_id": "2806047",
+   "label": 1
+  },
+  {
+   "vaers_id": "2790977",
+   "label": 1
+  },
+  {
+   "vaers_id": "2746354",
+   "label": 1
+  },
+  {
+   "vaers_id": "2791071",
+   "label": 1
+  },
+  {
+   "vaers_id": "2792655",
+   "label": 1
+  },
+  {
+   "vaers_id": "2810077",
+   "label": 1
+  },
+  {
+   "vaers_id": "2804306",
+   "label": 1
+  },
+  {
+   "vaers_id": "2792805",
+   "label": 1
+  },
+  {
+   "vaers_id": "2818344",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803742",
+   "label": 1
+  },
+  {
+   "vaers_id": "2742436",
+   "label": 1
+  },
+  {
+   "vaers_id": "2759566",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801561",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801307",
+   "label": 1
+  },
+  {
+   "vaers_id": "2769559",
+   "label": 1
+  },
+  {
+   "vaers_id": "2795651",
+   "label": 1
+  },
+  {
+   "vaers_id": "2770712",
+   "label": 1
+  },
+  {
+   "vaers_id": "2793673",
+   "label": 1
+  },
+  {
+   "vaers_id": "2734338",
+   "label": 1
+  },
+  {
+   "vaers_id": "2793323",
+   "label": 1
+  },
+  {
+   "vaers_id": "2803780",
+   "label": 1
+  },
+  {
+   "vaers_id": "2760568",
+   "label": 1
+  },
+  {
+   "vaers_id": "2732558",
+   "label": 1
+  },
+  {
+   "vaers_id": "2797128",
+   "label": 1
+  },
+  {
+   "vaers_id": "2746376",
+   "label": 1
+  },
+  {
+   "vaers_id": "2757186",
+   "label": 1
+  },
+  {
+   "vaers_id": "2774978",
+   "label": 1
+  },
+  {
+   "vaers_id": "2733709",
+   "label": 1
+  },
+  {
+   "vaers_id": "2777931",
+   "label": 1
+  },
+  {
+   "vaers_id": "2749844",
+   "label": 1
+  },
+  {
+   "vaers_id": "2781555",
+   "label": 1
+  },
+  {
+   "vaers_id": "2733612",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801802",
+   "label": 1
+  },
+  {
+   "vaers_id": "2795709",
+   "label": 1
+  },
+  {
+   "vaers_id": "2739157",
+   "label": 1
+  },
+  {
+   "vaers_id": "2800220",
+   "label": 1
+  },
+  {
+   "vaers_id": "2759644",
+   "label": 1
+  },
+  {
+   "vaers_id": "2774261",
+   "label": 1
+  },
+  {
+   "vaers_id": "2754461",
+   "label": 1
+  },
+  {
+   "vaers_id": "2800333",
+   "label": 1
+  },
+  {
+   "vaers_id": "2789787",
+   "label": 1
+  },
+  {
+   "vaers_id": "2780054",
+   "label": 1
+  },
+  {
+   "vaers_id": "2754842",
+   "label": 1
+  },
+  {
+   "vaers_id": "2735138",
+   "label": 1
+  },
+  {
+   "vaers_id": "2811665",
+   "label": 1
+  },
+  {
+   "vaers_id": "2739904",
+   "label": 1
+  },
+  {
+   "vaers_id": "2733811",
+   "label": 1
+  },
+  {
+   "vaers_id": "2738350",
+   "label": 1
+  },
+  {
+   "vaers_id": "2800054",
+   "label": 1
+  },
+  {
+   "vaers_id": "2745410",
+   "label": 1
+  },
+  {
+   "vaers_id": "2749710",
+   "label": 1
+  },
+  {
+   "vaers_id": "2787322",
+   "label": 1
+  },
+  {
+   "vaers_id": "2808660",
+   "label": 1
+  },
+  {
+   "vaers_id": "2782412",
+   "label": 1
+  },
+  {
+   "vaers_id": "2782537",
+   "label": 1
+  },
+  {
+   "vaers_id": "2743078",
+   "label": 1
+  },
+  {
+   "vaers_id": "2782154",
+   "label": 1
+  },
+  {
+   "vaers_id": "2760716",
+   "label": 1
+  },
+  {
+   "vaers_id": "2753414",
+   "label": 1
+  },
+  {
+   "vaers_id": "2748010",
+   "label": 1
+  },
+  {
+   "vaers_id": "2748411",
+   "label": 1
+  },
+  {
+   "vaers_id": "2784705",
+   "label": 1
+  },
+  {
+   "vaers_id": "2782382",
+   "label": 1
+  },
+  {
+   "vaers_id": "2808139",
+   "label": 1
+  },
+  {
+   "vaers_id": "2748189",
+   "label": 1
+  },
+  {
+   "vaers_id": "2813524",
+   "label": 1
+  },
+  {
+   "vaers_id": "2731800",
+   "label": 1
+  },
+  {
+   "vaers_id": "2809211",
+   "label": 1
+  },
+  {
+   "vaers_id": "2732149",
+   "label": 1
+  },
+  {
+   "vaers_id": "2736639",
+   "label": 1
+  },
+  {
+   "vaers_id": "2741141",
+   "label": 1
+  },
+  {
+   "vaers_id": "2733542",
+   "label": 1
+  },
+  {
+   "vaers_id": "2768472",
+   "label": 1
+  },
+  {
+   "vaers_id": "2780382",
+   "label": 1
+  },
+  {
+   "vaers_id": "2815442",
+   "label": 1
+  },
+  {
+   "vaers_id": "2790260",
+   "label": 1
+  },
+  {
+   "vaers_id": "2796923",
+   "label": 1
+  },
+  {
+   "vaers_id": "2731727",
+   "label": 1
+  },
+  {
+   "vaers_id": "2797056",
+   "label": 1
+  },
+  {
+   "vaers_id": "2788209",
+   "label": 1
+  },
+  {
+   "vaers_id": "2738351",
+   "label": 1
+  },
+  {
+   "vaers_id": "2799529",
+   "label": 1
+  },
+  {
+   "vaers_id": "2741866",
+   "label": 1
+  },
+  {
+   "vaers_id": "2792418",
+   "label": 1
+  },
+  {
+   "vaers_id": "2740810",
+   "label": 1
+  },
+  {
+   "vaers_id": "2778911",
+   "label": 1
+  },
+  {
+   "vaers_id": "2769995",
+   "label": 1
+  },
+  {
+   "vaers_id": "2806090",
+   "label": 1
+  },
+  {
+   "vaers_id": "2817369",
+   "label": 1
+  },
+  {
+   "vaers_id": "2746262",
+   "label": 1
+  },
+  {
+   "vaers_id": "2794629",
+   "label": 1
+  },
+  {
+   "vaers_id": "2772306",
+   "label": 1
+  },
+  {
+   "vaers_id": "2740016",
+   "label": 1
+  },
+  {
+   "vaers_id": "2756180",
+   "label": 1
+  },
+  {
+   "vaers_id": "2773958",
+   "label": 1
+  },
+  {
+   "vaers_id": "2752957",
+   "label": 1
+  },
+  {
+   "vaers_id": "2793047",
+   "label": 1
+  },
+  {
+   "vaers_id": "2815394",
+   "label": 1
+  },
+  {
+   "vaers_id": "2692106",
+   "label": 1
+  },
+  {
+   "vaers_id": "2811768",
+   "label": 1
+  },
+  {
+   "vaers_id": "2801764",
+   "label": 0
+  },
+  {
+   "vaers_id": "2785935",
+   "label": 0
+  },
+  {
+   "vaers_id": "2765346",
+   "label": 0
+  },
+  {
+   "vaers_id": "2765575",
+   "label": 0
+  },
+  {
+   "vaers_id": "2787579",
+   "label": 0
+  },
+  {
+   "vaers_id": "2795414",
+   "label": 0
+  },
+  {
+   "vaers_id": "2780733",
+   "label": 0
+  },
+  {
+   "vaers_id": "2813539",
+   "label": 0
+  },
+  {
+   "vaers_id": "2809769",
+   "label": 0
+  },
+  {
+   "vaers_id": "2784316",
+   "label": 0
+  },
+  {
+   "vaers_id": "2784509",
+   "label": 0
+  },
+  {
+   "vaers_id": "2730667",
+   "label": 0
+  },
+  {
+   "vaers_id": "2752043",
+   "label": 0
+  },
+  {
+   "vaers_id": "2758692",
+   "label": 0
+  },
+  {
+   "vaers_id": "2774134",
+   "label": 0
+  },
+  {
+   "vaers_id": "2758792",
+   "label": 0
+  },
+  {
+   "vaers_id": "2786594",
+   "label": 0
+  },
+  {
+   "vaers_id": "2803591",
+   "label": 0
+  },
+  {
+   "vaers_id": "2811332",
+   "label": 0
+  },
+  {
+   "vaers_id": "2769548",
+   "label": 0
+  },
+  {
+   "vaers_id": "2794367",
+   "label": 0
+  },
+  {
+   "vaers_id": "2756971",
+   "label": 0
+  },
+  {
+   "vaers_id": "2745483",
+   "label": 0
+  },
+  {
+   "vaers_id": "2762239",
+   "label": 0
+  },
+  {
+   "vaers_id": "2769392",
+   "label": 0
+  },
+  {
+   "vaers_id": "2791845",
+   "label": 0
+  },
+  {
+   "vaers_id": "2793772",
+   "label": 0
+  },
+  {
+   "vaers_id": "2768719",
+   "label": 0
+  },
+  {
+   "vaers_id": "2815138",
+   "label": 0
+  },
+  {
+   "vaers_id": "2775895",
+   "label": 0
+  },
+  {
+   "vaers_id": "2792497",
+   "label": 0
+  },
+  {
+   "vaers_id": "2743863",
+   "label": 0
+  },
+  {
+   "vaers_id": "2781609",
+   "label": 0
+  },
+  {
+   "vaers_id": "2807935",
+   "label": 0
+  },
+  {
+   "vaers_id": "2797486",
+   "label": 0
+  },
+  {
+   "vaers_id": "2748917",
+   "label": 0
+  },
+  {
+   "vaers_id": "2796652",
+   "label": 0
+  },
+  {
+   "vaers_id": "2770868",
+   "label": 0
+  },
+  {
+   "vaers_id": "2813376",
+   "label": 0
+  },
+  {
+   "vaers_id": "2767690",
+   "label": 0
+  },
+  {
+   "vaers_id": "2766036",
+   "label": 0
+  },
+  {
+   "vaers_id": "2812295",
+   "label": 0
+  },
+  {
+   "vaers_id": "2759005",
+   "label": 0
+  },
+  {
+   "vaers_id": "2737877",
+   "label": 0
+  },
+  {
+   "vaers_id": "2769855",
+   "label": 0
+  },
+  {
+   "vaers_id": "2784370",
+   "label": 0
+  },
+  {
+   "vaers_id": "2762582",
+   "label": 0
+  },
+  {
+   "vaers_id": "2787326",
+   "label": 0
+  },
+  {
+   "vaers_id": "2790503",
+   "label": 0
+  },
+  {
+   "vaers_id": "2775130",
+   "label": 0
+  },
+  {
+   "vaers_id": "2788067",
+   "label": 0
+  },
+  {
+   "vaers_id": "2783053",
+   "label": 0
+  },
+  {
+   "vaers_id": "2749680",
+   "label": 0
+  },
+  {
+   "vaers_id": "2781337",
+   "label": 0
+  },
+  {
+   "vaers_id": "2802887",
+   "label": 0
+  },
+  {
+   "vaers_id": "2761614",
+   "label": 0
+  },
+  {
+   "vaers_id": "2754734",
+   "label": 0
+  },
+  {
+   "vaers_id": "2797436",
+   "label": 0
+  },
+  {
+   "vaers_id": "2789513",
+   "label": 0
+  },
+  {
+   "vaers_id": "2746101",
+   "label": 0
+  },
+  {
+   "vaers_id": "2780136",
+   "label": 0
+  },
+  {
+   "vaers_id": "2729867",
+   "label": 0
+  },
+  {
+   "vaers_id": "2799882",
+   "label": 0
+  },
+  {
+   "vaers_id": "2729259",
+   "label": 0
+  },
+  {
+   "vaers_id": "2769325",
+   "label": 0
+  },
+  {
+   "vaers_id": "2757039",
+   "label": 0
+  },
+  {
+   "vaers_id": "2729593",
+   "label": 0
+  },
+  {
+   "vaers_id": "2786556",
+   "label": 0
+  },
+  {
+   "vaers_id": "2799363",
+   "label": 0
+  },
+  {
+   "vaers_id": "2817802",
+   "label": 0
+  },
+  {
+   "vaers_id": "2795092",
+   "label": 0
+  },
+  {
+   "vaers_id": "2744248",
+   "label": 0
+  },
+  {
+   "vaers_id": "2781808",
+   "label": 0
+  },
+  {
+   "vaers_id": "2806046",
+   "label": 0
+  },
+  {
+   "vaers_id": "2761716",
+   "label": 0
+  },
+  {
+   "vaers_id": "2743555",
+   "label": 0
+  },
+  {
+   "vaers_id": "2783128",
+   "label": 0
+  },
+  {
+   "vaers_id": "2800968",
+   "label": 0
+  },
+  {
+   "vaers_id": "2796742",
+   "label": 0
+  },
+  {
+   "vaers_id": "2774882",
+   "label": 0
+  },
+  {
+   "vaers_id": "2813502",
+   "label": 0
+  },
+  {
+   "vaers_id": "2791254",
+   "label": 0
+  },
+  {
+   "vaers_id": "2817520",
+   "label": 0
+  },
+  {
+   "vaers_id": "2799514",
+   "label": 0
+  },
+  {
+   "vaers_id": "2809505",
+   "label": 0
+  },
+  {
+   "vaers_id": "2787168",
+   "label": 0
+  },
+  {
+   "vaers_id": "2765850",
+   "label": 0
+  },
+  {
+   "vaers_id": "2747442",
+   "label": 0
+  },
+  {
+   "vaers_id": "2794554",
+   "label": 0
+  },
+  {
+   "vaers_id": "2792627",
+   "label": 0
+  },
+  {
+   "vaers_id": "2780905",
+   "label": 0
+  },
+  {
+   "vaers_id": "2776427",
+   "label": 0
+  },
+  {
+   "vaers_id": "2791620",
+   "label": 0
+  },
+  {
+   "vaers_id": "2809928",
+   "label": 0
+  },
+  {
+   "vaers_id": "2780593",
+   "label": 0
+  },
+  {
+   "vaers_id": "2742866",
+   "label": 0
+  },
+  {
+   "vaers_id": "2779332",
+   "label": 0
+  },
+  {
+   "vaers_id": "2805017",
+   "label": 0
+  },
+  {
+   "vaers_id": "2781221",
+   "label": 0
+  },
+  {
+   "vaers_id": "2766806",
+   "label": 0
+  },
+  {
+   "vaers_id": "2729001",
+   "label": 0
+  },
+  {
+   "vaers_id": "2780853",
+   "label": 0
+  },
+  {
+   "vaers_id": "2790905",
+   "label": 0
+  },
+  {
+   "vaers_id": "2816668",
+   "label": 0
+  },
+  {
+   "vaers_id": "2815235",
+   "label": 0
+  },
+  {
+   "vaers_id": "2784164",
+   "label": 0
+  },
+  {
+   "vaers_id": "2790182",
+   "label": 0
+  },
+  {
+   "vaers_id": "2799259",
+   "label": 0
+  },
+  {
+   "vaers_id": "2748927",
+   "label": 0
+  },
+  {
+   "vaers_id": "2797239",
+   "label": 0
+  },
+  {
+   "vaers_id": "2790996",
+   "label": 0
+  },
+  {
+   "vaers_id": "2806279",
+   "label": 0
+  },
+  {
+   "vaers_id": "2760953",
+   "label": 0
+  },
+  {
+   "vaers_id": "2795342",
+   "label": 0
+  },
+  {
+   "vaers_id": "2761734",
+   "label": 0
+  },
+  {
+   "vaers_id": "2766630",
+   "label": 0
+  },
+  {
+   "vaers_id": "2755889",
+   "label": 0
+  },
+  {
+   "vaers_id": "2783640",
+   "label": 0
+  },
+  {
+   "vaers_id": "2796140",
+   "label": 0
+  },
+  {
+   "vaers_id": "2794366",
+   "label": 0
+  },
+  {
+   "vaers_id": "2758663",
+   "label": 0
+  },
+  {
+   "vaers_id": "2750838",
+   "label": 0
+  },
+  {
+   "vaers_id": "2761585",
+   "label": 0
+  },
+  {
+   "vaers_id": "2742605",
+   "label": 0
+  },
+  {
+   "vaers_id": "2808096",
+   "label": 0
+  },
+  {
+   "vaers_id": "2757464",
+   "label": 0
+  },
+  {
+   "vaers_id": "2794251",
+   "label": 0
+  },
+  {
+   "vaers_id": "2775447",
+   "label": 0
+  },
+  {
+   "vaers_id": "2806291",
+   "label": 0
+  },
+  {
+   "vaers_id": "2796594",
+   "label": 0
+  },
+  {
+   "vaers_id": "2788406",
+   "label": 0
+  },
+  {
+   "vaers_id": "2818142",
+   "label": 0
+  },
+  {
+   "vaers_id": "2771172",
+   "label": 0
+  },
+  {
+   "vaers_id": "2779506",
+   "label": 0
+  },
+  {
+   "vaers_id": "2787758",
+   "label": 0
+  },
+  {
+   "vaers_id": "2783512",
+   "label": 0
+  },
+  {
+   "vaers_id": "2802890",
+   "label": 0
+  },
+  {
+   "vaers_id": "2818061",
+   "label": 0
+  },
+  {
+   "vaers_id": "2762238",
+   "label": 0
+  },
+  {
+   "vaers_id": "2730973",
+   "label": 0
+  },
+  {
+   "vaers_id": "2746275",
+   "label": 0
+  },
+  {
+   "vaers_id": "2759319",
+   "label": 0
+  },
+  {
+   "vaers_id": "2817257",
+   "label": 0
+  },
+  {
+   "vaers_id": "2765358",
+   "label": 0
+  },
+  {
+   "vaers_id": "2803906",
+   "label": 0
+  },
+  {
+   "vaers_id": "2767676",
+   "label": 0
+  },
+  {
+   "vaers_id": "2767971",
+   "label": 0
+  },
+  {
+   "vaers_id": "2756538",
+   "label": 0
+  },
+  {
+   "vaers_id": "2761376",
+   "label": 0
+  },
+  {
+   "vaers_id": "2782245",
+   "label": 0
+  },
+  {
+   "vaers_id": "2741108",
+   "label": 0
+  },
+  {
+   "vaers_id": "2772226",
+   "label": 0
+  },
+  {
+   "vaers_id": "2765512",
+   "label": 0
+  },
+  {
+   "vaers_id": "2782379",
+   "label": 0
+  },
+  {
+   "vaers_id": "2728969",
+   "label": 0
+  },
+  {
+   "vaers_id": "2732021",
+   "label": 0
+  },
+  {
+   "vaers_id": "2809951",
+   "label": 0
+  },
+  {
+   "vaers_id": "2742317",
+   "label": 0
+  },
+  {
+   "vaers_id": "2793516",
+   "label": 0
+  },
+  {
+   "vaers_id": "2754293",
+   "label": 0
+  },
+  {
+   "vaers_id": "2816786",
+   "label": 0
+  },
+  {
+   "vaers_id": "2745312",
+   "label": 0
+  },
+  {
+   "vaers_id": "2753232",
+   "label": 0
+  },
+  {
+   "vaers_id": "2785751",
+   "label": 0
+  },
+  {
+   "vaers_id": "2807149",
+   "label": 0
+  },
+  {
+   "vaers_id": "2767435",
+   "label": 0
+  },
+  {
+   "vaers_id": "2806361",
+   "label": 0
+  },
+  {
+   "vaers_id": "2734047",
+   "label": 0
+  },
+  {
+   "vaers_id": "2777823",
+   "label": 0
+  },
+  {
+   "vaers_id": "2750550",
+   "label": 0
+  },
+  {
+   "vaers_id": "2799839",
+   "label": 0
+  },
+  {
+   "vaers_id": "2817730",
+   "label": 0
+  },
+  {
+   "vaers_id": "2783981",
+   "label": 0
+  },
+  {
+   "vaers_id": "2765598",
+   "label": 0
+  },
+  {
+   "vaers_id": "2790415",
+   "label": 0
+  },
+  {
+   "vaers_id": "2817847",
+   "label": 0
+  },
+  {
+   "vaers_id": "2778768",
+   "label": 0
+  },
+  {
+   "vaers_id": "2758217",
+   "label": 0
+  },
+  {
+   "vaers_id": "2799787",
+   "label": 0
+  },
+  {
+   "vaers_id": "2755840",
+   "label": 0
+  },
+  {
+   "vaers_id": "2805945",
+   "label": 0
+  },
+  {
+   "vaers_id": "2796741",
+   "label": 0
+  },
+  {
+   "vaers_id": "2745504",
+   "label": 0
+  },
+  {
+   "vaers_id": "2749961",
+   "label": 0
+  },
+  {
+   "vaers_id": "2802131",
+   "label": 0
+  },
+  {
+   "vaers_id": "2792162",
+   "label": 0
+  },
+  {
+   "vaers_id": "2758573",
+   "label": 0
+  },
+  {
+   "vaers_id": "2730356",
+   "label": 0
+  },
+  {
+   "vaers_id": "2753271",
+   "label": 0
+  },
+  {
+   "vaers_id": "2762767",
+   "label": 0
+  },
+  {
+   "vaers_id": "2745477",
+   "label": 0
+  },
+  {
+   "vaers_id": "2768204",
+   "label": 0
+  },
+  {
+   "vaers_id": "2813148",
+   "label": 0
+  },
+  {
+   "vaers_id": "2817328",
+   "label": 0
+  },
+  {
+   "vaers_id": "2786543",
+   "label": 0
+  },
+  {
+   "vaers_id": "2809926",
+   "label": 0
+  },
+  {
+   "vaers_id": "2815736",
+   "label": 0
+  },
+  {
+   "vaers_id": "2802089",
+   "label": 0
+  },
+  {
+   "vaers_id": "2818556",
+   "label": 0
+  },
+  {
+   "vaers_id": "2763465",
+   "label": 0
+  },
+  {
+   "vaers_id": "2762768",
+   "label": 0
+  },
+  {
+   "vaers_id": "2811778",
+   "label": 0
+  },
+  {
+   "vaers_id": "2788825",
+   "label": 0
+  },
+  {
+   "vaers_id": "2753270",
+   "label": 0
+  },
+  {
+   "vaers_id": "2815905",
+   "label": 0
+  },
+  {
+   "vaers_id": "2806555",
+   "label": 0
+  },
+  {
+   "vaers_id": "2799039",
+   "label": 0
+  },
+  {
+   "vaers_id": "2780369",
+   "label": 0
+  },
+  {
+   "vaers_id": "2751483",
+   "label": 0
+  },
+  {
+   "vaers_id": "2801777",
+   "label": 0
+  },
+  {
+   "vaers_id": "2802701",
+   "label": 0
+  },
+  {
+   "vaers_id": "2756511",
+   "label": 0
+  },
+  {
+   "vaers_id": "2780950",
+   "label": 0
+  },
+  {
+   "vaers_id": "2811629",
+   "label": 0
+  },
+  {
+   "vaers_id": "2788822",
+   "label": 0
+  },
+  {
+   "vaers_id": "2787276",
+   "label": 0
+  },
+  {
+   "vaers_id": "2732206",
+   "label": 0
+  },
+  {
+   "vaers_id": "2778756",
+   "label": 0
+  },
+  {
+   "vaers_id": "2756671",
+   "label": 0
+  },
+  {
+   "vaers_id": "2776731",
+   "label": 0
+  },
+  {
+   "vaers_id": "2769356",
+   "label": 0
+  },
+  {
+   "vaers_id": "2772030",
+   "label": 0
+  },
+  {
+   "vaers_id": "2759315",
+   "label": 0
+  },
+  {
+   "vaers_id": "2777111",
+   "label": 0
+  },
+  {
+   "vaers_id": "2747051",
+   "label": 0
+  },
+  {
+   "vaers_id": "2748948",
+   "label": 0
+  },
+  {
+   "vaers_id": "2806846",
+   "label": 0
+  },
+  {
+   "vaers_id": "2759361",
+   "label": 0
+  },
+  {
+   "vaers_id": "2794717",
+   "label": 0
+  },
+  {
+   "vaers_id": "2762635",
+   "label": 0
+  },
+  {
+   "vaers_id": "2754462",
+   "label": 0
+  },
+  {
+   "vaers_id": "2730835",
+   "label": 0
+  },
+  {
+   "vaers_id": "2797026",
+   "label": 0
+  },
+  {
+   "vaers_id": "2781763",
+   "label": 0
+  },
+  {
+   "vaers_id": "2785008",
+   "label": 0
+  },
+  {
+   "vaers_id": "2746021",
+   "label": 0
+  },
+  {
+   "vaers_id": "2762766",
+   "label": 0
+  },
+  {
+   "vaers_id": "2764255",
+   "label": 0
+  },
+  {
+   "vaers_id": "2801304",
+   "label": 0
+  },
+  {
+   "vaers_id": "2775383",
+   "label": 0
+  },
+  {
+   "vaers_id": "2802350",
+   "label": 0
+  },
+  {
+   "vaers_id": "2746899",
+   "label": 0
+  },
+  {
+   "vaers_id": "2787929",
+   "label": 0
+  },
+  {
+   "vaers_id": "2811311",
+   "label": 0
+  },
+  {
+   "vaers_id": "2738826",
+   "label": 0
+  },
+  {
+   "vaers_id": "2797231",
+   "label": 0
+  },
+  {
+   "vaers_id": "2813345",
+   "label": 0
+  },
+  {
+   "vaers_id": "2764721",
+   "label": 0
+  },
+  {
+   "vaers_id": "2754922",
+   "label": 0
+  },
+  {
+   "vaers_id": "2780596",
+   "label": 0
+  }
+ ],
+ "v2_protocol_sha256": "3ac44c2668bc565853a0c12e213001d8915ae6a9c37f3c98600cbae7e501fd01"
+}

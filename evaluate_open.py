@@ -23,7 +23,7 @@ def main(filters=True, v2_folder=None):
     """v2_folder: path to the unzipped VAERS 2023 data -> score the v2 model with its own calibrated
     closing threshold (benchmark/spontaneous_v2_protocol.md) instead of choosing one on the tune split."""
     from open_engine import OpenEngine
-    eng = OpenEngine.v2(v2_folder) if v2_folder else OpenEngine(filters=filters)
+    eng = OpenEngine.v2(v2_folder) if v2_folder else OpenEngine.v1(filters=filters)
     M = eng.mesh
     items = load()
     rows = []

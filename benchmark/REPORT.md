@@ -178,9 +178,9 @@ Protocol written and committed before any run ([`vaers_protocol.md`](vaers_proto
 **Conclusion.** The open stack should not be used on spontaneous reports. The PubMed results stand for published case reports only. A fix needs spontaneous-report training text (for example, VAERS narratives with their coded terms), followed by a fresh pre-registered test on a different year.
 
 
-## 10. Retraining on spontaneous reports (v2): interim, 2024 test pending
+## 10. Retraining on spontaneous reports (v2): passed, now the default
 
-Protocol and pass criteria committed before training: [`spontaneous_v2_protocol.md`](spontaneous_v2_protocol.md). Code: `train_spontaneous.py`, `seriousness_v2.py`, `OpenEngine.v2`. The default model is unchanged until the out-of-year VAERS 2024 test is run.
+Protocol and pass criteria committed before training: [`spontaneous_v2_protocol.md`](spontaneous_v2_protocol.md). Code: `train_spontaneous.py`, `seriousness_v2.py`, `OpenEngine.v2`. v2 passed every pre-registered rule and is now the default `OpenEngine()`; the earlier model is `OpenEngine.v1()`.
 
 - **Training:** the 1,427 open PMC case reports plus 1,600 VAERS 2023 reports (400 each: reaction or not, written by a manufacturer or directly), none from the 750 test IDs (`vaers_train_v2.json`). 55.7 minutes on 2 CPU cores.
 - **Closing threshold:** no candidate closed zero reactions in the 652-report calibration set (one reaction scored 0.00087), so the protocol's fallback of 0.001 applies (`doc_open_v2/calibration.json`).
@@ -197,3 +197,29 @@ Protocol and pass criteria committed before training: [`spontaneous_v2_protocol.
 - **Cost:** with the 0.001 threshold, v2 closes none of the 101 PubMed non-reaction reports (v1 closed 85), so more reports go to a human.
 - **Post hoc check, not in the protocol:** 209 of the 250 VAERS non-event reports say in their text that there was no adverse event. Against the 41 that don't, v2's AUROC is 0.998 (v1: 0.236), so v2 is not just matching that phrase. But VAERS non-events are a narrow kind of report (product and dosing errors), so this measures separating reactions from those, not from every kind of non-event.
 - Same-year results are optimistic. The protocol's pass test is VAERS 2024, which no part of v2 has seen.
+
+### VAERS 2024: the pass test
+
+750 reports sampled exactly as in `vaers_protocol.md` with seed 2028, from 31,506 reaction and 6,940 non-reaction reports received in 2024 (`vaers_testset_2024.json`; no overlap with any v2 training or calibration report). Results: `vaers_2024.json` (v1 and v2), per-report scores in `vaers_2024_v1_rows.json` and `vaers_2024_v2_rows.json`.
+
+| Measure | v1 | v2 | Rule |
+|---|---|---|---|
+| AUROC | 0.257 | **0.995** | ≥ 0.85: pass |
+| F1 at 0.5 | 0.326 | 0.988 | |
+| Reactions wrongly closed | 90 / 500 | **3 / 500** | ≤ 10: pass |
+| Non-reactions closed | 2 / 250 | 234 / 250 | |
+| Sent to a human | 82.3% | 38.9% | |
+| Suspect vaccine found | 52.0% | 55.2% | |
+| Event coding hit (406 with a mappable term) | 0.300 | 0.549 | |
+| Seriousness v1 rules (56 serious) | 0.339 sens, 0.993 spec | same | |
+| Seriousness v2 rules | 0.607 sens, 0.984 spec | same | |
+
+PubMed rule (F1 ≥ 0.90, ≤ 2 of 109 closed): v2 F1 0.940, 0 of 109 closed: pass (`realworld_open_v2.json`).
+
+v2 by subgroup (AUROC; reactions wrongly closed): COVID-19 0.996, 1/227; other vaccines 0.995, 2/273; manufacturer reports 0.998, 0/164; direct reports 0.995, 3/336.
+
+The three closed reactions (VAERS 2785650, 2785284, 2797056) are borderline: a reaction described as happening in 2007, fatigue after an extra dose, and injection-site pain with no other effect reported.
+
+Post hoc, not in the protocol: against the 64 non-events whose text doesn't say there was no adverse event, AUROC is 0.992 for v2 (v1: 0.299).
+
+**Checks:** the default `OpenEngine()` loads v2 with its stored calibration scores and gives outputs identical to the tested `OpenEngine.v2(...)` on 30 of 30 sampled 2024 reports; `OpenEngine.v1()` reproduces `realworld_open.json` and `vaers.json` byte for byte.

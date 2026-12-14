@@ -102,7 +102,7 @@ def run(folder, engine=None, testset=TESTSET, out_path=OUT, label_engine="OpenEn
 
     data, pts, vax = read(folder)
     ts = json.load(open(testset))
-    eng, rules = engine or OpenEngine(), RuleBasedBaseline()
+    eng, rules = engine or OpenEngine.v1(), RuleBasedBaseline()
     M = eng.mesh
 
     def is_vaccine(ui):
@@ -226,7 +226,7 @@ def build_2024(folder_2024):
 def run_2024(folder_2024, folder_2023):
     from open_engine import OpenEngine
     tmp = {}
-    for name, (eng, lab) in (("v1", (OpenEngine(), "OpenEngine() as shipped: close_p 0.01")), ("v2", v2_engine(folder_2023))):
+    for name, (eng, lab) in (("v1", (OpenEngine.v1(), "OpenEngine() as shipped: close_p 0.01")), ("v2", v2_engine(folder_2023))):
         path = os.path.join(HERE, "benchmark", f"vaers_2024_{name}.json")
         run(folder_2024, eng, TESTSET_2024, path, lab)
         tmp[name] = json.load(open(path))

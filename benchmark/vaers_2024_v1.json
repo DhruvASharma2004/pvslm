@@ -1,0 +1,1245 @@
+{
+ "protocol_sha256": "ae387a30ea069f31cffdeccc7fe27fd6ba83c82ef9673267804e9b8308b0ebf8",
+ "testset_protocol_sha256": "ae387a30ea069f31cffdeccc7fe27fd6ba83c82ef9673267804e9b8308b0ebf8",
+ "data": "VAERS 2024, spontaneous vaccine reports; terms coded by VAERS",
+ "engine": "OpenEngine() as shipped: close_p 0.01",
+ "eligible": {
+  "reaction": 31506,
+  "not_reaction": 6940
+ },
+ "overall": {
+  "n": 750,
+  "n_reaction": 500,
+  "n_not_reaction": 250,
+  "auroc": 0.257,
+  "precision": 0.466,
+  "recall": 0.25,
+  "f1": 0.326,
+  "reaction_reports_wrongly_closed": 90,
+  "not_reaction_closed": 2,
+  "event_coding_hit": 0.3,
+  "n_with_mappable_term": 406
+ },
+ "routed_to_human_share": 0.823,
+ "outcomes_by_true_label": {
+  "not_reaction": {
+   "not_ade": 2,
+   "ade_review": 236,
+   "ade_auto": 12
+  },
+  "reaction": {
+   "not_ade": 90,
+   "ade_review": 381,
+   "ade_auto": 29
+  }
+ },
+ "suspect_vaccine_found": 0.52,
+ "any_vaccine_found": 0.612,
+ "event_coding": {
+  "positives_with_mappable_term": 406,
+  "share_mappable": 0.812,
+  "hit": 0.3
+ },
+ "seriousness_rules": {
+  "gold_serious": 56,
+  "sensitivity": 0.339,
+  "specificity": 0.993
+ },
+ "seriousness_rules_v2": {
+  "gold_serious": 56,
+  "sensitivity": 0.607,
+  "specificity": 0.984
+ },
+ "subgroups": {
+  "covid": {
+   "n": 275,
+   "n_reaction": 227,
+   "n_not_reaction": 48,
+   "auroc": 0.396,
+   "precision": 0.979,
+   "recall": 0.207,
+   "f1": 0.342,
+   "reaction_reports_wrongly_closed": 38,
+   "not_reaction_closed": 1,
+   "event_coding_hit": 0.284,
+   "n_with_mappable_term": 194
+  },
+  "other_vaccines": {
+   "n": 475,
+   "n_reaction": 273,
+   "n_not_reaction": 202,
+   "auroc": 0.254,
+   "precision": 0.355,
+   "recall": 0.286,
+   "f1": 0.316,
+   "reaction_reports_wrongly_closed": 52,
+   "not_reaction_closed": 1,
+   "event_coding_hit": 0.316,
+   "n_with_mappable_term": 212
+  },
+  "manufacturer_reports": {
+   "n": 293,
+   "n_reaction": 164,
+   "n_not_reaction": 129,
+   "auroc": 0.363,
+   "precision": 0.447,
+   "recall": 0.616,
+   "f1": 0.518,
+   "reaction_reports_wrongly_closed": 5,
+   "not_reaction_closed": 0,
+   "event_coding_hit": 0.431,
+   "n_with_mappable_term": 130
+  },
+  "direct_reports": {
+   "n": 457,
+   "n_reaction": 336,
+   "n_not_reaction": 121,
+   "auroc": 0.213,
+   "precision": 0.571,
+   "recall": 0.071,
+   "f1": 0.127,
+   "reaction_reports_wrongly_closed": 85,
+   "not_reaction_closed": 2,
+   "event_coding_hit": 0.239,
+   "n_with_mappable_term": 276
+  }
+ },
+ "wrongly_closed_reaction_reports": [
+  {
+   "vaers_id": "2748034",
+   "p_ade": 0.006,
+   "terms": [
+    "Eye swelling",
+    "Pruritus",
+    "Swelling",
+    "Swelling face",
+    "Urticaria"
+   ]
+  },
+  {
+   "vaers_id": "2730625",
+   "p_ade": 0.007,
+   "terms": [
+    "Condition aggravated",
+    "Pain in extremity",
+    "Vaccination site erythema",
+    "Vaccination site pain",
+    "Vaccination site pruritus",
+    "Vaccination site warmth"
+   ]
+  },
+  {
+   "vaers_id": "2790820",
+   "p_ade": 0.005,
+   "terms": [
+    "Amnesia",
+    "Confusional state",
+    "Fall",
+    "Head injury",
+    "Headache",
+    "Loss of consciousness",
+    "Nausea",
+    "Somnolence",
+    "Syncope",
+    "Vomiting"
+   ]
+  },
+  {
+   "vaers_id": "2814535",
+   "p_ade": 0.005,
+   "terms": [
+    "Contusion",
+    "Injected limb mobility decreased",
+    "Pain in extremity"
+   ]
+  },
+  {
+   "vaers_id": "2805630",
+   "p_ade": 0.007,
+   "terms": [
+    "Joint range of motion decreased",
+    "Pain in extremity"
+   ]
+  },
+  {
+   "vaers_id": "2425250",
+   "p_ade": 0.006,
+   "terms": [
+    "Atrial fibrillation",
+    "Atrial flutter",
+    "Cardiogenic shock",
+    "Cardioversion",
+    "Chest pain",
+    "Condition aggravated",
+    "Laboratory test",
+    "Pericardial drainage",
+    "Pericarditis"
+   ]
+  },
+  {
+   "vaers_id": "2794474",
+   "p_ade": 0.008,
+   "terms": [
+    "Injection site erythema",
+    "Injection site swelling",
+    "Pruritus"
+   ]
+  },
+  {
+   "vaers_id": "2800754",
+   "p_ade": 0.008,
+   "terms": [
+    "Pain",
+    "Pelvic discomfort",
+    "Pelvic pain"
+   ]
+  },
+  {
+   "vaers_id": "2791952",
+   "p_ade": 0.009,
+   "terms": [
+    "COVID-19",
+    "Investigation",
+    "SARS-CoV-2 test",
+    "Vaccination failure"
+   ]
+  },
+  {
+   "vaers_id": "2765272",
+   "p_ade": 0.007,
+   "terms": [
+    "Mass",
+    "Pain of skin",
+    "Vulval disorder"
+   ]
+  },
+  {
+   "vaers_id": "2784938",
+   "p_ade": 0.007,
+   "terms": [
+    "Erythema",
+    "Induration",
+    "Peripheral swelling"
+   ]
+  },
+  {
+   "vaers_id": "2747769",
+   "p_ade": 0.01,
+   "terms": [
+    "Angiogram normal",
+    "Asthenia",
+    "Blood alkaline phosphatase normal",
+    "Blood glucose normal",
+    "Blood urea increased",
+    "Brain natriuretic peptide increased",
+    "COVID-19",
+    "Cardiac failure",
+    "Cardiomegaly",
+    "Cardiomyopathy",
+    "Catheterisation cardiac abnormal",
+    "Chest X-ray abnormal",
+    "Chest discomfort",
+    "Computerised tomogram thorax abnormal",
+    "Coronary artery stenosis",
+    "Cough",
+    "Differential white blood cell count normal",
+    "Dilated cardiomyopathy",
+    "Dyspnoea",
+    "Dyspnoea exertional",
+    "Echocardiogram abnormal",
+    "Ejection fraction decreased",
+    "Electrocardiogram T wave abnormal",
+    "Electrocardiogram abnormal",
+    "Full blood count normal",
+    "Globulin",
+    "Heart rate increased",
+    "Hypoventilation",
+    "Influenza A virus test negative",
+    "Influenza B virus test",
+    "Influenza virus test negative",
+    "Ischaemic cardiomyopathy",
+    "Left ventricular dilatation",
+    "Left ventricular dysfunction",
+    "Lung infiltration",
+    "Lung opacity",
+    "Magnetic resonance imaging heart",
+    "Metabolic function test abnormal",
+    "Metabolic function test normal",
+    "Myocardial injury",
+    "Myocarditis",
+    "Platelet count normal",
+    "Pneumonia",
+    "Pulmonary congestion",
+    "Pulmonary venous hypertension",
+    "Red cell distribution width normal",
+    "SARS-CoV-2 test positive",
+    "Scan with contrast abnormal",
+    "Sinus rhythm",
+    "Troponin increased",
+    "Ventricular hypokinesia",
+    "Weight decreased"
+   ]
+  },
+  {
+   "vaers_id": "2757549",
+   "p_ade": 0.007,
+   "terms": [
+    "Cough",
+    "Dysphonia",
+    "Epistaxis"
+   ]
+  },
+  {
+   "vaers_id": "2752583",
+   "p_ade": 0.006,
+   "terms": [
+    "Abdominal discomfort",
+    "Abdominal pain",
+    "Blood urea increased",
+    "COVID-19",
+    "Dehydration",
+    "Diarrhoea",
+    "Dyspnoea",
+    "Electrocardiogram abnormal",
+    "Faeces discoloured",
+    "Fatigue",
+    "Hyperglycaemia",
+    "Hypophagia",
+    "Laboratory test abnormal",
+    "Nausea",
+    "Pulmonary imaging procedure normal",
+    "SARS-CoV-2 test positive",
+    "Sinus tachycardia",
+    "Tachycardia",
+    "Tachypnoea",
+    "White blood cell count increased"
+   ]
+  },
+  {
+   "vaers_id": "2798205",
+   "p_ade": 0.005,
+   "terms": [
+    "Anion gap",
+    "Blood chloride decreased",
+    "Blood creatinine increased",
+    "Blood lactic acid",
+    "Blood potassium normal",
+    "Blood sodium decreased",
+    "Blood urea increased",
+    "Carbon dioxide normal",
+    "Cardiogenic shock",
+    "Computerised tomogram head normal",
+    "Electrocardiogram PR prolongation",
+    "Electrocardiogram abnormal",
+    "Endotracheal intubation",
+    "Intensive care",
+    "Lethargy",
+    "Mental status changes",
+    "Metabolic encephalopathy",
+    "Mobility decreased",
+    "Muscular weakness",
+    "N-terminal prohormone brain natriuretic peptide increased",
+    "Respiratory distress",
+    "Troponin T increased",
+    "White blood cell count increased"
+   ]
+  },
+  {
+   "vaers_id": "2751370",
+   "p_ade": 0.006,
+   "terms": [
+    "Arthralgia",
+    "Ear swelling",
+    "Headache",
+    "Myalgia",
+    "Peripheral swelling",
+    "Rash",
+    "Swelling",
+    "Swelling face",
+    "Swollen tongue"
+   ]
+  },
+  {
+   "vaers_id": "2793187",
+   "p_ade": 0.008,
+   "terms": [
+    "Erythema",
+    "Peripheral swelling",
+    "Skin warm"
+   ]
+  },
+  {
+   "vaers_id": "2816676",
+   "p_ade": 0.007,
+   "terms": [
+    "Cough",
+    "Erythema",
+    "Injection site pruritus",
+    "Swelling",
+    "Throat irritation"
+   ]
+  },
+  {
+   "vaers_id": "2803154",
+   "p_ade": 0.007,
+   "terms": [
+    "Arthralgia",
+    "Contusion",
+    "Joint stiffness",
+    "Mobility decreased",
+    "Pain"
+   ]
+  },
+  {
+   "vaers_id": "2781553",
+   "p_ade": 0.006,
+   "terms": [
+    "Death",
+    "Nasopharyngitis"
+   ]
+  },
+  {
+   "vaers_id": "2771927",
+   "p_ade": 0.01,
+   "terms": [
+    "Cold sweat",
+    "Erythema",
+    "Fatigue",
+    "Pruritus",
+    "Skin induration"
+   ]
+  },
+  {
+   "vaers_id": "2773011",
+   "p_ade": 0.008,
+   "terms": [
+    "Fatigue",
+    "Lethargy",
+    "Pruritus",
+    "Rash"
+   ]
+  },
+  {
+   "vaers_id": "2809314",
+   "p_ade": 0.006,
+   "terms": [
+    "Pruritus",
+    "Urticaria"
+   ]
+  },
+  {
+   "vaers_id": "2802000",
+   "p_ade": 0.008,
+   "terms": [
+    "Head injury",
+    "Syncope"
+   ]
+  },
+  {
+   "vaers_id": "2795270",
+   "p_ade": 0.005,
+   "terms": [
+    "Limb discomfort",
+    "Neck pain",
+    "Pain",
+    "Pain in extremity"
+   ]
+  },
+  {
+   "vaers_id": "2792359",
+   "p_ade": 0.009,
+   "terms": [
+    "Chest pain",
+    "Rhinorrhoea",
+    "Throat irritation"
+   ]
+  },
+  {
+   "vaers_id": "2814916",
+   "p_ade": 0.003,
+   "terms": [
+    "Arthralgia",
+    "Musculoskeletal stiffness"
+   ]
+  },
+  {
+   "vaers_id": "2801570",
+   "p_ade": 0.006,
+   "terms": [
+    "Arthralgia",
+    "Injected limb mobility decreased",
+    "Loss of personal independence in daily activities",
+    "Paraesthesia"
+   ]
+  },
+  {
+   "vaers_id": "2812069",
+   "p_ade": 0.009,
+   "terms": [
+    "Abdominal pain",
+    "COVID-19",
+    "Cholelithiasis",
+    "Respiratory disorder",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2734683",
+   "p_ade": 0.004,
+   "terms": [
+    "Angiogram pulmonary normal",
+    "Aphasia",
+    "COVID-19",
+    "Cardiac stress test abnormal",
+    "Catheterisation cardiac abnormal",
+    "Coronary artery disease",
+    "Cough",
+    "Dyspnoea",
+    "Dysuria",
+    "Echocardiogram",
+    "Echocardiogram abnormal",
+    "Ejection fraction decreased",
+    "Fibrin D dimer increased",
+    "Intracardiac thrombus",
+    "Myocardial ischaemia",
+    "Troponin increased"
+   ]
+  },
+  {
+   "vaers_id": "2768446",
+   "p_ade": 0.008,
+   "terms": [
+    "Abdominal pain",
+    "Feeling hot",
+    "Pain",
+    "Vomiting"
+   ]
+  },
+  {
+   "vaers_id": "2763399",
+   "p_ade": 0.008,
+   "terms": [
+    "Blood creatinine normal",
+    "Brain natriuretic peptide increased",
+    "Cardiac failure acute",
+    "Condition aggravated",
+    "Death",
+    "Diuretic therapy",
+    "Full blood count normal",
+    "Left ventricular failure",
+    "Syncope"
+   ]
+  },
+  {
+   "vaers_id": "2749014",
+   "p_ade": 0.005,
+   "terms": [
+    "Axillary pain",
+    "Burning sensation",
+    "Discomfort",
+    "Feeling of body temperature change",
+    "Flank pain",
+    "Injected limb mobility decreased",
+    "Injection site erythema",
+    "Injection site induration",
+    "Injection site pain",
+    "Injection site pruritus",
+    "Injection site swelling",
+    "Myalgia",
+    "Pain",
+    "Sleep disorder",
+    "Tenderness"
+   ]
+  },
+  {
+   "vaers_id": "2764653",
+   "p_ade": 0.006,
+   "terms": [
+    "Facial paralysis",
+    "Swelling of eyelid"
+   ]
+  },
+  {
+   "vaers_id": "2810861",
+   "p_ade": 0.009,
+   "terms": [
+    "Atrial fibrillation",
+    "Cardiac ablation",
+    "Cardiac pacemaker insertion",
+    "Cardioversion",
+    "Laboratory test"
+   ]
+  },
+  {
+   "vaers_id": "2754468",
+   "p_ade": 0.004,
+   "terms": [
+    "Angiogram",
+    "Deep vein thrombosis",
+    "Electrocardiogram",
+    "Impaired work ability",
+    "Laboratory test",
+    "Thrombectomy"
+   ]
+  },
+  {
+   "vaers_id": "2774011",
+   "p_ade": 0.009,
+   "terms": [
+    "Injection site pain",
+    "Mobility decreased",
+    "Pain in extremity"
+   ]
+  },
+  {
+   "vaers_id": "2729834",
+   "p_ade": 0.002,
+   "terms": [
+    "Arthralgia",
+    "Asthenia",
+    "Blood potassium increased",
+    "Blood smear test",
+    "COVID-19",
+    "Cardiac failure chronic",
+    "Chest X-ray normal",
+    "Cough",
+    "Decreased appetite",
+    "Ejection fraction decreased",
+    "Full blood count",
+    "Hypoglycaemia",
+    "Hypophagia",
+    "Inadequate diet",
+    "Left ventricular failure",
+    "Myalgia",
+    "Pancytopenia",
+    "Platelet count decreased",
+    "SARS-CoV-2 test positive",
+    "White blood cell count decreased"
+   ]
+  },
+  {
+   "vaers_id": "2731324",
+   "p_ade": 0.004,
+   "terms": [
+    "Breast mass",
+    "Erythema",
+    "Feeling hot",
+    "Influenza",
+    "Mammogram",
+    "Peripheral swelling"
+   ]
+  },
+  {
+   "vaers_id": "2755135",
+   "p_ade": 0.002,
+   "terms": [
+    "Asthenia",
+    "Atrial fibrillation",
+    "COVID-19",
+    "Cough",
+    "Fall",
+    "Fatigue",
+    "Hypokalaemia",
+    "SARS-CoV-2 test positive"
+   ]
+  },
+  {
+   "vaers_id": "2775524",
+   "p_ade": 0.003,
+   "terms": [
+    "Swollen tongue",
+    "Throat irritation",
+    "Tongue oedema"
+   ]
+  },
+  {
+   "vaers_id": "2776516",
+   "p_ade": 0.006,
+   "terms": [
+    "Pain in extremity"
+   ]
+  },
+  {
+   "vaers_id": "2802874",
+   "p_ade": 0.007,
+   "terms": [
+    "Influenza virus test negative",
+    "Respiratory syncytial virus test negative",
+    "Respiratory tract congestion",
+    "SARS-CoV-2 test negative",
+    "Sinus congestion",
+    "Sinusitis"
+   ]
+  },
+  {
+   "vaers_id": "2729160",
+   "p_ade": 0.002,
+   "terms": [
+    "Acute respiratory failure",
+    "Angina pectoris",
+    "Arteriosclerosis coronary artery",
+    "Asthenia",
+    "COVID-19",
+    "COVID-19 pneumonia",
+    "Cardiac assistance device user",
+    "Chest X-ray normal",
+    "Cough",
+    "Diabetic complication cardiovascular",
+    "Essential hypertension",
+    "Hyperbilirubinaemia",
+    "Hypoxia",
+    "Left ventricular failure",
+    "Major depression",
+    "Malaise",
+    "Obsessive-compulsive disorder",
+    "Parkinson's disease",
+    "Pyrexia",
+    "SARS-CoV-2 test positive",
+    "Thrombocytosis",
+    "Type 2 diabetes mellitus",
+    "Type V hyperlipidaemia"
+   ]
+  },
+  {
+   "vaers_id": "2746232",
+   "p_ade": 0.006,
+   "terms": [
+    "Injection site discolouration",
+    "Injection site induration",
+    "Injection site pain"
+   ]
+  },
+  {
+   "vaers_id": "2803902",
+   "p_ade": 0.009,
+   "terms": [
+    "Arthralgia",
+    "Injected limb mobility decreased",
+    "Muscular weakness",
+    "Pain in extremity"
+   ]
+  },
+  {
+   "vaers_id": "2793702",
+   "p_ade": 0.009,
+   "terms": [
+    "Erythema",
+    "Feeling hot",
+    "Pyrexia",
+    "Swelling"
+   ]
+  },
+  {
+   "vaers_id": "2783218",
+   "p_ade": 0.005,
+   "terms": [
+    "Blood test normal",
+    "Hypoaesthesia",
+    "Inflammation",
+    "Magnetic resonance imaging head normal",
+    "Magnetic resonance imaging spinal abnormal",
+    "Monoplegia",
+    "Paraesthesia",
+    "Spinal cord disorder",
+    "Vascular test normal"
+   ]
+  },
+  {
+   "vaers_id": "2813732",
+   "p_ade": 0.005,
+   "terms": [
+    "Rash",
+    "Rash erythematous",
+    "Rash pruritic"
+   ]
+  },
+  {
+   "vaers_id": "2785620",
+   "p_ade": 0.01,
+   "terms": [
+    "Burning sensation",
+    "Costochondritis",
+    "Muscle spasms",
+    "Neuralgia"
+   ]
+  },
+  {
+   "vaers_id": "2739155",
+   "p_ade": 0.008,
+   "terms": [
+    "Joint swelling"
+   ]
+  },
+  {
+   "vaers_id": "2769234",
+   "p_ade": 0.009,
+   "terms": [
+    "Hypoaesthesia",
+    "Paraesthesia"
+   ]
+  },
+  {
+   "vaers_id": "2650957",
+   "p_ade": 0.006,
+   "terms": [
+    "Hypoaesthesia",
+    "Injection site erythema",
+    "Neurological symptom",
+    "Paraesthesia"
+   ]
+  },
+  {
+   "vaers_id": "2789131",
+   "p_ade": 0.009,
+   "terms": [
+    "Erythema",
+    "Pain in extremity",
+    "Peripheral swelling"
+   ]
+  },
+  {
+   "vaers_id": "2771835",
+   "p_ade": 0.008,
+   "terms": [
+    "Injection site erythema"
+   ]
+  },
+  {
+   "vaers_id": "2803896",
+   "p_ade": 0.007,
+   "terms": [
+    "Injected limb mobility decreased",
+    "Injection site erythema",
+    "Injection site pain",
+    "Injection site warmth"
+   ]
+  },
+  {
+   "vaers_id": "2815307",
+   "p_ade": 0.01,
+   "terms": [
+    "Abdominal distension",
+    "Back pain",
+    "Fatigue",
+    "Headache",
+    "Hypoaesthesia",
+    "Musculoskeletal stiffness",
+    "Neck pain",
+    "Pain",
+    "Paraesthesia",
+    "Vision blurred",
+    "Vomiting"
+   ]
+  },
+  {
+   "vaers_id": "2803875",
+   "p_ade": 0.01,
+   "terms": [
+    "Syncope",
+    "Unresponsive to stimuli"
+   ]
+  },
+  {
+   "vaers_id": "2784889",
+   "p_ade": 0.003,
+   "terms": [
+    "Pallor",
+    "Seizure"
+   ]
+  },
+  {
+   "vaers_id": "2729831",
+   "p_ade": 0.007,
+   "terms": [
+    "Blood creatine phosphokinase",
+    "C-reactive protein",
+    "Costochondritis",
+    "Myalgia"
+   ]
+  },
+  {
+   "vaers_id": "2764777",
+   "p_ade": 0.005,
+   "terms": [
+    "Contusion",
+    "Mass",
+    "Pain",
+    "Swelling"
+   ]
+  },
+  {
+   "vaers_id": "2802400",
+   "p_ade": 0.007,
+   "terms": [
+    "Injection site erythema",
+    "Injection site pruritus"
+   ]
+  },
+  {
+   "vaers_id": "2775151",
+   "p_ade": 0.008,
+   "terms": [
+    "Injection site erythema",
+    "Injection site induration",
+    "Injection site warmth"
+   ]
+  },
+  {
+   "vaers_id": "2729822",
+   "p_ade": 0.01,
+   "terms": [
+    "Musculoskeletal disorder",
+    "Pain",
+    "Pain in extremity"
+   ]
+  },
+  {
+   "vaers_id": "2812057",
+   "p_ade": 0.007,
+   "terms": [
+    "Erythema",
+    "Injection site erythema",
+    "Injection site swelling",
+    "Pain in extremity"
+   ]
+  },
+  {
+   "vaers_id": "2803964",
+   "p_ade": 0.009,
+   "terms": [
+    "Injection site vesicles",
+    "Mass",
+    "Pain in extremity",
+    "Peripheral swelling",
+    "Pruritus",
+    "Rash macular",
+    "Tenderness",
+    "Wound"
+   ]
+  },
+  {
+   "vaers_id": "2774030",
+   "p_ade": 0.005,
+   "terms": [
+    "Injection site erythema",
+    "Injection site pruritus",
+    "Rash",
+    "Urticaria"
+   ]
+  },
+  {
+   "vaers_id": "2730715",
+   "p_ade": 0.005,
+   "terms": [
+    "Loss of personal independence in daily activities",
+    "Mobility decreased",
+    "Pain",
+    "Peripheral swelling",
+    "Sleep disorder"
+   ]
+  },
+  {
+   "vaers_id": "2776109",
+   "p_ade": 0.006,
+   "terms": [
+    "Ankylosing spondylitis",
+    "Anxiety",
+    "Arthritis",
+    "Axial spondyloarthritis",
+    "Dermatitis",
+    "Endometritis",
+    "Erythema",
+    "Facial pain",
+    "Gait disturbance",
+    "HLA-B*27 positive",
+    "Hernia",
+    "Herpes zoster",
+    "Hypersensitivity",
+    "Immunodeficiency",
+    "Impaired healing",
+    "Joint noise",
+    "Mobility decreased",
+    "Muscle spasms",
+    "Ovarian cyst ruptured",
+    "Pain",
+    "Pain in extremity",
+    "Peripheral swelling",
+    "Product use issue",
+    "Rubber sensitivity",
+    "Skin fissures",
+    "Spondylitis",
+    "Visual impairment"
+   ]
+  },
+  {
+   "vaers_id": "2731329",
+   "p_ade": 0.005,
+   "terms": [
+    "Angiopathy",
+    "Biopsy",
+    "Erythema",
+    "Eye disorder",
+    "Fatigue",
+    "Haemorrhage",
+    "Hypothyroidism",
+    "Laboratory test",
+    "Limb injury",
+    "Lipids",
+    "Malaise",
+    "Oesophagogastroduodenoscopy",
+    "Oral surgery",
+    "Palpitations",
+    "Reverse tri-iodothyronine increased",
+    "SARS-CoV-2 test",
+    "Tri-iodothyronine",
+    "Weight"
+   ]
+  },
+  {
+   "vaers_id": "2796468",
+   "p_ade": 0.006,
+   "terms": [
+    "Cognitive disorder",
+    "Dizziness",
+    "Eye movement disorder",
+    "Fatigue",
+    "Flushing",
+    "Headache",
+    "Hyperhidrosis",
+    "Lethargy",
+    "Tremor"
+   ]
+  },
+  {
+   "vaers_id": "2752315",
+   "p_ade": 0.006,
+   "terms": [
+    "Back pain",
+    "Electromyogram",
+    "Fall",
+    "Gait inability",
+    "Guillain-Barre syndrome",
+    "Immunoglobulin therapy",
+    "Laboratory test",
+    "Lumbar puncture abnormal",
+    "Muscular weakness",
+    "Pain in extremity"
+   ]
+  },
+  {
+   "vaers_id": "2796587",
+   "p_ade": 0.009,
+   "terms": [
+    "Pruritus",
+    "Urticaria"
+   ]
+  },
+  {
+   "vaers_id": "2805636",
+   "p_ade": 0.005,
+   "terms": [
+    "Pain in extremity",
+    "Product administered to patient of inappropriate age",
+    "Wrong patient"
+   ]
+  },
+  {
+   "vaers_id": "2799036",
+   "p_ade": 0.006,
+   "terms": [
+    "Herpes zoster",
+    "Rash"
+   ]
+  },
+  {
+   "vaers_id": "2742505",
+   "p_ade": 0.006,
+   "terms": [
+    "Abscess",
+    "Erythema",
+    "Incisional drainage",
+    "Oedema",
+    "Pyrexia",
+    "Swelling"
+   ]
+  },
+  {
+   "vaers_id": "2717951",
+   "p_ade": 0.002,
+   "terms": [
+    "Ageusia",
+    "Anosmia",
+    "Asthenia",
+    "Bacillus test positive",
+    "Blood culture negative",
+    "Blood potassium decreased",
+    "Blood pressure increased",
+    "COVID-19",
+    "Condition aggravated",
+    "Confusional state",
+    "Cough",
+    "Fatigue",
+    "Full blood count normal",
+    "Hypokalaemia",
+    "Hyporesponsive to stimuli",
+    "Neurological examination abnormal",
+    "Oropharyngeal pain",
+    "Pain",
+    "Respiratory tract congestion",
+    "SARS-CoV-2 test positive",
+    "Urine analysis abnormal"
+   ]
+  },
+  {
+   "vaers_id": "2794015",
+   "p_ade": 0.007,
+   "terms": [
+    "Hypopnoea",
+    "Loss of consciousness",
+    "Mydriasis",
+    "Pallor",
+    "Syncope",
+    "Unresponsive to stimuli"
+   ]
+  },
+  {
+   "vaers_id": "2792655",
+   "p_ade": 0.006,
+   "terms": [
+    "Dizziness",
+    "Nausea",
+    "Syncope",
+    "Unresponsive to stimuli",
+    "Vomiting"
+   ]
+  },
+  {
+   "vaers_id": "2801561",
+   "p_ade": 0.005,
+   "terms": [
+    "Pyrexia",
+    "Rash",
+    "Rash erythematous",
+    "Rash papular",
+    "Scab",
+    "Skin lesion",
+    "Varicella virus test positive"
+   ]
+  },
+  {
+   "vaers_id": "2732558",
+   "p_ade": 0.008,
+   "terms": [
+    "Fatigue",
+    "Headache",
+    "Hypoaesthesia",
+    "Joint swelling",
+    "Skin warm"
+   ]
+  },
+  {
+   "vaers_id": "2781555",
+   "p_ade": 0.006,
+   "terms": [
+    "Atrial fibrillation",
+    "Death",
+    "Discoloured vomit",
+    "Gastroenteritis",
+    "Hypophagia",
+    "Small intestinal obstruction",
+    "Tachycardia",
+    "Weight decreased"
+   ]
+  },
+  {
+   "vaers_id": "2759644",
+   "p_ade": 0.005,
+   "terms": [
+    "Contusion",
+    "Immune thrombocytopenia",
+    "Petechiae",
+    "Platelet count decreased"
+   ]
+  },
+  {
+   "vaers_id": "2787322",
+   "p_ade": 0.008,
+   "terms": [
+    "Contusion",
+    "Peripheral swelling",
+    "Pruritus",
+    "Skin discolouration"
+   ]
+  },
+  {
+   "vaers_id": "2760716",
+   "p_ade": 0.006,
+   "terms": [
+    "Back pain",
+    "Erythema",
+    "Injection site pain",
+    "Pain",
+    "Pain in extremity",
+    "Skin warm"
+   ]
+  },
+  {
+   "vaers_id": "2748010",
+   "p_ade": 0.007,
+   "terms": [
+    "Hypoaesthesia",
+    "Paraesthesia"
+   ]
+  },
+  {
+   "vaers_id": "2782382",
+   "p_ade": 0.006,
+   "terms": [
+    "Cellulitis",
+    "Erythema",
+    "Localised oedema",
+    "Pain"
+   ]
+  },
+  {
+   "vaers_id": "2815442",
+   "p_ade": 0.008,
+   "terms": [
+    "Fall",
+    "Loss of consciousness",
+    "Malaise"
+   ]
+  },
+  {
+   "vaers_id": "2746262",
+   "p_ade": 0.008,
+   "terms": [
+    "Injection site pain",
+    "Injection site swelling",
+    "Pain"
+   ]
+  },
+  {
+   "vaers_id": "2752957",
+   "p_ade": 0.006,
+   "terms": [
+    "Acute kidney injury",
+    "Asthenia",
+    "COVID-19",
+    "COVID-19 pneumonia",
+    "Dyspnoea",
+    "Respiratory depression",
+    "Respiratory failure",
+    "SARS-CoV-2 test positive",
+    "Sepsis",
+    "Tachypnoea"
+   ]
+  }
+ ],
+ "post_hoc_median_p_ade": {
+  "reaction_manufacturer": 0.818,
+  "reaction_direct": 0.022,
+  "not_reaction_manufacturer": 0.942,
+  "not_reaction_direct": 0.186
+ }
+}
