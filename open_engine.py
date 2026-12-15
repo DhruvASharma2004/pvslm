@@ -60,9 +60,11 @@ class OpenEngine:
     CLOSE_P = 0.01  # chosen on the PubMed tune split: most closures with zero missed reaction reports
 
     def __init__(self, alpha=0.05, close_p=None, max_len=256, filters=True, model=MODEL, calibration_rows=None,
-                 vaccine_aliases=False, literature_close_p=None, spontaneous_close_p=None):
-        """Default: the v2 classifier (open PMC case reports + VAERS 2023), its stored calibration scores and its
-        closing threshold (artifacts/models/doc_open_v2/calibration.json, written by train_spontaneous.py).
+                 vaccine_aliases=True, literature_close_p=None, spontaneous_close_p=None):
+        """Default (v3.1): the v2 classifier (open PMC case reports + VAERS 2023), its stored calibration scores
+        and closing threshold (artifacts/models/doc_open_v2/calibration.json), plus vaccine names
+        (vaccine_aliases.json). Pass the report's structured product names to process(products=...).
+        OpenEngine(vaccine_aliases=False) is v2 as first shipped.
         OpenEngine.v1() is the earlier case-report-only model. Pass calibration_rows to recalibrate from text."""
         self.filters = filters
         self.tok = AutoTokenizer.from_pretrained(model)
@@ -104,7 +106,7 @@ class OpenEngine:
     @classmethod
     def v1(cls, **kw):
         """The earlier open classifier: PMC case reports only, closing threshold 0.01. Fails on spontaneous reports."""
-        return cls(model=MODEL_V1, close_p=0.01, **kw)
+        return cls(model=MODEL_V1, close_p=0.01, vaccine_aliases=False, **kw)
 
     @classmethod
     def v2(cls, vaers_2023_folder, **kw):
@@ -112,7 +114,8 @@ class OpenEngine:
         import json
         from train_spontaneous import OUT, rows
         close_p = json.load(open(os.path.join(OUT, "calibration.json")))["close_p"]
-        return cls(model=OUT, calibration_rows=rows(vaers_2023_folder, "calibration"), close_p=close_p, **kw)
+        return cls(model=OUT, calibration_rows=rows(vaers_2023_folder, "calibration"), close_p=close_p,
+                   vaccine_aliases=kw.pop("vaccine_aliases", False), **kw)
 
     @torch.no_grad()
     def probs(self, texts, bs=16):

@@ -223,3 +223,29 @@ The three closed reactions (VAERS 2785650, 2785284, 2797056) are borderline: a r
 Post hoc, not in the protocol: against the 64 non-events whose text doesn't say there was no adverse event, AUROC is 0.992 for v2 (v1: 0.299).
 
 **Checks:** the default `OpenEngine()` loads v2 with its stored calibration scores and gives outputs identical to the tested `OpenEngine.v2(...)` on 30 of 30 sampled 2024 reports; `OpenEngine.v1()` reproduces `realworld_open.json` and `vaers.json` byte for byte.
+
+## 11. v3.1: vaccine names and the product field: passed, now the default
+
+Protocol and amendment: [`v3_protocol.md`](v3_protocol.md), both committed before the 2025 data was downloaded. The classifier is v2's; only the dictionary and the input change.
+
+**Development (VAERS 2024 and PubMed).** v3 as first specified (spontaneous threshold 0.1, vaccine names) wrongly closed 9 of 500 2024 reactions against v2's 3 and closed 249 against 234 of 250 non-events (`vaers_2024_v3.json`). Vaccine names alone raised suspect-vaccine recall from 55.2% to 57.4%, because most narratives never name the vaccine. The amendment kept the 0.001 threshold, kept the names (54, from the 2023 vaccine table: `vaccine_aliases.json`), and added the structured product field. On 2023 VAERSVAX names the matcher codes 95.3% of entries as vaccines; the misses are names like "ZOSTER (NO BRAND NAME)". PubMed with the literature threshold is identical to v2 (`realworld_open_v3.json`: F1 0.940, 0 of 109 closed).
+
+**Case-report threshold.** On the 252 calibration case reports: 0.01 closes 4 of 131 reactions and 106 of 121 non-reactions; 0.001 closes 1 and 19. The lowest-scoring "reactions" are weak labels (e.g. a lung tumour report tagged for a passing mention of chemotherapy anaemia). The default stays 0.001; `literature_close_p` lets a user choose.
+
+**VAERS 2025 (the pass test).** 500 + 250 reports, seed 2029, from 25,553 and 5,006 eligible; none overlaps any report used before (`vaers_testset_2025.json`). Since May 2025 VAERS also publishes secondary reports of already-reported events; no two sampled reports share age, sex, state, vaccination date and vaccines.
+
+| Measure | v2 | v3.1 | Rule |
+|---|---|---|---|
+| Reactions wrongly closed | 1 / 500 | 1 / 500 | ≤ 10 and ≤ v2 + 2: pass |
+| Suspect vaccine, text only | 47.4% | 53.6% | ≥ v2: pass |
+| Suspect vaccine, with product field | n/a | 97.8% | ≥ 90%: pass |
+| AUROC / F1 | 0.999 / 0.990 | 0.999 / 0.990 | |
+| Non-reactions closed | 233 / 250 | 233 / 250 | |
+| Sent to a human | 42.1% | 27.7% | |
+| Event coding hit | 0.593 | 0.586 | |
+| Seriousness v2 rules (58 serious) | 0.431 sens, 0.984 spec | same | |
+
+Reactions accepted automatically rise from 200 to 308 because more reports now carry a coded suspect product; the closed reaction is the same in both (VAERS 2854717: extra dose, injection-site bruising and discomfort). Results: `vaers_2025_v3test.json`, `vaers_2025_v2.json`, `vaers_2025_v31.json`, per-report rows alongside.
+
+**Checks.** The default `OpenEngine()` matches the tested v3.1 on 30 of 30 sampled 2025 reports; `OpenEngine(vaccine_aliases=False)` matches v2 on the same 30; `OpenEngine.v1()` reproduces `realworld_open.json`.
+

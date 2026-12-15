@@ -265,7 +265,7 @@ def run_v3(folder, testset, tag, with_v2=True):
     else:
         runs = [("v31", OpenEngine(vaccine_aliases=True), "v3.1: doc_open_v2, close_p 0.001, vaccine names, product field", None, True)]
     if with_v2:
-        runs.insert(0, ("v2", OpenEngine(), "v2: OpenEngine() as shipped, close_p 0.001", None, False))
+        runs.insert(0, ("v2", OpenEngine(vaccine_aliases=False), "v2: OpenEngine() as shipped, close_p 0.001", None, False))
     for name, eng, lab, source, prods in runs:
         path = os.path.join(HERE, "benchmark", f"vaers_{tag}_{name}.json")
         run(folder, eng, testset, path, lab, source=source, use_products=prods)

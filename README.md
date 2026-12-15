@@ -4,11 +4,11 @@ Reads adverse event reports the way a drug-safety scientist does, and hands the 
 
 Pharmacovigilance teams turn free-text reports into coded, assessed cases: what happened, to whom, on which drug, how serious, and whether the drug caused it. `pvslm` does that triage with two small trained models and a transparent rule layer. It also handles three things standard tools are weak at: signals from only one or two cases, causality when information is missing, and quality control.
 
-**Default: the open-licence stack, v2.** The report classifier is trained on CC BY / CC0 case reports plus public-domain VAERS spontaneous reports, and drug and event names come from MeSH, NLM's free vocabulary, so no component depends on data with an unknown licence. The earlier case-report-only model (`OpenEngine.v1()`) and the ADE-Corpus-V2 models are kept for comparison.
+**Default: the open-licence stack, v3.1.** The report classifier is trained on CC BY / CC0 case reports plus public-domain VAERS spontaneous reports, and drug and event names come from MeSH, NLM's free vocabulary, so no component depends on data with an unknown licence. v3.1 adds vaccine brand names and reads a report's structured product field. `OpenEngine(vaccine_aliases=False)` is v2; the earlier case-report-only model (`OpenEngine.v1()`) and the ADE-Corpus-V2 models are kept for comparison.
 
 **Status: research prototype.** Worked examples are synthetic (PVX-101 and PVX-202 are fictional compounds); the real-world test uses published PubMed case reports. Nothing here is validated for regulated (GxP) use.
 
-**Spontaneous reports: v1 failed, v2 passed a pre-registered test.** The first open model scored below chance on VAERS reports (AUROC 0.20): it learned the writing style of published case reports, not what a reaction is. v2 was retrained with VAERS 2023 reports and then tested on 750 VAERS 2024 reports it had never seen: AUROC 0.995, 3 of 500 real reactions wrongly closed. Both results, and the rules fixed before each run, are below.
+**Spontaneous reports: v1 failed, v2 passed a pre-registered test.** The first open model scored below chance on VAERS reports (AUROC 0.20): it learned the writing style of published case reports, not what a reaction is. v2 was retrained with VAERS 2023 reports and then tested on 750 VAERS 2024 reports it had never seen: AUROC 0.995, 3 of 500 real reactions wrongly closed. v3.1 then passed a third pre-registered test on 750 VAERS 2025 reports: 1 of 500 reactions wrongly closed, suspect vaccine found in 98% when the report's product field is passed. All results, and the rules fixed before each run, are below.
 
 ## Benchmark
 
@@ -42,6 +42,21 @@ Scored on held-out data that no model or rule saw during development. Full metho
 | Event coded to the same MeSH heading as NLM | 79% | 80% |
 
 v2's trade-off: its calibrated closing threshold (0.001) is stricter, so on published case reports it sends every non-reaction report to a human instead of closing it.
+
+**Spontaneous reports, v3.1 (VAERS 2025, never seen).** Same sampling, seed 2029; rules committed before the 2025 data was downloaded: [`benchmark/v3_protocol.md`](benchmark/v3_protocol.md), including an amendment made after development runs on 2024.
+
+| Task | v2 | v3.1 (default) | Pass rule |
+|---|---|---|---|
+| Real reaction reports wrongly closed | 1 of 500 | **1 of 500** | ≤ 10, and ≤ v2 + 2 |
+| Suspect vaccine found, from text alone | 47% | 54% | ≥ v2 |
+| Suspect vaccine found, with the report's product field | n/a | **98%** | ≥ 90% |
+| Spotting reaction reports | AUROC 0.999 | AUROC 0.999 | |
+| Non-reaction reports closed | 233 of 250 | 233 of 250 | |
+| Reports sent to a human | 42% | 28% | |
+| Event coded to a matching VAERS term | 59% | 59% | |
+| Serious cases caught (rule module v2) | 43% | 43% | |
+
+The one closed reaction (VAERS 2854717) is an extra dose with injection-site bruising and discomfort. Dropped during development: a looser closing threshold for spontaneous reports (0.1). On 2024 it closed 15 more non-events but missed 6 more reactions, so the default stays 0.001 (`spontaneous_close_p` keeps it available).
 
 **Spontaneous reports (VAERS 2024, never seen by either model).** 500 reactions and 250 reports with no adverse event, terms coded by VAERS staff. Pass rules committed before v2 was trained: [`benchmark/spontaneous_v2_protocol.md`](benchmark/spontaneous_v2_protocol.md).
 
@@ -115,12 +130,16 @@ python3 evaluate_vaers.py run 2023VAERSData           # v1 on VAERS 2023 -> benc
 python3 evaluate_vaers.py run-v2 2023VAERSData        # v2 on the same 750 held-out reports
 python3 evaluate_vaers.py build-2024 2024VAERSData
 python3 evaluate_vaers.py run-2024 2024VAERSData 2023VAERSData   # v1 and v2 -> benchmark/vaers_2024.json
+python3 build_vaccine_aliases.py 2023VAERSData        # vaccine names for v3.1
+python3 evaluate_open.py --v3                         # PubMed check for v3.1
+python3 evaluate_vaers.py build-2025 2025VAERSData
+python3 evaluate_vaers.py run-2025 2025VAERSData      # v2 and v3.1 -> benchmark/vaers_2025_v3test.json
 ```
 
 ```python
 from open_engine import OpenEngine
 eng = OpenEngine()
-r = eng.process(title, abstract_or_narrative)
+r = eng.process(title, abstract_or_narrative, products=["Shingrix"])   # products: the report's suspect-product field, if any
 r["outcome"]           # "not_ade" | "ade_review" | "ade_auto"
 r["suspect_drugs"], r["events"], r["evidence_sentence"], r["reasons"]
 ```
@@ -132,7 +151,8 @@ r["suspect_drugs"], r["events"], r["evidence_sentence"], r["reasons"]
 - The ADE-Corpus models learned from published case-report sentences, which are written to describe a reaction. v2 adds VAERS spontaneous reports; company case narratives and non-vaccine spontaneous reports (e.g. MedWatch) are untested.
 - The older stack's closing rule misses about 6% of real reaction reports (`strict=True` lowers this). The open stack missed none of 109, but that is one test set.
 - ADE-Corpus-V2 is listed with an unknown licence, so the older sentence models are research demos only. The open stack avoids it: its training text is CC BY / CC0 (attribution list in `benchmark/open_training_sources.json`).
-- v1 was trained and tested on the same kind of text and failed on spontaneous reports (AUROC 0.20 on VAERS 2023). v2 passed on VAERS 2024, but VAERS covers vaccines only and its non-events are mostly product errors.
+- v1 was trained and tested on the same kind of text and failed on spontaneous reports (AUROC 0.20 on VAERS 2023). v2 passed on VAERS 2024 and v3.1 on VAERS 2025, but VAERS covers vaccines only and its non-events are mostly product errors.
+- On published case reports the default closes almost no non-reactions, to avoid missing reactions; on the 252 calibration case reports, a threshold of 0.01 would close 106 of 121 non-reactions but miss 4 of 131 reactions. `literature_close_p` sets this; the default stays safe.
 - v2 closes almost no published-case-report non-reactions (0 of 101), so on that kind of text it saves less human work than v1.
 - MedDRA terms here are a small demo subset. Real use needs a licensed MedDRA dictionary; MeSH is the open stand-in.
 - Background incidence rates in the signal examples are illustrative placeholders.

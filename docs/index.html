@@ -128,7 +128,7 @@ pre .c{color:#7D84A0}
   <div class="wrap"><div class="copy">
     <p class="kick">Planet 05 · Open-source pharmacovigilance prototype</p>
     <h1 id="h">Reads safety reports. <em>Knows when to stop.</em></h1>
-    <p class="lede">Drug-safety teams turn free-text adverse event reports into coded, assessed cases. pvslm does that first pass with two small trained models and a transparent rule layer. It quotes the sentence behind every answer and sends the cases it is unsure about to a human. Its first model failed on spontaneous reports; the retrained model passed a test, fixed in advance, on 750 VAERS reports it had never seen.</p>
+    <p class="lede">Drug-safety teams turn free-text adverse event reports into coded, assessed cases. pvslm does that first pass with two small trained models and a transparent rule layer. It quotes the sentence behind every answer and sends the cases it is unsure about to a human. Its first model failed on spontaneous reports; the retrained model passed two tests, fixed in advance, on VAERS reports from 2024 and 2025 that it had never seen.</p>
     <div class="btns"><a class="b1" href="#demo">Watch the demo</a><a class="b3" href="https://github.com/DhruvASharma2004/pvslm">View the code</a></div>
   </div></div>
 </section>
@@ -223,8 +223,9 @@ pre .c{color:#7D84A0}
     <div class="stat"><div class="v">0.20<small> AUROC</small></div><div class="d">v1 on VAERS 2023: below chance, 105 of 500 real reactions wrongly closed.</div></div>
     <div class="stat"><div class="v">0.995<small> AUROC</small></div><div class="d">v2 on unseen VAERS 2024. Pass rule: at least 0.85.</div></div>
     <div class="stat"><div class="v">3<small>/500</small></div><div class="d">Real reactions v2 wrongly closed, all borderline. Pass rule: at most 10. v1: 90.</div></div>
-    <div class="stat"><div class="v">55<small>%</small></div><div class="d">Event coded to a matching VAERS term (v1: 30%). Suspect vaccine found: 55%.</div></div>
+    <div class="stat"><div class="v">98<small>%</small></div><div class="d">Suspect vaccine found on unseen 2025 reports when the report's product field is passed (v3.1). From the text alone: 54%.</div></div>
   </div>
+  <p class="sub">v3.1, the current default, adds vaccine brand names and reads the report's structured product field, since most narratives never name the vaccine. On 750 VAERS 2025 reports it wrongly closed 1 of 500 real reactions and sent 28% of reports to a human. A looser closing threshold was tried during development and dropped: it missed more reactions to save review time.</p>
   <p class="sub">Caveat: VAERS non-events are mostly dosing and storage errors, so this tests separating reactions from those, not from every kind of non-event. VAERS covers vaccines only.</p>
   <div class="grid2">
     <div class="tblwrap"><table>
@@ -321,7 +322,7 @@ python3 evaluate_ade_models.py</pre>
   <h2>What it is not.</h2>
   <ul class="limits">
     <li>Not validated for regulated (GxP) use, and not a substitute for a safety physician.</li>
-    <li>Worked examples are synthetic (PVX-101, PVX-202 are fictional); the real-world test uses published case reports. On spontaneous VAERS reports v1 failed (AUROC 0.20); the retrained v2 passed on unseen 2024 reports (AUROC 0.995), but VAERS covers vaccines only and company narratives are untested.</li>
+    <li>Worked examples are synthetic (PVX-101, PVX-202 are fictional); the real-world test uses published case reports. On spontaneous VAERS reports v1 failed (AUROC 0.20); the retrained model passed on unseen 2024 and 2025 reports, but VAERS covers vaccines only and company narratives are untested.</li>
     <li>Models learned from published case-report sentences, not company case narratives.</li>
     <li>Default models are trained on CC BY / CC0 text only; the older ADE-Corpus models (unknown licence) are kept for comparison, not use.</li>
     <li>MedDRA is a demo subset; real use needs a licensed dictionary. MeSH (free, from NLM) is the open stand-in.</li>

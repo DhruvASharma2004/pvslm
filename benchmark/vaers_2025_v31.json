@@ -1,0 +1,126 @@
+{
+ "protocol_sha256": "ae387a30ea069f31cffdeccc7fe27fd6ba83c82ef9673267804e9b8308b0ebf8",
+ "testset_protocol_sha256": "ae387a30ea069f31cffdeccc7fe27fd6ba83c82ef9673267804e9b8308b0ebf8",
+ "data": "VAERS 2025, spontaneous vaccine reports; terms coded by VAERS",
+ "engine": "v3.1: doc_open_v2, close_p 0.001, vaccine names, product field",
+ "eligible": {
+  "reaction": 25553,
+  "not_reaction": 5006
+ },
+ "overall": {
+  "n": 750,
+  "n_reaction": 500,
+  "n_not_reaction": 250,
+  "auroc": 0.999,
+  "precision": 0.996,
+  "recall": 0.984,
+  "f1": 0.99,
+  "reaction_reports_wrongly_closed": 1,
+  "not_reaction_closed": 233,
+  "event_coding_hit": 0.586,
+  "n_with_mappable_term": 396
+ },
+ "routed_to_human_share": 0.277,
+ "outcomes_by_true_label": {
+  "not_reaction": {
+   "not_ade": 233,
+   "ade_review": 17,
+   "ade_auto": 0
+  },
+  "reaction": {
+   "not_ade": 1,
+   "ade_review": 191,
+   "ade_auto": 308
+  }
+ },
+ "suspect_vaccine_found": 0.978,
+ "suspect_vaccine_found_text_only": 0.536,
+ "product_field_used": true,
+ "any_vaccine_found": 0.602,
+ "event_coding": {
+  "positives_with_mappable_term": 396,
+  "share_mappable": 0.792,
+  "hit": 0.586
+ },
+ "seriousness_rules": {
+  "gold_serious": 58,
+  "sensitivity": 0.276,
+  "specificity": 0.993
+ },
+ "seriousness_rules_v2": {
+  "gold_serious": 58,
+  "sensitivity": 0.431,
+  "specificity": 0.984
+ },
+ "subgroups": {
+  "covid": {
+   "n": 182,
+   "n_reaction": 161,
+   "n_not_reaction": 21,
+   "auroc": 0.999,
+   "precision": 0.994,
+   "recall": 0.994,
+   "f1": 0.994,
+   "reaction_reports_wrongly_closed": 0,
+   "not_reaction_closed": 19,
+   "event_coding_hit": 0.578,
+   "n_with_mappable_term": 135
+  },
+  "other_vaccines": {
+   "n": 568,
+   "n_reaction": 339,
+   "n_not_reaction": 229,
+   "auroc": 0.999,
+   "precision": 0.997,
+   "recall": 0.979,
+   "f1": 0.988,
+   "reaction_reports_wrongly_closed": 1,
+   "not_reaction_closed": 214,
+   "event_coding_hit": 0.59,
+   "n_with_mappable_term": 261
+  },
+  "manufacturer_reports": {
+   "n": 279,
+   "n_reaction": 149,
+   "n_not_reaction": 130,
+   "auroc": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "reaction_reports_wrongly_closed": 0,
+   "not_reaction_closed": 119,
+   "event_coding_hit": 0.645,
+   "n_with_mappable_term": 124
+  },
+  "direct_reports": {
+   "n": 471,
+   "n_reaction": 351,
+   "n_not_reaction": 120,
+   "auroc": 0.998,
+   "precision": 0.994,
+   "recall": 0.977,
+   "f1": 0.986,
+   "reaction_reports_wrongly_closed": 1,
+   "not_reaction_closed": 114,
+   "event_coding_hit": 0.559,
+   "n_with_mappable_term": 272
+  }
+ },
+ "wrongly_closed_reaction_reports": [
+  {
+   "vaers_id": "2854717",
+   "p_ade": 0.001,
+   "terms": [
+    "Extra dose administered",
+    "Injection site bruising",
+    "Injection site discomfort"
+   ]
+  }
+ ],
+ "post_hoc_median_p_ade": {
+  "reaction_manufacturer": 0.999,
+  "reaction_direct": 0.999,
+  "not_reaction_manufacturer": 0.001,
+  "not_reaction_direct": 0.001
+ }
+}
