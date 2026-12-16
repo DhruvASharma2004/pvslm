@@ -100,7 +100,7 @@ git clone https://github.com/DhruvASharma2004/pvslm.git && cd pvslm
 pip install -r requirements.txt   # only needed for the trained models
 ```
 
-The default classifier's weights (419 MB) are on Hugging Face at [DhruvASharma2004/pvslm-classifier](https://huggingface.co/DhruvASharma2004/pvslm-classifier). `OpenEngine()` downloads them on first use and checks their SHA-256 against the tested weights, so the benchmark below runs without retraining. To rebuild them from the source data instead, see "v2" under Use.
+The default classifier's weights (419 MB) are on Hugging Face at [DhruvASharma/pvslm-classifier](https://huggingface.co/DhruvASharma/pvslm-classifier). `OpenEngine()` downloads them on first use and checks their SHA-256 against the tested weights, so the benchmark below runs without retraining. To rebuild them from the source data instead, see "v2" under Use.
 
 ## Use
 

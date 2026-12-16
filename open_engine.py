@@ -28,7 +28,7 @@ MODEL_V1 = os.path.join(HERE, "artifacts", "models", "doc_open")      # PMC case
 MODEL = os.path.join(HERE, "artifacts", "models", "doc_open_v2")      # default: + VAERS 2023 spontaneous reports
 
 # The tested v2 weights are published on Hugging Face, so the default engine works without retraining.
-HUB_REPO = "DhruvASharma2004/pvslm-classifier"
+HUB_REPO = "DhruvASharma/pvslm-classifier"
 HUB_REVISION = "main"
 WEIGHTS_SHA256 = "1c69295a820e543ed8e6f5a314cb38533c90207c4ee62cbf8323059b9e7b23f0"
 
