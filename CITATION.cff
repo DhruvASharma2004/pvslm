@@ -12,6 +12,7 @@ authors:
 repository-code: "https://github.com/DhruvASharma2004/pvslm"
 url: "https://dhruvasharma2004.github.io/dhruva/"
 version: "3.1.0"
+doi: "10.5281/zenodo.25262223"
 date-released: "2026-12-15"
 keywords:
   - pharmacovigilance

@@ -2,6 +2,8 @@
 
 Reads adverse event reports the way a drug-safety scientist does, and hands the case to a human when it is unsure.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25262223.svg)](https://doi.org/10.5281/zenodo.25262223) This DOI covers all versions. v3.1.0, the version tested in the preprint, has its own: [10.5281/zenodo.25262224](https://doi.org/10.5281/zenodo.25262224).
+
 Pharmacovigilance teams turn free-text reports into coded, assessed cases: what happened, to whom, on which drug, how serious, and whether the drug caused it. `pvslm` does that triage with two small trained models and a transparent rule layer. It also handles three things standard tools are weak at: signals from only one or two cases, causality when information is missing, and quality control.
 
 **Default: the open-licence stack, v3.1.** The report classifier is trained on CC BY / CC0 case reports plus public-domain VAERS spontaneous reports, and drug and event names come from MeSH, NLM's free vocabulary, so no component depends on data with an unknown licence. v3.1 adds vaccine brand names and reads a report's structured product field. `OpenEngine(vaccine_aliases=False)` is v2; the earlier case-report-only model (`OpenEngine.v1()`) and the ADE-Corpus-V2 models are kept for comparison.
