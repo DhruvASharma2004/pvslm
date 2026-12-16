@@ -2,6 +2,7 @@
 # Everything else runs on the Python standard library.
 torch
 transformers
+huggingface_hub
 datasets
 seqeval
 scikit-learn

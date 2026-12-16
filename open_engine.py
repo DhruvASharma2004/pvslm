@@ -27,6 +27,29 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL_V1 = os.path.join(HERE, "artifacts", "models", "doc_open")      # PMC case reports only
 MODEL = os.path.join(HERE, "artifacts", "models", "doc_open_v2")      # default: + VAERS 2023 spontaneous reports
 
+# The tested v2 weights are published on Hugging Face, so the default engine works without retraining.
+HUB_REPO = "DhruvASharma2004/pvslm-classifier"
+HUB_REVISION = "main"
+WEIGHTS_SHA256 = "1c69295a820e543ed8e6f5a314cb38533c90207c4ee62cbf8323059b9e7b23f0"
+
+
+def fetch_weights(folder=MODEL):
+    """Download the published v2 weights into `folder` if they are not there, and check they are the tested ones."""
+    weights = os.path.join(folder, "model.safetensors")
+    if not os.path.exists(weights):
+        from huggingface_hub import snapshot_download
+        snapshot_download(HUB_REPO, revision=HUB_REVISION, local_dir=folder,
+                          allow_patterns=["config.json", "model.safetensors", "tokenizer.json",
+                                          "tokenizer_config.json", "calibration.json", "training.json"])
+    import hashlib
+    h = hashlib.sha256()
+    with open(weights, "rb") as f:
+        for block in iter(lambda: f.read(1 << 20), b""):
+            h.update(block)
+    if h.hexdigest() != WEIGHTS_SHA256:
+        print("warning: these weights are not the ones tested in benchmark/REPORT.md (sha256 differs)")
+    return folder
+
 
 NEG = re.compile(r"\b(no|not|without|denied|denies|negative for|absence of|ruled out|free of|resolution of)\b[^.;:]{0,30}$", re.I)
 def event_filter(sentence, mentions, use=True):
@@ -67,6 +90,8 @@ class OpenEngine:
         OpenEngine(vaccine_aliases=False) is v2 as first shipped.
         OpenEngine.v1() is the earlier case-report-only model. Pass calibration_rows to recalibrate from text."""
         self.filters = filters
+        if model == MODEL:
+            fetch_weights(model)
         self.tok = AutoTokenizer.from_pretrained(model)
         self.clf = AutoModelForSequenceClassification.from_pretrained(model).eval()
         self.max_len = max_len

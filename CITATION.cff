@@ -11,7 +11,8 @@ authors:
     affiliation: Dhruva
 repository-code: "https://github.com/DhruvASharma2004/pvslm"
 url: "https://dhruvasharma2004.github.io/dhruva/"
-date-released: "2026-12-04"
+version: "3.1.0"
+date-released: "2026-12-15"
 keywords:
   - pharmacovigilance
   - adverse events
